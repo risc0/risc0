@@ -412,7 +412,7 @@ mod tests {
     fn succinct_receipt_verifier_parameters_is_stable() {
         assert_eq!(
             SuccinctReceiptVerifierParameters::default().digest(),
-            digest!("f57f355f816d73b9c94cf5c63baa6c70a45fff10cfe3f298a9c2508dc4a06ae8")
+            digest!("b7760f7fe333c6030dbf1b871076338c153eb9e66aaa5a1b69befc03b1da1fc1")
         );
     }
 

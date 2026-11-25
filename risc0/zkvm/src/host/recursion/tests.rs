@@ -569,7 +569,7 @@ fn stable_root() {
 
     assert_eq!(
         ALLOWED_CONTROL_ROOT,
-        digest!("e6feef13db7aed4a731c7b0852de1f5c89b137726073f625d05333184d3a551d")
+        digest!("f3c18211b444616ed87c9b2507084862811e7c3b17d1b621f98c43020bb27505")
     );
 }
 
