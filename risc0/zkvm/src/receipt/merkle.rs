@@ -142,6 +142,14 @@ impl MerkleProof {
         root: &Digest,
         hashfn: &dyn HashFn<BabyBear>,
     ) -> Result<()> {
+        // The tree of allowed control IDs has a fixed depth. Without this check, a shorter proof
+        // could present an internal node of the tree as if it were a leaf, and a longer one a
+        // value hashing up to a leaf.
+        ensure!(
+            self.digests.len() == ALLOWED_CODE_MERKLE_DEPTH,
+            "merkle proof has {} digests, expected {ALLOWED_CODE_MERKLE_DEPTH}",
+            self.digests.len()
+        );
         ensure!(
             self.root(leaf, hashfn) == *root,
             "merkle proof verify failed"
@@ -190,10 +198,7 @@ mod tests {
         let suite = Poseidon2HashSuite::new_suite();
         let hashfn = suite.hashfn.as_ref();
 
-        let grp = MerkleGroup {
-            depth: 4,
-            leaves: Vec::from([digest1, digest2, digest3]),
-        };
+        let grp = MerkleGroup::new(Vec::from([digest1, digest2, digest3])).unwrap();
         let root = grp.calc_root(hashfn);
         tracing::trace!("Root: {root:?}");
         let proof1 = grp.get_proof_by_index(0, hashfn);
@@ -204,13 +209,57 @@ mod tests {
         tracing::trace!("Proof3: {proof3:?}");
 
         proof1.verify(&digest1, &root, hashfn).unwrap();
-        proof1.verify(&digest1, &root, hashfn).unwrap();
-        proof1.verify(&digest1, &root, hashfn).unwrap();
+        proof2.verify(&digest2, &root, hashfn).unwrap();
+        proof3.verify(&digest3, &root, hashfn).unwrap();
+        proof1.verify(&digest2, &root, hashfn).unwrap_err();
 
-        // Digest1 and digest2 should share 3 levels of proof, whereas proof2 and proof3
-        // should only share 2
-        assert_eq!(shared_levels(&proof1, &proof2), 3);
-        assert_eq!(shared_levels(&proof2, &proof3), 2);
-        assert_eq!(shared_levels(&proof1, &proof3), 2);
+        // Digest1 and digest2 should share all but one level of proof, whereas proof2 and
+        // proof3 should share one less than that.
+        assert_eq!(
+            shared_levels(&proof1, &proof2),
+            ALLOWED_CODE_MERKLE_DEPTH - 1
+        );
+        assert_eq!(
+            shared_levels(&proof2, &proof3),
+            ALLOWED_CODE_MERKLE_DEPTH - 2
+        );
+        assert_eq!(
+            shared_levels(&proof1, &proof3),
+            ALLOWED_CODE_MERKLE_DEPTH - 2
+        );
+    }
+
+    #[test]
+    fn wrong_depth_fails() {
+        let digest1 = Digest::new([1, 2, 3, 4, 5, 6, 7, 8]);
+        let digest2 = Digest::new([9, 10, 11, 12, 13, 14, 15, 16]);
+
+        let suite = Poseidon2HashSuite::new_suite();
+        let hashfn = suite.hashfn.as_ref();
+
+        let grp = MerkleGroup::new(Vec::from([digest1, digest2])).unwrap();
+        let root = grp.calc_root(hashfn);
+        let proof = grp.get_proof_by_index(0, hashfn);
+        proof.verify(&digest1, &root, hashfn).unwrap();
+
+        // The parent of the two leaves is an internal node, which hashes up to the root with
+        // the proof for a leaf minus its first sibling. It must not be accepted as a leaf.
+        let parent = *hashfn.hash_pair(&digest1, &digest2);
+        let short = MerkleProof {
+            index: 0,
+            digests: proof.digests[1..].to_vec(),
+        };
+        assert_eq!(short.root(&parent, hashfn), root);
+        short.verify(&parent, &root, hashfn).unwrap_err();
+
+        // Likewise for a tree that is one level deeper than the allowed depth.
+        let deep = MerkleGroup {
+            depth: ALLOWED_CODE_MERKLE_DEPTH as u32 + 1,
+            leaves: Vec::from([digest1, digest2]),
+        };
+        let deep_root = deep.calc_root(hashfn);
+        let long = deep.get_proof_by_index(0, hashfn);
+        assert_eq!(long.root(&digest1, hashfn), deep_root);
+        long.verify(&digest1, &deep_root, hashfn).unwrap_err();
     }
 }
