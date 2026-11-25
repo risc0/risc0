@@ -11718,18 +11718,18 @@ pub const LAYOUT__622: &ECall0Layout = &ECall0Layout {
 pub const LAYOUT__697: &DoCycleTableLayout = &DoCycleTableLayout {
     arg1: &CycleArgLayout {
         count: &NondetRegLayout {
-            _super: &Reg { offset: 192 },
-        },
-        cycle: &NondetRegLayout {
-            _super: &Reg { offset: 193 },
-        },
-    },
-    arg2: &CycleArgLayout {
-        count: &NondetRegLayout {
             _super: &Reg { offset: 194 },
         },
         cycle: &NondetRegLayout {
             _super: &Reg { offset: 195 },
+        },
+    },
+    arg2: &CycleArgLayout {
+        count: &NondetRegLayout {
+            _super: &Reg { offset: 196 },
+        },
+        cycle: &NondetRegLayout {
+            _super: &Reg { offset: 197 },
         },
     },
 };
@@ -12396,7 +12396,7 @@ pub const LAYOUT__719: &ArgU16Layout24LayoutArray = &[
         },
     },
 ];
-pub const LAYOUT__720: &ArgU8Layout2LayoutArray = &[
+pub const LAYOUT__720: &ArgU8Layout3LayoutArray = &[
     &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 188 },
@@ -12411,6 +12411,14 @@ pub const LAYOUT__720: &ArgU8Layout2LayoutArray = &[
         },
         val: &NondetRegLayout {
             _super: &Reg { offset: 191 },
+        },
+    },
+    &ArgU8Layout {
+        count: &NondetRegLayout {
+            _super: &Reg { offset: 192 },
+        },
+        val: &NondetRegLayout {
+            _super: &Reg { offset: 193 },
         },
     },
 ];
@@ -12556,24 +12564,24 @@ pub const LAYOUT__726: &PoseidonEcallLayout = &PoseidonEcallLayout {
     bits_and_count: LAYOUT__742,
     _0: &IsZeroLayout {
         _super: &NondetRegLayout {
-            _super: &Reg { offset: 196 },
+            _super: &Reg { offset: 198 },
         },
         inv: &NondetRegLayout {
-            _super: &Reg { offset: 197 },
+            _super: &Reg { offset: 199 },
         },
     },
     is_elem: &NondetRegLayout {
-        _super: &Reg { offset: 198 },
+        _super: &Reg { offset: 200 },
     },
     check_out: &NondetRegLayout {
-        _super: &Reg { offset: 199 },
+        _super: &Reg { offset: 201 },
     },
     count_zero: &IsZeroLayout {
         _super: &NondetRegLayout {
-            _super: &Reg { offset: 200 },
+            _super: &Reg { offset: 202 },
         },
         inv: &NondetRegLayout {
-            _super: &Reg { offset: 201 },
+            _super: &Reg { offset: 203 },
         },
     },
 };
@@ -12635,10 +12643,10 @@ pub const LAYOUT__723: &PoseidonEntryLayout = &PoseidonEntryLayout {
     _super: LAYOUT__724,
     pc_zero: &IsZeroLayout {
         _super: &NondetRegLayout {
-            _super: &Reg { offset: 202 },
+            _super: &Reg { offset: 204 },
         },
         inv: &NondetRegLayout {
-            _super: &Reg { offset: 203 },
+            _super: &Reg { offset: 205 },
         },
     },
     _arguments_poseidon_entry__super: LAYOUT__746,
@@ -12891,6 +12899,14 @@ pub const LAYOUT__722: &Poseidon0StateArm0Layout = &Poseidon0StateArm0Layout {
         },
         val: &NondetRegLayout {
             _super: &Reg { offset: 191 },
+        },
+    },
+    _extra38: &ArgU8Layout {
+        count: &NondetRegLayout {
+            _super: &Reg { offset: 192 },
+        },
+        val: &NondetRegLayout {
+            _super: &Reg { offset: 193 },
         },
     },
 };
@@ -13218,17 +13234,25 @@ pub const LAYOUT__749: &Poseidon0StateArm1Layout = &Poseidon0StateArm1Layout {
             _super: &Reg { offset: 191 },
         },
     },
+    _extra26: &ArgU8Layout {
+        count: &NondetRegLayout {
+            _super: &Reg { offset: 192 },
+        },
+        val: &NondetRegLayout {
+            _super: &Reg { offset: 193 },
+        },
+    },
 };
 pub const LAYOUT__780: &OneHot_3_Layout = &OneHot_3_Layout {
     _super: &[
         &NondetRegLayout {
-            _super: &Reg { offset: 196 },
-        },
-        &NondetRegLayout {
-            _super: &Reg { offset: 197 },
-        },
-        &NondetRegLayout {
             _super: &Reg { offset: 198 },
+        },
+        &NondetRegLayout {
+            _super: &Reg { offset: 199 },
+        },
+        &NondetRegLayout {
+            _super: &Reg { offset: 200 },
         },
     ],
 };
@@ -13562,13 +13586,13 @@ pub const LAYOUT__778: &PoseidonLoadIn_SuperLayout = &PoseidonLoadIn_SuperLayout
 pub const LAYOUT__840: &OneHot_3_Layout = &OneHot_3_Layout {
     _super: &[
         &NondetRegLayout {
-            _super: &Reg { offset: 199 },
-        },
-        &NondetRegLayout {
-            _super: &Reg { offset: 200 },
-        },
-        &NondetRegLayout {
             _super: &Reg { offset: 201 },
+        },
+        &NondetRegLayout {
+            _super: &Reg { offset: 202 },
+        },
+        &NondetRegLayout {
+            _super: &Reg { offset: 203 },
         },
     ],
 };
@@ -13790,6 +13814,14 @@ pub const LAYOUT__776: &Poseidon0StateArm2Layout = &Poseidon0StateArm2Layout {
         },
         val: &NondetRegLayout {
             _super: &Reg { offset: 191 },
+        },
+    },
+    _extra26: &ArgU8Layout {
+        count: &NondetRegLayout {
+            _super: &Reg { offset: 192 },
+        },
+        val: &NondetRegLayout {
+            _super: &Reg { offset: 193 },
         },
     },
 };
@@ -14083,6 +14115,14 @@ pub const LAYOUT__842: &Poseidon0StateArm3Layout = &Poseidon0StateArm3Layout {
             _super: &Reg { offset: 191 },
         },
     },
+    _extra50: &ArgU8Layout {
+        count: &NondetRegLayout {
+            _super: &Reg { offset: 192 },
+        },
+        val: &NondetRegLayout {
+            _super: &Reg { offset: 193 },
+        },
+    },
 };
 pub const LAYOUT__843: &Poseidon0StateArm4Layout = &Poseidon0StateArm4Layout {
     _super: LAYOUT__698,
@@ -14374,6 +14414,14 @@ pub const LAYOUT__843: &Poseidon0StateArm4Layout = &Poseidon0StateArm4Layout {
             _super: &Reg { offset: 191 },
         },
     },
+    _extra50: &ArgU8Layout {
+        count: &NondetRegLayout {
+            _super: &Reg { offset: 192 },
+        },
+        val: &NondetRegLayout {
+            _super: &Reg { offset: 193 },
+        },
+    },
 };
 pub const LAYOUT__850: &PoseidonCheckOut__0_SuperLayout =
     &PoseidonCheckOut__0_SuperLayout { goal: LAYOUT__752 };
@@ -14406,10 +14454,10 @@ pub const LAYOUT__848: &PoseidonCheckOutLayout = &PoseidonCheckOutLayout {
     _1: LAYOUT__849,
     is_normal: &IsZeroLayout {
         _super: &NondetRegLayout {
-            _super: &Reg { offset: 196 },
+            _super: &Reg { offset: 198 },
         },
         inv: &NondetRegLayout {
-            _super: &Reg { offset: 197 },
+            _super: &Reg { offset: 199 },
         },
     },
 };
@@ -14660,7 +14708,7 @@ pub const LAYOUT__861: &FieldToWordLayout = &FieldToWordLayout {
     low: LAYOUT__862,
     high: LAYOUT__863,
     low_is_zero: &NondetRegLayout {
-        _super: &Reg { offset: 196 },
+        _super: &Reg { offset: 198 },
     },
     _arguments_field_to_word__0: LAYOUT__864,
     _2: LAYOUT__865,
@@ -14725,7 +14773,7 @@ pub const LAYOUT__871: &FieldToWordLayout = &FieldToWordLayout {
     low: LAYOUT__872,
     high: LAYOUT__873,
     low_is_zero: &NondetRegLayout {
-        _super: &Reg { offset: 197 },
+        _super: &Reg { offset: 199 },
     },
     _arguments_field_to_word__0: LAYOUT__874,
     _2: LAYOUT__875,
@@ -14790,7 +14838,7 @@ pub const LAYOUT__881: &FieldToWordLayout = &FieldToWordLayout {
     low: LAYOUT__882,
     high: LAYOUT__883,
     low_is_zero: &NondetRegLayout {
-        _super: &Reg { offset: 198 },
+        _super: &Reg { offset: 200 },
     },
     _arguments_field_to_word__0: LAYOUT__884,
     _2: LAYOUT__885,
@@ -14845,7 +14893,7 @@ pub const LAYOUT__891: &FieldToWordLayout = &FieldToWordLayout {
     low: LAYOUT__892,
     high: LAYOUT__893,
     low_is_zero: &NondetRegLayout {
-        _super: &Reg { offset: 199 },
+        _super: &Reg { offset: 201 },
     },
     _arguments_field_to_word__0: LAYOUT__894,
     _2: LAYOUT__895,
@@ -14910,7 +14958,7 @@ pub const LAYOUT__900: &FieldToWordLayout = &FieldToWordLayout {
     low: LAYOUT__901,
     high: LAYOUT__902,
     low_is_zero: &NondetRegLayout {
-        _super: &Reg { offset: 200 },
+        _super: &Reg { offset: 202 },
     },
     _arguments_field_to_word__0: LAYOUT__903,
     _2: LAYOUT__904,
@@ -14975,7 +15023,7 @@ pub const LAYOUT__910: &FieldToWordLayout = &FieldToWordLayout {
     low: LAYOUT__911,
     high: LAYOUT__912,
     low_is_zero: &NondetRegLayout {
-        _super: &Reg { offset: 201 },
+        _super: &Reg { offset: 203 },
     },
     _arguments_field_to_word__0: LAYOUT__913,
     _2: LAYOUT__914,
@@ -15040,7 +15088,7 @@ pub const LAYOUT__920: &FieldToWordLayout = &FieldToWordLayout {
     low: LAYOUT__921,
     high: LAYOUT__922,
     low_is_zero: &NondetRegLayout {
-        _super: &Reg { offset: 202 },
+        _super: &Reg { offset: 204 },
     },
     _arguments_field_to_word__0: LAYOUT__923,
     _2: LAYOUT__924,
@@ -15105,7 +15153,7 @@ pub const LAYOUT__930: &FieldToWordLayout = &FieldToWordLayout {
     low: LAYOUT__931,
     high: LAYOUT__932,
     low_is_zero: &NondetRegLayout {
-        _super: &Reg { offset: 203 },
+        _super: &Reg { offset: 205 },
     },
     _arguments_field_to_word__0: LAYOUT__933,
     _2: LAYOUT__934,
@@ -15133,14 +15181,11 @@ pub const LAYOUT__858: &PoseidonStoreOutLayout = &PoseidonStoreOutLayout {
     _1: LAYOUT__859,
     is_normal: &IsZeroLayout {
         _super: &NondetRegLayout {
-            _super: &Reg { offset: 204 },
+            _super: &Reg { offset: 206 },
         },
         inv: &NondetRegLayout {
-            _super: &Reg { offset: 205 },
+            _super: &Reg { offset: 207 },
         },
-    },
-    ext_inv: &NondetExtRegLayout {
-        _super: &Reg { offset: 206 },
     },
 };
 pub const LAYOUT__846: &PoseidonDoOut_SuperLayout = &PoseidonDoOut_SuperLayout {
@@ -15176,6 +15221,14 @@ pub const LAYOUT__844: &Poseidon0StateArm5Layout = &Poseidon0StateArm5Layout {
             _super: &Reg { offset: 191 },
         },
     },
+    _extra2: &ArgU8Layout {
+        count: &NondetRegLayout {
+            _super: &Reg { offset: 192 },
+        },
+        val: &NondetRegLayout {
+            _super: &Reg { offset: 193 },
+        },
+    },
 };
 pub const LAYOUT__942: &PoseidonPaging_SuperLayout = &PoseidonPaging_SuperLayout {
     _super: LAYOUT__698,
@@ -15188,12 +15241,6 @@ pub const LAYOUT__942: &PoseidonPaging_SuperLayout = &PoseidonPaging_SuperLayout
 };
 pub const LAYOUT__944: &NondetRegLayout6LayoutArray = &[
     &NondetRegLayout {
-        _super: &Reg { offset: 198 },
-    },
-    &NondetRegLayout {
-        _super: &Reg { offset: 199 },
-    },
-    &NondetRegLayout {
         _super: &Reg { offset: 200 },
     },
     &NondetRegLayout {
@@ -15204,6 +15251,12 @@ pub const LAYOUT__944: &NondetRegLayout6LayoutArray = &[
     },
     &NondetRegLayout {
         _super: &Reg { offset: 203 },
+    },
+    &NondetRegLayout {
+        _super: &Reg { offset: 204 },
+    },
+    &NondetRegLayout {
+        _super: &Reg { offset: 205 },
     },
 ];
 pub const LAYOUT__943: &OneHot_6_Layout = &OneHot_6_Layout {
@@ -15223,25 +15276,7 @@ pub const LAYOUT__945: &IsU24Layout = &IsU24Layout {
     low16: LAYOUT__862,
     _0: LAYOUT__946,
 };
-pub const LAYOUT__947: &_Arguments_PoseidonPaging__1Layout = &_Arguments_PoseidonPaging__1Layout {
-    arg_u16: &[&ArgU16Layout {
-        count: &NondetRegLayout {
-            _super: &Reg { offset: 157 },
-        },
-        val: &NondetRegLayout {
-            _super: &Reg { offset: 76 },
-        },
-    }],
-    arg_u8: &[&ArgU8Layout {
-        count: &NondetRegLayout {
-            _super: &Reg { offset: 190 },
-        },
-        val: &NondetRegLayout {
-            _super: &Reg { offset: 191 },
-        },
-    }],
-};
-pub const LAYOUT__951: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__948: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 190 },
@@ -15251,32 +15286,65 @@ pub const LAYOUT__951: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__950: &IsU24Layout = &IsU24Layout {
+pub const LAYOUT__947: &IsU24Layout = &IsU24Layout {
     low16: LAYOUT__863,
-    _0: LAYOUT__951,
+    _0: LAYOUT__948,
 };
-pub const LAYOUT__949: &PoseidonPaging__1Arm0_SuperLayout =
-    &PoseidonPaging__1Arm0_SuperLayout { _0: LAYOUT__950 };
-pub const LAYOUT__952: &PoseidonPaging__1Arm1_SuperLayout =
-    &PoseidonPaging__1Arm1_SuperLayout { _0: LAYOUT__950 };
-pub const LAYOUT__948: &PoseidonPaging__1Layout = &PoseidonPaging__1Layout {
-    arm0: LAYOUT__949,
-    arm1: LAYOUT__952,
+pub const LAYOUT__949: &_Arguments_PoseidonPaging__2Layout = &_Arguments_PoseidonPaging__2Layout {
+    arg_u16: &[&ArgU16Layout {
+        count: &NondetRegLayout {
+            _super: &Reg { offset: 158 },
+        },
+        val: &NondetRegLayout {
+            _super: &Reg { offset: 159 },
+        },
+    }],
+    arg_u8: &[&ArgU8Layout {
+        count: &NondetRegLayout {
+            _super: &Reg { offset: 192 },
+        },
+        val: &NondetRegLayout {
+            _super: &Reg { offset: 193 },
+        },
+    }],
+};
+pub const LAYOUT__953: &NondetU8RegLayout = &NondetU8RegLayout {
+    arg: &ArgU8Layout {
+        count: &NondetRegLayout {
+            _super: &Reg { offset: 192 },
+        },
+        val: &NondetRegLayout {
+            _super: &Reg { offset: 193 },
+        },
+    },
+};
+pub const LAYOUT__952: &IsU24Layout = &IsU24Layout {
+    low16: LAYOUT__867,
+    _0: LAYOUT__953,
+};
+pub const LAYOUT__951: &PoseidonPaging__2Arm0_SuperLayout =
+    &PoseidonPaging__2Arm0_SuperLayout { _0: LAYOUT__952 };
+pub const LAYOUT__954: &PoseidonPaging__2Arm1_SuperLayout =
+    &PoseidonPaging__2Arm1_SuperLayout { _0: LAYOUT__952 };
+pub const LAYOUT__950: &PoseidonPaging__2Layout = &PoseidonPaging__2Layout {
+    arm0: LAYOUT__951,
+    arm1: LAYOUT__954,
 };
 pub const LAYOUT__941: &PoseidonPagingLayout = &PoseidonPagingLayout {
     _super: LAYOUT__942,
     cur_idx: &NondetRegLayout {
-        _super: &Reg { offset: 196 },
+        _super: &Reg { offset: 198 },
     },
     cur_mode: &NondetRegLayout {
-        _super: &Reg { offset: 197 },
+        _super: &Reg { offset: 199 },
     },
     mode_split: LAYOUT__943,
     _0: LAYOUT__945,
-    _arguments_poseidon_paging__1: LAYOUT__947,
-    _3: LAYOUT__948,
-    _4: &NondetRegLayout {
-        _super: &Reg { offset: 204 },
+    _1: LAYOUT__947,
+    _arguments_poseidon_paging__2: LAYOUT__949,
+    _4: LAYOUT__950,
+    _5: &NondetRegLayout {
+        _super: &Reg { offset: 206 },
     },
 };
 pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
@@ -15363,21 +15431,13 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
     },
     _extra24: &ArgU16Layout {
         count: &NondetRegLayout {
-            _super: &Reg { offset: 158 },
-        },
-        val: &NondetRegLayout {
-            _super: &Reg { offset: 159 },
-        },
-    },
-    _extra25: &ArgU16Layout {
-        count: &NondetRegLayout {
             _super: &Reg { offset: 160 },
         },
         val: &NondetRegLayout {
             _super: &Reg { offset: 84 },
         },
     },
-    _extra26: &ArgU16Layout {
+    _extra25: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 161 },
         },
@@ -15385,7 +15445,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 85 },
         },
     },
-    _extra27: &ArgU16Layout {
+    _extra26: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 162 },
         },
@@ -15393,7 +15453,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 163 },
         },
     },
-    _extra28: &ArgU16Layout {
+    _extra27: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 164 },
         },
@@ -15401,7 +15461,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 93 },
         },
     },
-    _extra29: &ArgU16Layout {
+    _extra28: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 165 },
         },
@@ -15409,7 +15469,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 94 },
         },
     },
-    _extra30: &ArgU16Layout {
+    _extra29: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 166 },
         },
@@ -15417,7 +15477,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 167 },
         },
     },
-    _extra31: &ArgU16Layout {
+    _extra30: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 168 },
         },
@@ -15425,7 +15485,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 102 },
         },
     },
-    _extra32: &ArgU16Layout {
+    _extra31: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 169 },
         },
@@ -15433,7 +15493,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 103 },
         },
     },
-    _extra33: &ArgU16Layout {
+    _extra32: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 170 },
         },
@@ -15441,7 +15501,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 171 },
         },
     },
-    _extra34: &ArgU16Layout {
+    _extra33: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 172 },
         },
@@ -15449,7 +15509,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 111 },
         },
     },
-    _extra35: &ArgU16Layout {
+    _extra34: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 173 },
         },
@@ -15457,7 +15517,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 112 },
         },
     },
-    _extra36: &ArgU16Layout {
+    _extra35: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 174 },
         },
@@ -15465,7 +15525,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 175 },
         },
     },
-    _extra37: &ArgU16Layout {
+    _extra36: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 176 },
         },
@@ -15473,7 +15533,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 120 },
         },
     },
-    _extra38: &ArgU16Layout {
+    _extra37: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 177 },
         },
@@ -15481,7 +15541,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 121 },
         },
     },
-    _extra39: &ArgU16Layout {
+    _extra38: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 178 },
         },
@@ -15489,7 +15549,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 179 },
         },
     },
-    _extra40: &ArgU16Layout {
+    _extra39: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 180 },
         },
@@ -15497,7 +15557,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 129 },
         },
     },
-    _extra41: &ArgU16Layout {
+    _extra40: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 181 },
         },
@@ -15505,7 +15565,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 130 },
         },
     },
-    _extra42: &ArgU16Layout {
+    _extra41: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 182 },
         },
@@ -15513,7 +15573,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 183 },
         },
     },
-    _extra43: &ArgU16Layout {
+    _extra42: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 184 },
         },
@@ -15521,7 +15581,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 138 },
         },
     },
-    _extra44: &ArgU16Layout {
+    _extra43: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 185 },
         },
@@ -15529,7 +15589,7 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
             _super: &Reg { offset: 139 },
         },
     },
-    _extra45: &ArgU16Layout {
+    _extra44: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 186 },
         },
@@ -15538,54 +15598,54 @@ pub const LAYOUT__940: &Poseidon0StateArm6Layout = &Poseidon0StateArm6Layout {
         },
     },
 };
-pub const LAYOUT__956: &PoseidonStoreState__0_SuperLayout = &PoseidonStoreState__0_SuperLayout {
+pub const LAYOUT__958: &PoseidonStoreState__0_SuperLayout = &PoseidonStoreState__0_SuperLayout {
     ftw: LAYOUT__861,
     mw: LAYOUT__869,
 };
-pub const LAYOUT__957: &PoseidonStoreState__0_SuperLayout = &PoseidonStoreState__0_SuperLayout {
+pub const LAYOUT__959: &PoseidonStoreState__0_SuperLayout = &PoseidonStoreState__0_SuperLayout {
     ftw: LAYOUT__871,
     mw: LAYOUT__879,
 };
-pub const LAYOUT__958: &PoseidonStoreState__0_SuperLayout = &PoseidonStoreState__0_SuperLayout {
+pub const LAYOUT__960: &PoseidonStoreState__0_SuperLayout = &PoseidonStoreState__0_SuperLayout {
     ftw: LAYOUT__881,
     mw: LAYOUT__889,
 };
-pub const LAYOUT__959: &PoseidonStoreState__0_SuperLayout = &PoseidonStoreState__0_SuperLayout {
+pub const LAYOUT__961: &PoseidonStoreState__0_SuperLayout = &PoseidonStoreState__0_SuperLayout {
     ftw: LAYOUT__891,
     mw: LAYOUT__898,
 };
-pub const LAYOUT__960: &PoseidonStoreState__0_SuperLayout = &PoseidonStoreState__0_SuperLayout {
+pub const LAYOUT__962: &PoseidonStoreState__0_SuperLayout = &PoseidonStoreState__0_SuperLayout {
     ftw: LAYOUT__900,
     mw: LAYOUT__908,
 };
-pub const LAYOUT__961: &PoseidonStoreState__0_SuperLayout = &PoseidonStoreState__0_SuperLayout {
+pub const LAYOUT__963: &PoseidonStoreState__0_SuperLayout = &PoseidonStoreState__0_SuperLayout {
     ftw: LAYOUT__910,
     mw: LAYOUT__918,
 };
-pub const LAYOUT__962: &PoseidonStoreState__0_SuperLayout = &PoseidonStoreState__0_SuperLayout {
+pub const LAYOUT__964: &PoseidonStoreState__0_SuperLayout = &PoseidonStoreState__0_SuperLayout {
     ftw: LAYOUT__920,
     mw: LAYOUT__928,
 };
-pub const LAYOUT__963: &PoseidonStoreState__0_SuperLayout = &PoseidonStoreState__0_SuperLayout {
+pub const LAYOUT__965: &PoseidonStoreState__0_SuperLayout = &PoseidonStoreState__0_SuperLayout {
     ftw: LAYOUT__930,
     mw: LAYOUT__938,
 };
-pub const LAYOUT__955: &PoseidonStoreState__0_SuperLayout8LayoutArray = &[
-    LAYOUT__956,
-    LAYOUT__957,
+pub const LAYOUT__957: &PoseidonStoreState__0_SuperLayout8LayoutArray = &[
     LAYOUT__958,
     LAYOUT__959,
     LAYOUT__960,
     LAYOUT__961,
     LAYOUT__962,
     LAYOUT__963,
+    LAYOUT__964,
+    LAYOUT__965,
 ];
-pub const LAYOUT__954: &PoseidonStoreStateLayout = &PoseidonStoreStateLayout {
+pub const LAYOUT__956: &PoseidonStoreStateLayout = &PoseidonStoreStateLayout {
     _super: LAYOUT__698,
-    _1: LAYOUT__955,
+    _1: LAYOUT__957,
 };
-pub const LAYOUT__953: &Poseidon0StateArm7Layout = &Poseidon0StateArm7Layout {
-    _super: LAYOUT__954,
+pub const LAYOUT__955: &Poseidon0StateArm7Layout = &Poseidon0StateArm7Layout {
+    _super: LAYOUT__956,
     _extra0: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 188 },
@@ -15602,6 +15662,14 @@ pub const LAYOUT__953: &Poseidon0StateArm7Layout = &Poseidon0StateArm7Layout {
             _super: &Reg { offset: 191 },
         },
     },
+    _extra2: &ArgU8Layout {
+        count: &NondetRegLayout {
+            _super: &Reg { offset: 192 },
+        },
+        val: &NondetRegLayout {
+            _super: &Reg { offset: 193 },
+        },
+    },
 };
 pub const LAYOUT__721: &Poseidon0StateLayout = &Poseidon0StateLayout {
     _super: LAYOUT__698,
@@ -15612,7 +15680,7 @@ pub const LAYOUT__721: &Poseidon0StateLayout = &Poseidon0StateLayout {
     arm4: LAYOUT__843,
     arm5: LAYOUT__844,
     arm6: LAYOUT__940,
-    arm7: LAYOUT__953,
+    arm7: LAYOUT__955,
 };
 pub const LAYOUT__696: &Poseidon0Layout = &Poseidon0Layout {
     _0: LAYOUT__697,
@@ -15620,7 +15688,7 @@ pub const LAYOUT__696: &Poseidon0Layout = &Poseidon0Layout {
     _arguments_poseidon0_state: LAYOUT__700,
     state_redef: LAYOUT__721,
 };
-pub const LAYOUT__965: &DoCycleTableLayout = &DoCycleTableLayout {
+pub const LAYOUT__967: &DoCycleTableLayout = &DoCycleTableLayout {
     arg1: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 68 },
@@ -15638,7 +15706,7 @@ pub const LAYOUT__965: &DoCycleTableLayout = &DoCycleTableLayout {
         },
     },
 };
-pub const LAYOUT__970: &SBoxLayout24LayoutArray = &[
+pub const LAYOUT__972: &SBoxLayout24LayoutArray = &[
     &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 78 },
@@ -15832,8 +15900,8 @@ pub const LAYOUT__970: &SBoxLayout24LayoutArray = &[
         },
     },
 ];
-pub const LAYOUT__969: &DoExtRoundLayout = &DoExtRoundLayout { _1: LAYOUT__970 };
-pub const LAYOUT__972: &NondetRegLayout8LayoutArray = &[
+pub const LAYOUT__971: &DoExtRoundLayout = &DoExtRoundLayout { _1: LAYOUT__972 };
+pub const LAYOUT__974: &NondetRegLayout8LayoutArray = &[
     &NondetRegLayout {
         _super: &Reg { offset: 126 },
     },
@@ -15859,14 +15927,14 @@ pub const LAYOUT__972: &NondetRegLayout8LayoutArray = &[
         _super: &Reg { offset: 133 },
     },
 ];
-pub const LAYOUT__971: &OneHot_8_Layout = &OneHot_8_Layout {
-    _super: LAYOUT__972,
+pub const LAYOUT__973: &OneHot_8_Layout = &OneHot_8_Layout {
+    _super: LAYOUT__974,
 };
-pub const LAYOUT__968: &DoExtRoundByIdxLayout = &DoExtRoundByIdxLayout {
-    _super: LAYOUT__969,
-    idx_hot: LAYOUT__971,
+pub const LAYOUT__970: &DoExtRoundByIdxLayout = &DoExtRoundByIdxLayout {
+    _super: LAYOUT__971,
+    idx_hot: LAYOUT__973,
 };
-pub const LAYOUT__967: &PoseidonExtRoundLayout = &PoseidonExtRoundLayout {
+pub const LAYOUT__969: &PoseidonExtRoundLayout = &PoseidonExtRoundLayout {
     _super: LAYOUT__698,
     is_round3: &IsZeroLayout {
         _super: &NondetRegLayout {
@@ -15892,9 +15960,9 @@ pub const LAYOUT__967: &PoseidonExtRoundLayout = &PoseidonExtRoundLayout {
             _super: &Reg { offset: 77 },
         },
     },
-    next_inner: LAYOUT__968,
+    next_inner: LAYOUT__970,
 };
-pub const LAYOUT__976: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__978: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 72 },
@@ -15904,7 +15972,7 @@ pub const LAYOUT__976: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__977: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__979: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 74 },
@@ -15914,7 +15982,7 @@ pub const LAYOUT__977: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__978: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__980: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 76 },
@@ -15924,7 +15992,7 @@ pub const LAYOUT__978: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__979: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__981: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 78 },
@@ -15934,7 +16002,7 @@ pub const LAYOUT__979: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__980: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__982: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 80 },
@@ -15944,7 +16012,7 @@ pub const LAYOUT__980: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__981: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__983: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 82 },
@@ -15954,7 +16022,7 @@ pub const LAYOUT__981: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__982: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__984: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 84 },
@@ -15964,7 +16032,7 @@ pub const LAYOUT__982: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__983: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__985: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 86 },
@@ -15974,7 +16042,7 @@ pub const LAYOUT__983: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__984: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__986: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 88 },
@@ -15984,7 +16052,7 @@ pub const LAYOUT__984: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__985: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__987: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 90 },
@@ -15994,7 +16062,7 @@ pub const LAYOUT__985: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__986: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__988: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 92 },
@@ -16004,7 +16072,7 @@ pub const LAYOUT__986: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__987: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__989: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 94 },
@@ -16014,7 +16082,7 @@ pub const LAYOUT__987: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__988: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__990: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 96 },
@@ -16024,7 +16092,7 @@ pub const LAYOUT__988: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__989: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__991: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 98 },
@@ -16034,7 +16102,7 @@ pub const LAYOUT__989: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__990: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__992: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 100 },
@@ -16044,7 +16112,7 @@ pub const LAYOUT__990: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__991: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__993: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 102 },
@@ -16054,7 +16122,7 @@ pub const LAYOUT__991: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__992: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__994: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 104 },
@@ -16064,7 +16132,7 @@ pub const LAYOUT__992: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__993: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__995: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 106 },
@@ -16074,7 +16142,7 @@ pub const LAYOUT__993: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__994: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__996: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 108 },
@@ -16084,7 +16152,7 @@ pub const LAYOUT__994: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__995: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__997: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 110 },
@@ -16094,7 +16162,7 @@ pub const LAYOUT__995: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__996: &DoIntRoundLayout = &DoIntRoundLayout {
+pub const LAYOUT__998: &DoIntRoundLayout = &DoIntRoundLayout {
     sbox: &SBoxLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 112 },
@@ -16104,9 +16172,7 @@ pub const LAYOUT__996: &DoIntRoundLayout = &DoIntRoundLayout {
         },
     },
 };
-pub const LAYOUT__975: &DoIntRoundLayout21LayoutArray = &[
-    LAYOUT__976,
-    LAYOUT__977,
+pub const LAYOUT__977: &DoIntRoundLayout21LayoutArray = &[
     LAYOUT__978,
     LAYOUT__979,
     LAYOUT__980,
@@ -16126,18 +16192,20 @@ pub const LAYOUT__975: &DoIntRoundLayout21LayoutArray = &[
     LAYOUT__994,
     LAYOUT__995,
     LAYOUT__996,
+    LAYOUT__997,
+    LAYOUT__998,
 ];
-pub const LAYOUT__974: &DoIntRoundsLayout = &DoIntRoundsLayout {
-    _super: LAYOUT__975,
+pub const LAYOUT__976: &DoIntRoundsLayout = &DoIntRoundsLayout {
+    _super: LAYOUT__977,
 };
-pub const LAYOUT__973: &PoseidonIntRoundsLayout = &PoseidonIntRoundsLayout {
+pub const LAYOUT__975: &PoseidonIntRoundsLayout = &PoseidonIntRoundsLayout {
     _super: LAYOUT__698,
-    next_inner: LAYOUT__974,
+    next_inner: LAYOUT__976,
 };
-pub const LAYOUT__966: &Poseidon1StateLayout = &Poseidon1StateLayout {
+pub const LAYOUT__968: &Poseidon1StateLayout = &Poseidon1StateLayout {
     _super: LAYOUT__698,
-    arm0: LAYOUT__967,
-    arm1: LAYOUT__973,
+    arm0: LAYOUT__969,
+    arm1: LAYOUT__975,
     arm2: LAYOUT__698,
     arm3: LAYOUT__698,
     arm4: LAYOUT__698,
@@ -16145,12 +16213,12 @@ pub const LAYOUT__966: &Poseidon1StateLayout = &Poseidon1StateLayout {
     arm6: LAYOUT__698,
     arm7: LAYOUT__698,
 };
-pub const LAYOUT__964: &Poseidon1Layout = &Poseidon1Layout {
-    _0: LAYOUT__965,
+pub const LAYOUT__966: &Poseidon1Layout = &Poseidon1Layout {
+    _0: LAYOUT__967,
     state: LAYOUT__698,
-    state_redef: LAYOUT__966,
+    state_redef: LAYOUT__968,
 };
-pub const LAYOUT__998: &DoCycleTableLayout = &DoCycleTableLayout {
+pub const LAYOUT__1000: &DoCycleTableLayout = &DoCycleTableLayout {
     arg1: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 187 },
@@ -16168,7 +16236,7 @@ pub const LAYOUT__998: &DoCycleTableLayout = &DoCycleTableLayout {
         },
     },
 };
-pub const LAYOUT__1000: &NondetRegLayout32LayoutArray = &[
+pub const LAYOUT__1002: &NondetRegLayout32LayoutArray = &[
     &NondetRegLayout {
         _super: &Reg { offset: 36 },
     },
@@ -16266,7 +16334,7 @@ pub const LAYOUT__1000: &NondetRegLayout32LayoutArray = &[
         _super: &Reg { offset: 67 },
     },
 ];
-pub const LAYOUT__1001: &NondetRegLayout32LayoutArray = &[
+pub const LAYOUT__1003: &NondetRegLayout32LayoutArray = &[
     &NondetRegLayout {
         _super: &Reg { offset: 68 },
     },
@@ -16364,7 +16432,7 @@ pub const LAYOUT__1001: &NondetRegLayout32LayoutArray = &[
         _super: &Reg { offset: 99 },
     },
 ];
-pub const LAYOUT__1002: &NondetRegLayout32LayoutArray = &[
+pub const LAYOUT__1004: &NondetRegLayout32LayoutArray = &[
     &NondetRegLayout {
         _super: &Reg { offset: 100 },
     },
@@ -16462,7 +16530,7 @@ pub const LAYOUT__1002: &NondetRegLayout32LayoutArray = &[
         _super: &Reg { offset: 131 },
     },
 ];
-pub const LAYOUT__999: &ShaStateLayout = &ShaStateLayout {
+pub const LAYOUT__1001: &ShaStateLayout = &ShaStateLayout {
     state_in_addr: &NondetRegLayout {
         _super: &Reg { offset: 29 },
     },
@@ -16484,11 +16552,11 @@ pub const LAYOUT__999: &ShaStateLayout = &ShaStateLayout {
     next_state: &NondetRegLayout {
         _super: &Reg { offset: 35 },
     },
-    a: LAYOUT__1000,
-    e: LAYOUT__1001,
-    w: LAYOUT__1002,
+    a: LAYOUT__1002,
+    e: LAYOUT__1003,
+    w: LAYOUT__1004,
 };
-pub const LAYOUT__1005: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1007: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 132 },
     },
@@ -16505,7 +16573,7 @@ pub const LAYOUT__1005: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 136 },
     },
 };
-pub const LAYOUT__1006: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1008: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 137 },
     },
@@ -16522,7 +16590,7 @@ pub const LAYOUT__1006: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 140 },
     },
 };
-pub const LAYOUT__1007: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1009: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 141 },
     },
@@ -16539,7 +16607,7 @@ pub const LAYOUT__1007: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 145 },
     },
 };
-pub const LAYOUT__1008: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1010: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 146 },
     },
@@ -16556,7 +16624,7 @@ pub const LAYOUT__1008: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 149 },
     },
 };
-pub const LAYOUT__1009: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1011: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 150 },
     },
@@ -16573,7 +16641,7 @@ pub const LAYOUT__1009: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 154 },
     },
 };
-pub const LAYOUT__1010: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1012: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 155 },
     },
@@ -16590,7 +16658,7 @@ pub const LAYOUT__1010: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 158 },
     },
 };
-pub const LAYOUT__1011: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1013: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 159 },
     },
@@ -16607,7 +16675,7 @@ pub const LAYOUT__1011: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 163 },
     },
 };
-pub const LAYOUT__1012: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1014: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 164 },
     },
@@ -16624,7 +16692,7 @@ pub const LAYOUT__1012: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 167 },
     },
 };
-pub const LAYOUT__1013: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1015: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 168 },
     },
@@ -16641,7 +16709,7 @@ pub const LAYOUT__1013: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 172 },
     },
 };
-pub const LAYOUT__1014: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1016: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 173 },
     },
@@ -16658,9 +16726,7 @@ pub const LAYOUT__1014: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 176 },
     },
 };
-pub const LAYOUT__1004: &MemoryArgLayout10LayoutArray = &[
-    LAYOUT__1005,
-    LAYOUT__1006,
+pub const LAYOUT__1006: &MemoryArgLayout10LayoutArray = &[
     LAYOUT__1007,
     LAYOUT__1008,
     LAYOUT__1009,
@@ -16669,8 +16735,10 @@ pub const LAYOUT__1004: &MemoryArgLayout10LayoutArray = &[
     LAYOUT__1012,
     LAYOUT__1013,
     LAYOUT__1014,
+    LAYOUT__1015,
+    LAYOUT__1016,
 ];
-pub const LAYOUT__1015: &CycleArgLayout5LayoutArray = &[
+pub const LAYOUT__1017: &CycleArgLayout5LayoutArray = &[
     &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 177 },
@@ -16712,37 +16780,37 @@ pub const LAYOUT__1015: &CycleArgLayout5LayoutArray = &[
         },
     },
 ];
-pub const LAYOUT__1003: &_Arguments_Sha0StateLayout = &_Arguments_Sha0StateLayout {
-    memory_arg: LAYOUT__1004,
-    cycle_arg: LAYOUT__1015,
+pub const LAYOUT__1005: &_Arguments_Sha0StateLayout = &_Arguments_Sha0StateLayout {
+    memory_arg: LAYOUT__1006,
+    cycle_arg: LAYOUT__1017,
 };
-pub const LAYOUT__1020: &MemoryIOLayout = &MemoryIOLayout {
-    old_txn: LAYOUT__1005,
-    new_txn: LAYOUT__1006,
-};
-pub const LAYOUT__1022: &IsCycleLayout = &IsCycleLayout {
-    arg: &CycleArgLayout {
-        count: &NondetRegLayout {
-            _super: &Reg { offset: 177 },
-        },
-        cycle: &NondetRegLayout {
-            _super: &Reg { offset: 178 },
-        },
-    },
-};
-pub const LAYOUT__1021: &IsForwardLayout = &IsForwardLayout { _0: LAYOUT__1022 };
-pub const LAYOUT__1019: &MemoryReadLayout = &MemoryReadLayout {
-    io: LAYOUT__1020,
-    _0: LAYOUT__1021,
-};
-pub const LAYOUT__1018: &ReadAddrLayout = &ReadAddrLayout {
-    addr32: LAYOUT__1019,
-};
-pub const LAYOUT__1025: &MemoryIOLayout = &MemoryIOLayout {
+pub const LAYOUT__1022: &MemoryIOLayout = &MemoryIOLayout {
     old_txn: LAYOUT__1007,
     new_txn: LAYOUT__1008,
 };
-pub const LAYOUT__1027: &IsCycleLayout = &IsCycleLayout {
+pub const LAYOUT__1024: &IsCycleLayout = &IsCycleLayout {
+    arg: &CycleArgLayout {
+        count: &NondetRegLayout {
+            _super: &Reg { offset: 177 },
+        },
+        cycle: &NondetRegLayout {
+            _super: &Reg { offset: 178 },
+        },
+    },
+};
+pub const LAYOUT__1023: &IsForwardLayout = &IsForwardLayout { _0: LAYOUT__1024 };
+pub const LAYOUT__1021: &MemoryReadLayout = &MemoryReadLayout {
+    io: LAYOUT__1022,
+    _0: LAYOUT__1023,
+};
+pub const LAYOUT__1020: &ReadAddrLayout = &ReadAddrLayout {
+    addr32: LAYOUT__1021,
+};
+pub const LAYOUT__1027: &MemoryIOLayout = &MemoryIOLayout {
+    old_txn: LAYOUT__1009,
+    new_txn: LAYOUT__1010,
+};
+pub const LAYOUT__1029: &IsCycleLayout = &IsCycleLayout {
     arg: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 179 },
@@ -16752,19 +16820,19 @@ pub const LAYOUT__1027: &IsCycleLayout = &IsCycleLayout {
         },
     },
 };
-pub const LAYOUT__1026: &IsForwardLayout = &IsForwardLayout { _0: LAYOUT__1027 };
-pub const LAYOUT__1024: &MemoryReadLayout = &MemoryReadLayout {
-    io: LAYOUT__1025,
-    _0: LAYOUT__1026,
+pub const LAYOUT__1028: &IsForwardLayout = &IsForwardLayout { _0: LAYOUT__1029 };
+pub const LAYOUT__1026: &MemoryReadLayout = &MemoryReadLayout {
+    io: LAYOUT__1027,
+    _0: LAYOUT__1028,
 };
-pub const LAYOUT__1023: &ReadAddrLayout = &ReadAddrLayout {
-    addr32: LAYOUT__1024,
+pub const LAYOUT__1025: &ReadAddrLayout = &ReadAddrLayout {
+    addr32: LAYOUT__1026,
 };
-pub const LAYOUT__1030: &MemoryIOLayout = &MemoryIOLayout {
-    old_txn: LAYOUT__1009,
-    new_txn: LAYOUT__1010,
+pub const LAYOUT__1032: &MemoryIOLayout = &MemoryIOLayout {
+    old_txn: LAYOUT__1011,
+    new_txn: LAYOUT__1012,
 };
-pub const LAYOUT__1032: &IsCycleLayout = &IsCycleLayout {
+pub const LAYOUT__1034: &IsCycleLayout = &IsCycleLayout {
     arg: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 181 },
@@ -16774,19 +16842,19 @@ pub const LAYOUT__1032: &IsCycleLayout = &IsCycleLayout {
         },
     },
 };
-pub const LAYOUT__1031: &IsForwardLayout = &IsForwardLayout { _0: LAYOUT__1032 };
-pub const LAYOUT__1029: &MemoryReadLayout = &MemoryReadLayout {
-    io: LAYOUT__1030,
-    _0: LAYOUT__1031,
+pub const LAYOUT__1033: &IsForwardLayout = &IsForwardLayout { _0: LAYOUT__1034 };
+pub const LAYOUT__1031: &MemoryReadLayout = &MemoryReadLayout {
+    io: LAYOUT__1032,
+    _0: LAYOUT__1033,
 };
-pub const LAYOUT__1028: &ReadAddrLayout = &ReadAddrLayout {
-    addr32: LAYOUT__1029,
+pub const LAYOUT__1030: &ReadAddrLayout = &ReadAddrLayout {
+    addr32: LAYOUT__1031,
 };
-pub const LAYOUT__1034: &MemoryIOLayout = &MemoryIOLayout {
-    old_txn: LAYOUT__1011,
-    new_txn: LAYOUT__1012,
+pub const LAYOUT__1036: &MemoryIOLayout = &MemoryIOLayout {
+    old_txn: LAYOUT__1013,
+    new_txn: LAYOUT__1014,
 };
-pub const LAYOUT__1036: &IsCycleLayout = &IsCycleLayout {
+pub const LAYOUT__1038: &IsCycleLayout = &IsCycleLayout {
     arg: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 183 },
@@ -16796,16 +16864,16 @@ pub const LAYOUT__1036: &IsCycleLayout = &IsCycleLayout {
         },
     },
 };
-pub const LAYOUT__1035: &IsForwardLayout = &IsForwardLayout { _0: LAYOUT__1036 };
-pub const LAYOUT__1033: &MemoryReadLayout = &MemoryReadLayout {
-    io: LAYOUT__1034,
-    _0: LAYOUT__1035,
+pub const LAYOUT__1037: &IsForwardLayout = &IsForwardLayout { _0: LAYOUT__1038 };
+pub const LAYOUT__1035: &MemoryReadLayout = &MemoryReadLayout {
+    io: LAYOUT__1036,
+    _0: LAYOUT__1037,
 };
-pub const LAYOUT__1039: &MemoryIOLayout = &MemoryIOLayout {
-    old_txn: LAYOUT__1013,
-    new_txn: LAYOUT__1014,
+pub const LAYOUT__1041: &MemoryIOLayout = &MemoryIOLayout {
+    old_txn: LAYOUT__1015,
+    new_txn: LAYOUT__1016,
 };
-pub const LAYOUT__1041: &IsCycleLayout = &IsCycleLayout {
+pub const LAYOUT__1043: &IsCycleLayout = &IsCycleLayout {
     arg: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 185 },
@@ -16815,32 +16883,32 @@ pub const LAYOUT__1041: &IsCycleLayout = &IsCycleLayout {
         },
     },
 };
-pub const LAYOUT__1040: &IsForwardLayout = &IsForwardLayout { _0: LAYOUT__1041 };
-pub const LAYOUT__1038: &MemoryReadLayout = &MemoryReadLayout {
-    io: LAYOUT__1039,
-    _0: LAYOUT__1040,
+pub const LAYOUT__1042: &IsForwardLayout = &IsForwardLayout { _0: LAYOUT__1043 };
+pub const LAYOUT__1040: &MemoryReadLayout = &MemoryReadLayout {
+    io: LAYOUT__1041,
+    _0: LAYOUT__1042,
 };
-pub const LAYOUT__1037: &ReadAddrLayout = &ReadAddrLayout {
-    addr32: LAYOUT__1038,
+pub const LAYOUT__1039: &ReadAddrLayout = &ReadAddrLayout {
+    addr32: LAYOUT__1040,
 };
-pub const LAYOUT__1017: &ShaEcallLayout = &ShaEcallLayout {
-    _super: LAYOUT__999,
-    state_in_addr: LAYOUT__1018,
-    state_out_addr: LAYOUT__1023,
-    data_addr: LAYOUT__1028,
-    _0: LAYOUT__1033,
-    k_addr: LAYOUT__1037,
-};
-pub const LAYOUT__1044: &MemoryWriteLayout = &MemoryWriteLayout {
-    io: LAYOUT__1030,
-    _0: LAYOUT__1031,
-};
-pub const LAYOUT__1045: &MemoryWriteLayout = &MemoryWriteLayout {
-    io: LAYOUT__1034,
+pub const LAYOUT__1019: &ShaEcallLayout = &ShaEcallLayout {
+    _super: LAYOUT__1001,
+    state_in_addr: LAYOUT__1020,
+    state_out_addr: LAYOUT__1025,
+    data_addr: LAYOUT__1030,
     _0: LAYOUT__1035,
+    k_addr: LAYOUT__1039,
 };
-pub const LAYOUT__1043: &ShaLoadStateLayout = &ShaLoadStateLayout {
-    _super: LAYOUT__999,
+pub const LAYOUT__1046: &MemoryWriteLayout = &MemoryWriteLayout {
+    io: LAYOUT__1032,
+    _0: LAYOUT__1033,
+};
+pub const LAYOUT__1047: &MemoryWriteLayout = &MemoryWriteLayout {
+    io: LAYOUT__1036,
+    _0: LAYOUT__1037,
+};
+pub const LAYOUT__1045: &ShaLoadStateLayout = &ShaLoadStateLayout {
+    _super: LAYOUT__1001,
     last_round: &IsZeroLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 191 },
@@ -16857,15 +16925,15 @@ pub const LAYOUT__1043: &ShaLoadStateLayout = &ShaLoadStateLayout {
             _super: &Reg { offset: 194 },
         },
     },
-    a32: LAYOUT__1019,
-    e32: LAYOUT__1024,
-    _0: LAYOUT__1044,
-    _1: LAYOUT__1045,
+    a32: LAYOUT__1021,
+    e32: LAYOUT__1026,
+    _0: LAYOUT__1046,
+    _1: LAYOUT__1047,
 };
-pub const LAYOUT__1042: &Sha0StateArm1Layout = &Sha0StateArm1Layout {
-    _super: LAYOUT__1043,
-    _extra0: LAYOUT__1013,
-    _extra1: LAYOUT__1014,
+pub const LAYOUT__1044: &Sha0StateArm1Layout = &Sha0StateArm1Layout {
+    _super: LAYOUT__1045,
+    _extra0: LAYOUT__1015,
+    _extra1: LAYOUT__1016,
     _extra2: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 185 },
@@ -16875,10 +16943,10 @@ pub const LAYOUT__1042: &Sha0StateArm1Layout = &Sha0StateArm1Layout {
         },
     },
 };
-pub const LAYOUT__1049: &UnpackReg_32__16_Layout = &UnpackReg_32__16_Layout {
-    _super: LAYOUT__1000,
+pub const LAYOUT__1051: &UnpackReg_32__16_Layout = &UnpackReg_32__16_Layout {
+    _super: LAYOUT__1002,
 };
-pub const LAYOUT__1050: &CarryExtractLayout = &CarryExtractLayout {
+pub const LAYOUT__1052: &CarryExtractLayout = &CarryExtractLayout {
     bit0: &NondetRegLayout {
         _super: &Reg { offset: 193 },
     },
@@ -16889,7 +16957,7 @@ pub const LAYOUT__1050: &CarryExtractLayout = &CarryExtractLayout {
         _super: &Reg { offset: 195 },
     },
 };
-pub const LAYOUT__1051: &CarryExtractLayout = &CarryExtractLayout {
+pub const LAYOUT__1053: &CarryExtractLayout = &CarryExtractLayout {
     bit0: &NondetRegLayout {
         _super: &Reg { offset: 196 },
     },
@@ -16900,15 +16968,15 @@ pub const LAYOUT__1051: &CarryExtractLayout = &CarryExtractLayout {
         _super: &Reg { offset: 198 },
     },
 };
-pub const LAYOUT__1048: &CarryAndExpandLayout = &CarryAndExpandLayout {
-    _super: LAYOUT__1049,
-    low_carry: LAYOUT__1050,
-    high_carry: LAYOUT__1051,
+pub const LAYOUT__1050: &CarryAndExpandLayout = &CarryAndExpandLayout {
+    _super: LAYOUT__1051,
+    low_carry: LAYOUT__1052,
+    high_carry: LAYOUT__1053,
 };
-pub const LAYOUT__1053: &UnpackReg_32__16_Layout = &UnpackReg_32__16_Layout {
-    _super: LAYOUT__1001,
+pub const LAYOUT__1055: &UnpackReg_32__16_Layout = &UnpackReg_32__16_Layout {
+    _super: LAYOUT__1003,
 };
-pub const LAYOUT__1054: &CarryExtractLayout = &CarryExtractLayout {
+pub const LAYOUT__1056: &CarryExtractLayout = &CarryExtractLayout {
     bit0: &NondetRegLayout {
         _super: &Reg { offset: 199 },
     },
@@ -16919,7 +16987,7 @@ pub const LAYOUT__1054: &CarryExtractLayout = &CarryExtractLayout {
         _super: &Reg { offset: 201 },
     },
 };
-pub const LAYOUT__1055: &CarryExtractLayout = &CarryExtractLayout {
+pub const LAYOUT__1057: &CarryExtractLayout = &CarryExtractLayout {
     bit0: &NondetRegLayout {
         _super: &Reg { offset: 202 },
     },
@@ -16930,13 +16998,13 @@ pub const LAYOUT__1055: &CarryExtractLayout = &CarryExtractLayout {
         _super: &Reg { offset: 204 },
     },
 };
-pub const LAYOUT__1052: &CarryAndExpandLayout = &CarryAndExpandLayout {
-    _super: LAYOUT__1053,
-    low_carry: LAYOUT__1054,
-    high_carry: LAYOUT__1055,
+pub const LAYOUT__1054: &CarryAndExpandLayout = &CarryAndExpandLayout {
+    _super: LAYOUT__1055,
+    low_carry: LAYOUT__1056,
+    high_carry: LAYOUT__1057,
 };
-pub const LAYOUT__1047: &ShaLoadDataLayout = &ShaLoadDataLayout {
-    _super: LAYOUT__999,
+pub const LAYOUT__1049: &ShaLoadDataLayout = &ShaLoadDataLayout {
+    _super: LAYOUT__1001,
     last_round: &IsZeroLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 191 },
@@ -16945,20 +17013,20 @@ pub const LAYOUT__1047: &ShaLoadDataLayout = &ShaLoadDataLayout {
             _super: &Reg { offset: 192 },
         },
     },
-    k: LAYOUT__1019,
-    w_mem: LAYOUT__1024,
-    w_bits: LAYOUT__1002,
-    a: LAYOUT__1048,
-    e: LAYOUT__1052,
+    k: LAYOUT__1021,
+    w_mem: LAYOUT__1026,
+    w_bits: LAYOUT__1004,
+    a: LAYOUT__1050,
+    e: LAYOUT__1054,
 };
-pub const LAYOUT__1046: &Sha0StateArm2Layout = &Sha0StateArm2Layout {
-    _super: LAYOUT__1047,
-    _extra0: LAYOUT__1009,
-    _extra1: LAYOUT__1010,
-    _extra2: LAYOUT__1011,
-    _extra3: LAYOUT__1012,
-    _extra4: LAYOUT__1013,
-    _extra5: LAYOUT__1014,
+pub const LAYOUT__1048: &Sha0StateArm2Layout = &Sha0StateArm2Layout {
+    _super: LAYOUT__1049,
+    _extra0: LAYOUT__1011,
+    _extra1: LAYOUT__1012,
+    _extra2: LAYOUT__1013,
+    _extra3: LAYOUT__1014,
+    _extra4: LAYOUT__1015,
+    _extra5: LAYOUT__1016,
     _extra6: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 181 },
@@ -16984,20 +17052,20 @@ pub const LAYOUT__1046: &Sha0StateArm2Layout = &Sha0StateArm2Layout {
         },
     },
 };
-pub const LAYOUT__1059: &UnpackReg_32__16_Layout = &UnpackReg_32__16_Layout {
-    _super: LAYOUT__1002,
-};
-pub const LAYOUT__1058: &CarryAndExpandLayout = &CarryAndExpandLayout {
-    _super: LAYOUT__1059,
-    low_carry: LAYOUT__1050,
-    high_carry: LAYOUT__1051,
+pub const LAYOUT__1061: &UnpackReg_32__16_Layout = &UnpackReg_32__16_Layout {
+    _super: LAYOUT__1004,
 };
 pub const LAYOUT__1060: &CarryAndExpandLayout = &CarryAndExpandLayout {
-    _super: LAYOUT__1049,
-    low_carry: LAYOUT__1054,
-    high_carry: LAYOUT__1055,
+    _super: LAYOUT__1061,
+    low_carry: LAYOUT__1052,
+    high_carry: LAYOUT__1053,
 };
-pub const LAYOUT__1062: &CarryExtractLayout = &CarryExtractLayout {
+pub const LAYOUT__1062: &CarryAndExpandLayout = &CarryAndExpandLayout {
+    _super: LAYOUT__1051,
+    low_carry: LAYOUT__1056,
+    high_carry: LAYOUT__1057,
+};
+pub const LAYOUT__1064: &CarryExtractLayout = &CarryExtractLayout {
     bit0: &NondetRegLayout {
         _super: &Reg { offset: 205 },
     },
@@ -17008,7 +17076,7 @@ pub const LAYOUT__1062: &CarryExtractLayout = &CarryExtractLayout {
         _super: &Reg { offset: 207 },
     },
 };
-pub const LAYOUT__1063: &CarryExtractLayout = &CarryExtractLayout {
+pub const LAYOUT__1065: &CarryExtractLayout = &CarryExtractLayout {
     bit0: &NondetRegLayout {
         _super: &Reg { offset: 208 },
     },
@@ -17019,13 +17087,13 @@ pub const LAYOUT__1063: &CarryExtractLayout = &CarryExtractLayout {
         _super: &Reg { offset: 210 },
     },
 };
-pub const LAYOUT__1061: &CarryAndExpandLayout = &CarryAndExpandLayout {
-    _super: LAYOUT__1053,
-    low_carry: LAYOUT__1062,
-    high_carry: LAYOUT__1063,
+pub const LAYOUT__1063: &CarryAndExpandLayout = &CarryAndExpandLayout {
+    _super: LAYOUT__1055,
+    low_carry: LAYOUT__1064,
+    high_carry: LAYOUT__1065,
 };
-pub const LAYOUT__1057: &ShaMixLayout = &ShaMixLayout {
-    _super: LAYOUT__999,
+pub const LAYOUT__1059: &ShaMixLayout = &ShaMixLayout {
+    _super: LAYOUT__1001,
     last_round: &IsZeroLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 191 },
@@ -17034,21 +17102,21 @@ pub const LAYOUT__1057: &ShaMixLayout = &ShaMixLayout {
             _super: &Reg { offset: 192 },
         },
     },
-    k: LAYOUT__1019,
-    w_bits: LAYOUT__1058,
-    a: LAYOUT__1060,
-    e: LAYOUT__1061,
+    k: LAYOUT__1021,
+    w_bits: LAYOUT__1060,
+    a: LAYOUT__1062,
+    e: LAYOUT__1063,
 };
-pub const LAYOUT__1056: &Sha0StateArm3Layout = &Sha0StateArm3Layout {
-    _super: LAYOUT__1057,
-    _extra0: LAYOUT__1007,
-    _extra1: LAYOUT__1008,
-    _extra2: LAYOUT__1009,
-    _extra3: LAYOUT__1010,
-    _extra4: LAYOUT__1011,
-    _extra5: LAYOUT__1012,
-    _extra6: LAYOUT__1013,
-    _extra7: LAYOUT__1014,
+pub const LAYOUT__1058: &Sha0StateArm3Layout = &Sha0StateArm3Layout {
+    _super: LAYOUT__1059,
+    _extra0: LAYOUT__1009,
+    _extra1: LAYOUT__1010,
+    _extra2: LAYOUT__1011,
+    _extra3: LAYOUT__1012,
+    _extra4: LAYOUT__1013,
+    _extra5: LAYOUT__1014,
+    _extra6: LAYOUT__1015,
+    _extra7: LAYOUT__1016,
     _extra8: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 179 },
@@ -17082,7 +17150,7 @@ pub const LAYOUT__1056: &Sha0StateArm3Layout = &Sha0StateArm3Layout {
         },
     },
 };
-pub const LAYOUT__1067: &CarryExtractLayout = &CarryExtractLayout {
+pub const LAYOUT__1069: &CarryExtractLayout = &CarryExtractLayout {
     bit0: &NondetRegLayout {
         _super: &Reg { offset: 195 },
     },
@@ -17093,7 +17161,7 @@ pub const LAYOUT__1067: &CarryExtractLayout = &CarryExtractLayout {
         _super: &Reg { offset: 197 },
     },
 };
-pub const LAYOUT__1068: &CarryExtractLayout = &CarryExtractLayout {
+pub const LAYOUT__1070: &CarryExtractLayout = &CarryExtractLayout {
     bit0: &NondetRegLayout {
         _super: &Reg { offset: 198 },
     },
@@ -17104,12 +17172,12 @@ pub const LAYOUT__1068: &CarryExtractLayout = &CarryExtractLayout {
         _super: &Reg { offset: 200 },
     },
 };
-pub const LAYOUT__1066: &CarryAndExpandLayout = &CarryAndExpandLayout {
-    _super: LAYOUT__1049,
-    low_carry: LAYOUT__1067,
-    high_carry: LAYOUT__1068,
+pub const LAYOUT__1068: &CarryAndExpandLayout = &CarryAndExpandLayout {
+    _super: LAYOUT__1051,
+    low_carry: LAYOUT__1069,
+    high_carry: LAYOUT__1070,
 };
-pub const LAYOUT__1070: &CarryExtractLayout = &CarryExtractLayout {
+pub const LAYOUT__1072: &CarryExtractLayout = &CarryExtractLayout {
     bit0: &NondetRegLayout {
         _super: &Reg { offset: 201 },
     },
@@ -17120,7 +17188,7 @@ pub const LAYOUT__1070: &CarryExtractLayout = &CarryExtractLayout {
         _super: &Reg { offset: 203 },
     },
 };
-pub const LAYOUT__1071: &CarryExtractLayout = &CarryExtractLayout {
+pub const LAYOUT__1073: &CarryExtractLayout = &CarryExtractLayout {
     bit0: &NondetRegLayout {
         _super: &Reg { offset: 204 },
     },
@@ -17131,21 +17199,21 @@ pub const LAYOUT__1071: &CarryExtractLayout = &CarryExtractLayout {
         _super: &Reg { offset: 206 },
     },
 };
-pub const LAYOUT__1069: &CarryAndExpandLayout = &CarryAndExpandLayout {
-    _super: LAYOUT__1053,
-    low_carry: LAYOUT__1070,
-    high_carry: LAYOUT__1071,
+pub const LAYOUT__1071: &CarryAndExpandLayout = &CarryAndExpandLayout {
+    _super: LAYOUT__1055,
+    low_carry: LAYOUT__1072,
+    high_carry: LAYOUT__1073,
 };
-pub const LAYOUT__1072: &MemoryWriteLayout = &MemoryWriteLayout {
-    io: LAYOUT__1020,
-    _0: LAYOUT__1021,
+pub const LAYOUT__1074: &MemoryWriteLayout = &MemoryWriteLayout {
+    io: LAYOUT__1022,
+    _0: LAYOUT__1023,
 };
-pub const LAYOUT__1073: &MemoryWriteLayout = &MemoryWriteLayout {
-    io: LAYOUT__1025,
-    _0: LAYOUT__1026,
+pub const LAYOUT__1075: &MemoryWriteLayout = &MemoryWriteLayout {
+    io: LAYOUT__1027,
+    _0: LAYOUT__1028,
 };
-pub const LAYOUT__1065: &ShaStoreStateLayout = &ShaStoreStateLayout {
-    _super: LAYOUT__999,
+pub const LAYOUT__1067: &ShaStoreStateLayout = &ShaStoreStateLayout {
+    _super: LAYOUT__1001,
     last_round: &IsZeroLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 191 },
@@ -17162,19 +17230,19 @@ pub const LAYOUT__1065: &ShaStoreStateLayout = &ShaStoreStateLayout {
             _super: &Reg { offset: 194 },
         },
     },
-    a: LAYOUT__1066,
-    e: LAYOUT__1069,
-    _1: LAYOUT__1072,
-    _2: LAYOUT__1073,
+    a: LAYOUT__1068,
+    e: LAYOUT__1071,
+    _1: LAYOUT__1074,
+    _2: LAYOUT__1075,
 };
-pub const LAYOUT__1064: &Sha0StateArm4Layout = &Sha0StateArm4Layout {
-    _super: LAYOUT__1065,
-    _extra0: LAYOUT__1009,
-    _extra1: LAYOUT__1010,
-    _extra2: LAYOUT__1011,
-    _extra3: LAYOUT__1012,
-    _extra4: LAYOUT__1013,
-    _extra5: LAYOUT__1014,
+pub const LAYOUT__1066: &Sha0StateArm4Layout = &Sha0StateArm4Layout {
+    _super: LAYOUT__1067,
+    _extra0: LAYOUT__1011,
+    _extra1: LAYOUT__1012,
+    _extra2: LAYOUT__1013,
+    _extra3: LAYOUT__1014,
+    _extra4: LAYOUT__1015,
+    _extra5: LAYOUT__1016,
     _extra6: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 181 },
@@ -17200,18 +17268,18 @@ pub const LAYOUT__1064: &Sha0StateArm4Layout = &Sha0StateArm4Layout {
         },
     },
 };
-pub const LAYOUT__1074: &Sha0StateArm5Layout = &Sha0StateArm5Layout {
-    _super: LAYOUT__999,
-    _extra0: LAYOUT__1005,
-    _extra1: LAYOUT__1006,
-    _extra2: LAYOUT__1007,
-    _extra3: LAYOUT__1008,
-    _extra4: LAYOUT__1009,
-    _extra5: LAYOUT__1010,
-    _extra6: LAYOUT__1011,
-    _extra7: LAYOUT__1012,
-    _extra8: LAYOUT__1013,
-    _extra9: LAYOUT__1014,
+pub const LAYOUT__1076: &Sha0StateArm5Layout = &Sha0StateArm5Layout {
+    _super: LAYOUT__1001,
+    _extra0: LAYOUT__1007,
+    _extra1: LAYOUT__1008,
+    _extra2: LAYOUT__1009,
+    _extra3: LAYOUT__1010,
+    _extra4: LAYOUT__1011,
+    _extra5: LAYOUT__1012,
+    _extra6: LAYOUT__1013,
+    _extra7: LAYOUT__1014,
+    _extra8: LAYOUT__1015,
+    _extra9: LAYOUT__1016,
     _extra10: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 177 },
@@ -17253,18 +17321,18 @@ pub const LAYOUT__1074: &Sha0StateArm5Layout = &Sha0StateArm5Layout {
         },
     },
 };
-pub const LAYOUT__1075: &Sha0StateArm6Layout = &Sha0StateArm6Layout {
-    _super: LAYOUT__999,
-    _extra0: LAYOUT__1005,
-    _extra1: LAYOUT__1006,
-    _extra2: LAYOUT__1007,
-    _extra3: LAYOUT__1008,
-    _extra4: LAYOUT__1009,
-    _extra5: LAYOUT__1010,
-    _extra6: LAYOUT__1011,
-    _extra7: LAYOUT__1012,
-    _extra8: LAYOUT__1013,
-    _extra9: LAYOUT__1014,
+pub const LAYOUT__1077: &Sha0StateArm6Layout = &Sha0StateArm6Layout {
+    _super: LAYOUT__1001,
+    _extra0: LAYOUT__1007,
+    _extra1: LAYOUT__1008,
+    _extra2: LAYOUT__1009,
+    _extra3: LAYOUT__1010,
+    _extra4: LAYOUT__1011,
+    _extra5: LAYOUT__1012,
+    _extra6: LAYOUT__1013,
+    _extra7: LAYOUT__1014,
+    _extra8: LAYOUT__1015,
+    _extra9: LAYOUT__1016,
     _extra10: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 177 },
@@ -17306,18 +17374,18 @@ pub const LAYOUT__1075: &Sha0StateArm6Layout = &Sha0StateArm6Layout {
         },
     },
 };
-pub const LAYOUT__1076: &Sha0StateArm7Layout = &Sha0StateArm7Layout {
-    _super: LAYOUT__999,
-    _extra0: LAYOUT__1005,
-    _extra1: LAYOUT__1006,
-    _extra2: LAYOUT__1007,
-    _extra3: LAYOUT__1008,
-    _extra4: LAYOUT__1009,
-    _extra5: LAYOUT__1010,
-    _extra6: LAYOUT__1011,
-    _extra7: LAYOUT__1012,
-    _extra8: LAYOUT__1013,
-    _extra9: LAYOUT__1014,
+pub const LAYOUT__1078: &Sha0StateArm7Layout = &Sha0StateArm7Layout {
+    _super: LAYOUT__1001,
+    _extra0: LAYOUT__1007,
+    _extra1: LAYOUT__1008,
+    _extra2: LAYOUT__1009,
+    _extra3: LAYOUT__1010,
+    _extra4: LAYOUT__1011,
+    _extra5: LAYOUT__1012,
+    _extra6: LAYOUT__1013,
+    _extra7: LAYOUT__1014,
+    _extra8: LAYOUT__1015,
+    _extra9: LAYOUT__1016,
     _extra10: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 177 },
@@ -17359,24 +17427,24 @@ pub const LAYOUT__1076: &Sha0StateArm7Layout = &Sha0StateArm7Layout {
         },
     },
 };
-pub const LAYOUT__1016: &Sha0StateLayout = &Sha0StateLayout {
-    _super: LAYOUT__999,
-    arm0: LAYOUT__1017,
-    arm1: LAYOUT__1042,
-    arm2: LAYOUT__1046,
-    arm3: LAYOUT__1056,
-    arm4: LAYOUT__1064,
-    arm5: LAYOUT__1074,
-    arm6: LAYOUT__1075,
-    arm7: LAYOUT__1076,
+pub const LAYOUT__1018: &Sha0StateLayout = &Sha0StateLayout {
+    _super: LAYOUT__1001,
+    arm0: LAYOUT__1019,
+    arm1: LAYOUT__1044,
+    arm2: LAYOUT__1048,
+    arm3: LAYOUT__1058,
+    arm4: LAYOUT__1066,
+    arm5: LAYOUT__1076,
+    arm6: LAYOUT__1077,
+    arm7: LAYOUT__1078,
 };
-pub const LAYOUT__997: &Sha0Layout = &Sha0Layout {
-    _0: LAYOUT__998,
-    state: LAYOUT__999,
-    _arguments_sha0_state: LAYOUT__1003,
-    state_redef: LAYOUT__1016,
+pub const LAYOUT__999: &Sha0Layout = &Sha0Layout {
+    _0: LAYOUT__1000,
+    state: LAYOUT__1001,
+    _arguments_sha0_state: LAYOUT__1005,
+    state_redef: LAYOUT__1018,
 };
-pub const LAYOUT__1078: &DoCycleTableLayout = &DoCycleTableLayout {
+pub const LAYOUT__1080: &DoCycleTableLayout = &DoCycleTableLayout {
     arg1: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 161 },
@@ -17394,7 +17462,7 @@ pub const LAYOUT__1078: &DoCycleTableLayout = &DoCycleTableLayout {
         },
     },
 };
-pub const LAYOUT__1080: &NondetRegLayout16LayoutArray = &[
+pub const LAYOUT__1082: &NondetRegLayout16LayoutArray = &[
     &NondetRegLayout {
         _super: &Reg { offset: 34 },
     },
@@ -17444,7 +17512,7 @@ pub const LAYOUT__1080: &NondetRegLayout16LayoutArray = &[
         _super: &Reg { offset: 49 },
     },
 ];
-pub const LAYOUT__1079: &BigIntStateLayout = &BigIntStateLayout {
+pub const LAYOUT__1081: &BigIntStateLayout = &BigIntStateLayout {
     is_ecall: &NondetRegLayout {
         _super: &Reg { offset: 29 },
     },
@@ -17460,12 +17528,12 @@ pub const LAYOUT__1079: &BigIntStateLayout = &BigIntStateLayout {
     coeff: &NondetRegLayout {
         _super: &Reg { offset: 33 },
     },
-    bytes: LAYOUT__1080,
+    bytes: LAYOUT__1082,
     next_state: &NondetRegLayout {
         _super: &Reg { offset: 50 },
     },
 };
-pub const LAYOUT__1083: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1085: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 51 },
     },
@@ -17482,7 +17550,7 @@ pub const LAYOUT__1083: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 55 },
     },
 };
-pub const LAYOUT__1084: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1086: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 56 },
     },
@@ -17499,7 +17567,7 @@ pub const LAYOUT__1084: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 59 },
     },
 };
-pub const LAYOUT__1085: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1087: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 60 },
     },
@@ -17516,7 +17584,7 @@ pub const LAYOUT__1085: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 64 },
     },
 };
-pub const LAYOUT__1086: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1088: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 65 },
     },
@@ -17533,7 +17601,7 @@ pub const LAYOUT__1086: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 68 },
     },
 };
-pub const LAYOUT__1087: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1089: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 69 },
     },
@@ -17550,7 +17618,7 @@ pub const LAYOUT__1087: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 73 },
     },
 };
-pub const LAYOUT__1088: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1090: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 74 },
     },
@@ -17567,7 +17635,7 @@ pub const LAYOUT__1088: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 77 },
     },
 };
-pub const LAYOUT__1089: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1091: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 78 },
     },
@@ -17584,7 +17652,7 @@ pub const LAYOUT__1089: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 82 },
     },
 };
-pub const LAYOUT__1090: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1092: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 83 },
     },
@@ -17601,7 +17669,7 @@ pub const LAYOUT__1090: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 86 },
     },
 };
-pub const LAYOUT__1091: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1093: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 87 },
     },
@@ -17618,7 +17686,7 @@ pub const LAYOUT__1091: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 91 },
     },
 };
-pub const LAYOUT__1092: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1094: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 92 },
     },
@@ -17635,7 +17703,7 @@ pub const LAYOUT__1092: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 95 },
     },
 };
-pub const LAYOUT__1093: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1095: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 96 },
     },
@@ -17652,7 +17720,7 @@ pub const LAYOUT__1093: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 100 },
     },
 };
-pub const LAYOUT__1094: &MemoryArgLayout = &MemoryArgLayout {
+pub const LAYOUT__1096: &MemoryArgLayout = &MemoryArgLayout {
     count: &NondetRegLayout {
         _super: &Reg { offset: 101 },
     },
@@ -17669,9 +17737,7 @@ pub const LAYOUT__1094: &MemoryArgLayout = &MemoryArgLayout {
         _super: &Reg { offset: 104 },
     },
 };
-pub const LAYOUT__1082: &MemoryArgLayout12LayoutArray = &[
-    LAYOUT__1083,
-    LAYOUT__1084,
+pub const LAYOUT__1084: &MemoryArgLayout12LayoutArray = &[
     LAYOUT__1085,
     LAYOUT__1086,
     LAYOUT__1087,
@@ -17682,8 +17748,10 @@ pub const LAYOUT__1082: &MemoryArgLayout12LayoutArray = &[
     LAYOUT__1092,
     LAYOUT__1093,
     LAYOUT__1094,
+    LAYOUT__1095,
+    LAYOUT__1096,
 ];
-pub const LAYOUT__1095: &CycleArgLayout6LayoutArray = &[
+pub const LAYOUT__1097: &CycleArgLayout6LayoutArray = &[
     &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 105 },
@@ -17733,7 +17801,7 @@ pub const LAYOUT__1095: &CycleArgLayout6LayoutArray = &[
         },
     },
 ];
-pub const LAYOUT__1096: &ArgU8Layout18LayoutArray = &[
+pub const LAYOUT__1098: &ArgU8Layout18LayoutArray = &[
     &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 117 },
@@ -17879,7 +17947,7 @@ pub const LAYOUT__1096: &ArgU8Layout18LayoutArray = &[
         },
     },
 ];
-pub const LAYOUT__1097: &ArgU16Layout4LayoutArray = &[
+pub const LAYOUT__1099: &ArgU16Layout4LayoutArray = &[
     &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 153 },
@@ -17913,46 +17981,46 @@ pub const LAYOUT__1097: &ArgU16Layout4LayoutArray = &[
         },
     },
 ];
-pub const LAYOUT__1081: &_Arguments_BigInt0StateLayout = &_Arguments_BigInt0StateLayout {
-    memory_arg: LAYOUT__1082,
-    cycle_arg: LAYOUT__1095,
-    arg_u8: LAYOUT__1096,
-    arg_u16: LAYOUT__1097,
+pub const LAYOUT__1083: &_Arguments_BigInt0StateLayout = &_Arguments_BigInt0StateLayout {
+    memory_arg: LAYOUT__1084,
+    cycle_arg: LAYOUT__1097,
+    arg_u8: LAYOUT__1098,
+    arg_u16: LAYOUT__1099,
 };
-pub const LAYOUT__1102: &MemoryIOLayout = &MemoryIOLayout {
-    old_txn: LAYOUT__1083,
-    new_txn: LAYOUT__1084,
-};
-pub const LAYOUT__1101: &MemoryReadLayout = &MemoryReadLayout {
-    io: LAYOUT__1102,
-    _0: LAYOUT__510,
-};
-pub const LAYOUT__1105: &MemoryIOLayout = &MemoryIOLayout {
+pub const LAYOUT__1104: &MemoryIOLayout = &MemoryIOLayout {
     old_txn: LAYOUT__1085,
     new_txn: LAYOUT__1086,
 };
-pub const LAYOUT__1104: &MemoryReadLayout = &MemoryReadLayout {
-    io: LAYOUT__1105,
+pub const LAYOUT__1103: &MemoryReadLayout = &MemoryReadLayout {
+    io: LAYOUT__1104,
+    _0: LAYOUT__510,
+};
+pub const LAYOUT__1107: &MemoryIOLayout = &MemoryIOLayout {
+    old_txn: LAYOUT__1087,
+    new_txn: LAYOUT__1088,
+};
+pub const LAYOUT__1106: &MemoryReadLayout = &MemoryReadLayout {
+    io: LAYOUT__1107,
     _0: LAYOUT__514,
 };
-pub const LAYOUT__1103: &ReadAddrLayout = &ReadAddrLayout {
-    addr32: LAYOUT__1104,
+pub const LAYOUT__1105: &ReadAddrLayout = &ReadAddrLayout {
+    addr32: LAYOUT__1106,
 };
-pub const LAYOUT__1100: &BigIntEcallLayout = &BigIntEcallLayout {
-    _super: LAYOUT__1079,
-    mode: LAYOUT__1101,
-    pc: LAYOUT__1103,
+pub const LAYOUT__1102: &BigIntEcallLayout = &BigIntEcallLayout {
+    _super: LAYOUT__1081,
+    mode: LAYOUT__1103,
+    pc: LAYOUT__1105,
 };
-pub const LAYOUT__1099: &BigInt0StateArm0Layout = &BigInt0StateArm0Layout {
-    _super: LAYOUT__1100,
-    _extra0: LAYOUT__1087,
-    _extra1: LAYOUT__1088,
-    _extra2: LAYOUT__1089,
-    _extra3: LAYOUT__1090,
-    _extra4: LAYOUT__1091,
-    _extra5: LAYOUT__1092,
-    _extra6: LAYOUT__1093,
-    _extra7: LAYOUT__1094,
+pub const LAYOUT__1101: &BigInt0StateArm0Layout = &BigInt0StateArm0Layout {
+    _super: LAYOUT__1102,
+    _extra0: LAYOUT__1089,
+    _extra1: LAYOUT__1090,
+    _extra2: LAYOUT__1091,
+    _extra3: LAYOUT__1092,
+    _extra4: LAYOUT__1093,
+    _extra5: LAYOUT__1094,
+    _extra6: LAYOUT__1095,
+    _extra7: LAYOUT__1096,
     _extra8: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 109 },
@@ -18162,7 +18230,7 @@ pub const LAYOUT__1099: &BigInt0StateArm0Layout = &BigInt0StateArm0Layout {
         },
     },
 };
-pub const LAYOUT__1108: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__1110: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 117 },
@@ -18172,7 +18240,7 @@ pub const LAYOUT__1108: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__1109: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__1111: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 119 },
@@ -18182,11 +18250,11 @@ pub const LAYOUT__1109: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__1107: &SplitWordLayout = &SplitWordLayout {
-    byte0: LAYOUT__1108,
-    byte1: LAYOUT__1109,
+pub const LAYOUT__1109: &SplitWordLayout = &SplitWordLayout {
+    byte0: LAYOUT__1110,
+    byte1: LAYOUT__1111,
 };
-pub const LAYOUT__1110: &NondetRegLayout5LayoutArray = &[
+pub const LAYOUT__1112: &NondetRegLayout5LayoutArray = &[
     &NondetRegLayout {
         _super: &Reg { offset: 167 },
     },
@@ -18203,7 +18271,7 @@ pub const LAYOUT__1110: &NondetRegLayout5LayoutArray = &[
         _super: &Reg { offset: 171 },
     },
 ];
-pub const LAYOUT__1112: &NondetU16RegLayout = &NondetU16RegLayout {
+pub const LAYOUT__1114: &NondetU16RegLayout = &NondetU16RegLayout {
     arg: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 153 },
@@ -18213,7 +18281,7 @@ pub const LAYOUT__1112: &NondetU16RegLayout = &NondetU16RegLayout {
         },
     },
 };
-pub const LAYOUT__1113: &NondetU16RegLayout = &NondetU16RegLayout {
+pub const LAYOUT__1115: &NondetU16RegLayout = &NondetU16RegLayout {
     arg: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 155 },
@@ -18223,17 +18291,17 @@ pub const LAYOUT__1113: &NondetU16RegLayout = &NondetU16RegLayout {
         },
     },
 };
-pub const LAYOUT__1111: &NormalizeU32Layout = &NormalizeU32Layout {
-    low16: LAYOUT__1112,
+pub const LAYOUT__1113: &NormalizeU32Layout = &NormalizeU32Layout {
+    low16: LAYOUT__1114,
     low_carry: &NondetRegLayout {
         _super: &Reg { offset: 175 },
     },
-    high16: LAYOUT__1113,
+    high16: LAYOUT__1115,
     high_carry: &NondetRegLayout {
         _super: &Reg { offset: 176 },
     },
 };
-pub const LAYOUT__1114: &OneHot_3_Layout = &OneHot_3_Layout {
+pub const LAYOUT__1116: &OneHot_3_Layout = &OneHot_3_Layout {
     _super: &[
         &NondetRegLayout {
             _super: &Reg { offset: 177 },
@@ -18246,7 +18314,7 @@ pub const LAYOUT__1114: &OneHot_3_Layout = &OneHot_3_Layout {
         },
     ],
 };
-pub const LAYOUT__1116: &ArgU16Layout2LayoutArray = &[
+pub const LAYOUT__1118: &ArgU16Layout2LayoutArray = &[
     &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 157 },
@@ -18264,7 +18332,7 @@ pub const LAYOUT__1116: &ArgU16Layout2LayoutArray = &[
         },
     },
 ];
-pub const LAYOUT__1117: &ArgU8Layout16LayoutArray = &[
+pub const LAYOUT__1119: &ArgU8Layout16LayoutArray = &[
     &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 121 },
@@ -18394,17 +18462,17 @@ pub const LAYOUT__1117: &ArgU8Layout16LayoutArray = &[
         },
     },
 ];
-pub const LAYOUT__1118: &MemoryArgLayout8LayoutArray = &[
-    LAYOUT__1087,
-    LAYOUT__1088,
+pub const LAYOUT__1120: &MemoryArgLayout8LayoutArray = &[
     LAYOUT__1089,
     LAYOUT__1090,
     LAYOUT__1091,
     LAYOUT__1092,
     LAYOUT__1093,
     LAYOUT__1094,
+    LAYOUT__1095,
+    LAYOUT__1096,
 ];
-pub const LAYOUT__1119: &CycleArgLayout4LayoutArray = &[
+pub const LAYOUT__1121: &CycleArgLayout4LayoutArray = &[
     &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 109 },
@@ -18438,13 +18506,13 @@ pub const LAYOUT__1119: &CycleArgLayout4LayoutArray = &[
         },
     },
 ];
-pub const LAYOUT__1115: &_Arguments_BigIntStepBytesLayout = &_Arguments_BigIntStepBytesLayout {
-    arg_u16: LAYOUT__1116,
-    arg_u8: LAYOUT__1117,
-    memory_arg: LAYOUT__1118,
-    cycle_arg: LAYOUT__1119,
+pub const LAYOUT__1117: &_Arguments_BigIntStepBytesLayout = &_Arguments_BigIntStepBytesLayout {
+    arg_u16: LAYOUT__1118,
+    arg_u8: LAYOUT__1119,
+    memory_arg: LAYOUT__1120,
+    cycle_arg: LAYOUT__1121,
 };
-pub const LAYOUT__1124: &NondetU16RegLayout = &NondetU16RegLayout {
+pub const LAYOUT__1126: &NondetU16RegLayout = &NondetU16RegLayout {
     arg: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 157 },
@@ -18454,7 +18522,7 @@ pub const LAYOUT__1124: &NondetU16RegLayout = &NondetU16RegLayout {
         },
     },
 };
-pub const LAYOUT__1125: &NondetU16RegLayout = &NondetU16RegLayout {
+pub const LAYOUT__1127: &NondetU16RegLayout = &NondetU16RegLayout {
     arg: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 159 },
@@ -18464,14 +18532,14 @@ pub const LAYOUT__1125: &NondetU16RegLayout = &NondetU16RegLayout {
         },
     },
 };
-pub const LAYOUT__1123: &AddrDecomposeBitsLayout = &AddrDecomposeBitsLayout {
+pub const LAYOUT__1125: &AddrDecomposeBitsLayout = &AddrDecomposeBitsLayout {
     low0: &NondetRegLayout {
         _super: &Reg { offset: 180 },
     },
     low1: &NondetRegLayout {
         _super: &Reg { offset: 181 },
     },
-    upper_diff: LAYOUT__1124,
+    upper_diff: LAYOUT__1126,
     _0: &IsZeroLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 182 },
@@ -18480,10 +18548,10 @@ pub const LAYOUT__1123: &AddrDecomposeBitsLayout = &AddrDecomposeBitsLayout {
             _super: &Reg { offset: 183 },
         },
     },
-    med14: LAYOUT__1125,
+    med14: LAYOUT__1127,
 };
-pub const LAYOUT__1122: &BigIntAddrLayout = &BigIntAddrLayout {
-    _super: LAYOUT__1123,
+pub const LAYOUT__1124: &BigIntAddrLayout = &BigIntAddrLayout {
+    _super: LAYOUT__1125,
     _0: &IsZeroLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 184 },
@@ -18493,7 +18561,7 @@ pub const LAYOUT__1122: &BigIntAddrLayout = &BigIntAddrLayout {
         },
     },
 };
-pub const LAYOUT__1130: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__1132: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 121 },
@@ -18503,7 +18571,7 @@ pub const LAYOUT__1130: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__1131: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__1133: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 123 },
@@ -18513,11 +18581,11 @@ pub const LAYOUT__1131: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__1129: &SplitWordLayout = &SplitWordLayout {
-    byte0: LAYOUT__1130,
-    byte1: LAYOUT__1131,
+pub const LAYOUT__1131: &SplitWordLayout = &SplitWordLayout {
+    byte0: LAYOUT__1132,
+    byte1: LAYOUT__1133,
 };
-pub const LAYOUT__1133: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__1135: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 125 },
@@ -18527,7 +18595,7 @@ pub const LAYOUT__1133: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__1134: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__1136: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 127 },
@@ -18537,27 +18605,27 @@ pub const LAYOUT__1134: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__1132: &SplitWordLayout = &SplitWordLayout {
-    byte0: LAYOUT__1133,
-    byte1: LAYOUT__1134,
+pub const LAYOUT__1134: &SplitWordLayout = &SplitWordLayout {
+    byte0: LAYOUT__1135,
+    byte1: LAYOUT__1136,
 };
-pub const LAYOUT__1128: &SplitU32Layout = &SplitU32Layout {
-    low: LAYOUT__1129,
-    high: LAYOUT__1132,
+pub const LAYOUT__1130: &SplitU32Layout = &SplitU32Layout {
+    low: LAYOUT__1131,
+    high: LAYOUT__1134,
 };
-pub const LAYOUT__1136: &MemoryIOLayout = &MemoryIOLayout {
-    old_txn: LAYOUT__1087,
-    new_txn: LAYOUT__1088,
+pub const LAYOUT__1138: &MemoryIOLayout = &MemoryIOLayout {
+    old_txn: LAYOUT__1089,
+    new_txn: LAYOUT__1090,
 };
-pub const LAYOUT__1135: &MemoryReadLayout = &MemoryReadLayout {
-    io: LAYOUT__1136,
+pub const LAYOUT__1137: &MemoryReadLayout = &MemoryReadLayout {
+    io: LAYOUT__1138,
     _0: LAYOUT__518,
 };
-pub const LAYOUT__1127: &BigIntReadWords_SuperLayout = &BigIntReadWords_SuperLayout {
-    _super: LAYOUT__1128,
-    _0: LAYOUT__1135,
+pub const LAYOUT__1129: &BigIntReadWords_SuperLayout = &BigIntReadWords_SuperLayout {
+    _super: LAYOUT__1130,
+    _0: LAYOUT__1137,
 };
-pub const LAYOUT__1140: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__1142: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 129 },
@@ -18567,7 +18635,7 @@ pub const LAYOUT__1140: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__1141: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__1143: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 131 },
@@ -18577,11 +18645,11 @@ pub const LAYOUT__1141: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__1139: &SplitWordLayout = &SplitWordLayout {
-    byte0: LAYOUT__1140,
-    byte1: LAYOUT__1141,
+pub const LAYOUT__1141: &SplitWordLayout = &SplitWordLayout {
+    byte0: LAYOUT__1142,
+    byte1: LAYOUT__1143,
 };
-pub const LAYOUT__1143: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__1145: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 133 },
@@ -18591,7 +18659,7 @@ pub const LAYOUT__1143: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__1144: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__1146: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 135 },
@@ -18601,27 +18669,27 @@ pub const LAYOUT__1144: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__1142: &SplitWordLayout = &SplitWordLayout {
-    byte0: LAYOUT__1143,
-    byte1: LAYOUT__1144,
+pub const LAYOUT__1144: &SplitWordLayout = &SplitWordLayout {
+    byte0: LAYOUT__1145,
+    byte1: LAYOUT__1146,
 };
-pub const LAYOUT__1138: &SplitU32Layout = &SplitU32Layout {
-    low: LAYOUT__1139,
-    high: LAYOUT__1142,
+pub const LAYOUT__1140: &SplitU32Layout = &SplitU32Layout {
+    low: LAYOUT__1141,
+    high: LAYOUT__1144,
 };
-pub const LAYOUT__1146: &MemoryIOLayout = &MemoryIOLayout {
-    old_txn: LAYOUT__1089,
-    new_txn: LAYOUT__1090,
+pub const LAYOUT__1148: &MemoryIOLayout = &MemoryIOLayout {
+    old_txn: LAYOUT__1091,
+    new_txn: LAYOUT__1092,
 };
-pub const LAYOUT__1145: &MemoryReadLayout = &MemoryReadLayout {
-    io: LAYOUT__1146,
+pub const LAYOUT__1147: &MemoryReadLayout = &MemoryReadLayout {
+    io: LAYOUT__1148,
     _0: LAYOUT__522,
 };
-pub const LAYOUT__1137: &BigIntReadWords_SuperLayout = &BigIntReadWords_SuperLayout {
-    _super: LAYOUT__1138,
-    _0: LAYOUT__1145,
+pub const LAYOUT__1139: &BigIntReadWords_SuperLayout = &BigIntReadWords_SuperLayout {
+    _super: LAYOUT__1140,
+    _0: LAYOUT__1147,
 };
-pub const LAYOUT__1150: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__1152: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 137 },
@@ -18631,7 +18699,7 @@ pub const LAYOUT__1150: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__1151: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__1153: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 139 },
@@ -18641,11 +18709,11 @@ pub const LAYOUT__1151: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__1149: &SplitWordLayout = &SplitWordLayout {
-    byte0: LAYOUT__1150,
-    byte1: LAYOUT__1151,
+pub const LAYOUT__1151: &SplitWordLayout = &SplitWordLayout {
+    byte0: LAYOUT__1152,
+    byte1: LAYOUT__1153,
 };
-pub const LAYOUT__1153: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__1155: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 141 },
@@ -18655,7 +18723,7 @@ pub const LAYOUT__1153: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__1154: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__1156: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 143 },
@@ -18665,27 +18733,27 @@ pub const LAYOUT__1154: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__1152: &SplitWordLayout = &SplitWordLayout {
-    byte0: LAYOUT__1153,
-    byte1: LAYOUT__1154,
+pub const LAYOUT__1154: &SplitWordLayout = &SplitWordLayout {
+    byte0: LAYOUT__1155,
+    byte1: LAYOUT__1156,
 };
-pub const LAYOUT__1148: &SplitU32Layout = &SplitU32Layout {
-    low: LAYOUT__1149,
-    high: LAYOUT__1152,
+pub const LAYOUT__1150: &SplitU32Layout = &SplitU32Layout {
+    low: LAYOUT__1151,
+    high: LAYOUT__1154,
 };
-pub const LAYOUT__1156: &MemoryIOLayout = &MemoryIOLayout {
-    old_txn: LAYOUT__1091,
-    new_txn: LAYOUT__1092,
+pub const LAYOUT__1158: &MemoryIOLayout = &MemoryIOLayout {
+    old_txn: LAYOUT__1093,
+    new_txn: LAYOUT__1094,
 };
-pub const LAYOUT__1155: &MemoryReadLayout = &MemoryReadLayout {
-    io: LAYOUT__1156,
+pub const LAYOUT__1157: &MemoryReadLayout = &MemoryReadLayout {
+    io: LAYOUT__1158,
     _0: LAYOUT__526,
 };
-pub const LAYOUT__1147: &BigIntReadWords_SuperLayout = &BigIntReadWords_SuperLayout {
-    _super: LAYOUT__1148,
-    _0: LAYOUT__1155,
+pub const LAYOUT__1149: &BigIntReadWords_SuperLayout = &BigIntReadWords_SuperLayout {
+    _super: LAYOUT__1150,
+    _0: LAYOUT__1157,
 };
-pub const LAYOUT__1160: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__1162: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 145 },
@@ -18695,7 +18763,7 @@ pub const LAYOUT__1160: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__1161: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__1163: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 147 },
@@ -18705,11 +18773,11 @@ pub const LAYOUT__1161: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__1159: &SplitWordLayout = &SplitWordLayout {
-    byte0: LAYOUT__1160,
-    byte1: LAYOUT__1161,
+pub const LAYOUT__1161: &SplitWordLayout = &SplitWordLayout {
+    byte0: LAYOUT__1162,
+    byte1: LAYOUT__1163,
 };
-pub const LAYOUT__1163: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__1165: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 149 },
@@ -18719,7 +18787,7 @@ pub const LAYOUT__1163: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__1164: &NondetU8RegLayout = &NondetU8RegLayout {
+pub const LAYOUT__1166: &NondetU8RegLayout = &NondetU8RegLayout {
     arg: &ArgU8Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 151 },
@@ -18729,86 +18797,86 @@ pub const LAYOUT__1164: &NondetU8RegLayout = &NondetU8RegLayout {
         },
     },
 };
-pub const LAYOUT__1162: &SplitWordLayout = &SplitWordLayout {
-    byte0: LAYOUT__1163,
-    byte1: LAYOUT__1164,
+pub const LAYOUT__1164: &SplitWordLayout = &SplitWordLayout {
+    byte0: LAYOUT__1165,
+    byte1: LAYOUT__1166,
 };
-pub const LAYOUT__1158: &SplitU32Layout = &SplitU32Layout {
-    low: LAYOUT__1159,
-    high: LAYOUT__1162,
+pub const LAYOUT__1160: &SplitU32Layout = &SplitU32Layout {
+    low: LAYOUT__1161,
+    high: LAYOUT__1164,
 };
-pub const LAYOUT__1166: &MemoryIOLayout = &MemoryIOLayout {
-    old_txn: LAYOUT__1093,
-    new_txn: LAYOUT__1094,
+pub const LAYOUT__1168: &MemoryIOLayout = &MemoryIOLayout {
+    old_txn: LAYOUT__1095,
+    new_txn: LAYOUT__1096,
 };
-pub const LAYOUT__1165: &MemoryReadLayout = &MemoryReadLayout {
-    io: LAYOUT__1166,
+pub const LAYOUT__1167: &MemoryReadLayout = &MemoryReadLayout {
+    io: LAYOUT__1168,
     _0: LAYOUT__530,
 };
-pub const LAYOUT__1157: &BigIntReadWords_SuperLayout = &BigIntReadWords_SuperLayout {
-    _super: LAYOUT__1158,
-    _0: LAYOUT__1165,
+pub const LAYOUT__1159: &BigIntReadWords_SuperLayout = &BigIntReadWords_SuperLayout {
+    _super: LAYOUT__1160,
+    _0: LAYOUT__1167,
 };
-pub const LAYOUT__1126: &BigIntReadWords_SuperLayout4LayoutArray =
-    &[LAYOUT__1127, LAYOUT__1137, LAYOUT__1147, LAYOUT__1157];
-pub const LAYOUT__1121: &BigIntReadLayout = &BigIntReadLayout {
-    addr: LAYOUT__1122,
-    words: LAYOUT__1126,
+pub const LAYOUT__1128: &BigIntReadWords_SuperLayout4LayoutArray =
+    &[LAYOUT__1129, LAYOUT__1139, LAYOUT__1149, LAYOUT__1159];
+pub const LAYOUT__1123: &BigIntReadLayout = &BigIntReadLayout {
+    addr: LAYOUT__1124,
+    words: LAYOUT__1128,
 };
-pub const LAYOUT__1169: &NondetU8RegLayout16LayoutArray = &[
-    LAYOUT__1130,
-    LAYOUT__1131,
+pub const LAYOUT__1171: &NondetU8RegLayout16LayoutArray = &[
+    LAYOUT__1132,
     LAYOUT__1133,
-    LAYOUT__1134,
-    LAYOUT__1140,
-    LAYOUT__1141,
+    LAYOUT__1135,
+    LAYOUT__1136,
+    LAYOUT__1142,
     LAYOUT__1143,
-    LAYOUT__1144,
-    LAYOUT__1150,
-    LAYOUT__1151,
+    LAYOUT__1145,
+    LAYOUT__1146,
+    LAYOUT__1152,
     LAYOUT__1153,
-    LAYOUT__1154,
-    LAYOUT__1160,
-    LAYOUT__1161,
+    LAYOUT__1155,
+    LAYOUT__1156,
+    LAYOUT__1162,
     LAYOUT__1163,
-    LAYOUT__1164,
+    LAYOUT__1165,
+    LAYOUT__1166,
 ];
-pub const LAYOUT__1168: &BigIntWitnessLayout = &BigIntWitnessLayout {
-    _super: LAYOUT__1169,
+pub const LAYOUT__1170: &BigIntWitnessLayout = &BigIntWitnessLayout {
+    _super: LAYOUT__1171,
 };
-pub const LAYOUT__1172: &MemoryWriteLayout = &MemoryWriteLayout {
-    io: LAYOUT__1136,
-    _0: LAYOUT__518,
-};
-pub const LAYOUT__1171: &BigIntWrite__0_SuperLayout =
-    &BigIntWrite__0_SuperLayout { _0: LAYOUT__1172 };
 pub const LAYOUT__1174: &MemoryWriteLayout = &MemoryWriteLayout {
-    io: LAYOUT__1146,
-    _0: LAYOUT__522,
+    io: LAYOUT__1138,
+    _0: LAYOUT__518,
 };
 pub const LAYOUT__1173: &BigIntWrite__0_SuperLayout =
     &BigIntWrite__0_SuperLayout { _0: LAYOUT__1174 };
 pub const LAYOUT__1176: &MemoryWriteLayout = &MemoryWriteLayout {
-    io: LAYOUT__1156,
-    _0: LAYOUT__526,
+    io: LAYOUT__1148,
+    _0: LAYOUT__522,
 };
 pub const LAYOUT__1175: &BigIntWrite__0_SuperLayout =
     &BigIntWrite__0_SuperLayout { _0: LAYOUT__1176 };
 pub const LAYOUT__1178: &MemoryWriteLayout = &MemoryWriteLayout {
-    io: LAYOUT__1166,
-    _0: LAYOUT__530,
+    io: LAYOUT__1158,
+    _0: LAYOUT__526,
 };
 pub const LAYOUT__1177: &BigIntWrite__0_SuperLayout =
     &BigIntWrite__0_SuperLayout { _0: LAYOUT__1178 };
-pub const LAYOUT__1170: &BigIntWrite__0_SuperLayout4LayoutArray =
-    &[LAYOUT__1171, LAYOUT__1173, LAYOUT__1175, LAYOUT__1177];
-pub const LAYOUT__1167: &BigIntWriteLayout = &BigIntWriteLayout {
-    _super: LAYOUT__1168,
-    addr: LAYOUT__1122,
-    _1: LAYOUT__1170,
+pub const LAYOUT__1180: &MemoryWriteLayout = &MemoryWriteLayout {
+    io: LAYOUT__1168,
+    _0: LAYOUT__530,
 };
-pub const LAYOUT__1179: &BigIntStepBytesArm2Layout = &BigIntStepBytesArm2Layout {
-    _super: LAYOUT__1168,
+pub const LAYOUT__1179: &BigIntWrite__0_SuperLayout =
+    &BigIntWrite__0_SuperLayout { _0: LAYOUT__1180 };
+pub const LAYOUT__1172: &BigIntWrite__0_SuperLayout4LayoutArray =
+    &[LAYOUT__1173, LAYOUT__1175, LAYOUT__1177, LAYOUT__1179];
+pub const LAYOUT__1169: &BigIntWriteLayout = &BigIntWriteLayout {
+    _super: LAYOUT__1170,
+    addr: LAYOUT__1124,
+    _1: LAYOUT__1172,
+};
+pub const LAYOUT__1181: &BigIntStepBytesArm2Layout = &BigIntStepBytesArm2Layout {
+    _super: LAYOUT__1170,
     _extra0: &ArgU16Layout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 157 },
@@ -18825,14 +18893,14 @@ pub const LAYOUT__1179: &BigIntStepBytesArm2Layout = &BigIntStepBytesArm2Layout 
             _super: &Reg { offset: 160 },
         },
     },
-    _extra2: LAYOUT__1087,
-    _extra3: LAYOUT__1088,
-    _extra4: LAYOUT__1089,
-    _extra5: LAYOUT__1090,
-    _extra6: LAYOUT__1091,
-    _extra7: LAYOUT__1092,
-    _extra8: LAYOUT__1093,
-    _extra9: LAYOUT__1094,
+    _extra2: LAYOUT__1089,
+    _extra3: LAYOUT__1090,
+    _extra4: LAYOUT__1091,
+    _extra5: LAYOUT__1092,
+    _extra6: LAYOUT__1093,
+    _extra7: LAYOUT__1094,
+    _extra8: LAYOUT__1095,
+    _extra9: LAYOUT__1096,
     _extra10: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 109 },
@@ -18866,22 +18934,22 @@ pub const LAYOUT__1179: &BigIntStepBytesArm2Layout = &BigIntStepBytesArm2Layout 
         },
     },
 };
-pub const LAYOUT__1120: &BigIntStepBytesLayout = &BigIntStepBytesLayout {
-    arm0: LAYOUT__1121,
-    arm1: LAYOUT__1167,
-    arm2: LAYOUT__1179,
+pub const LAYOUT__1122: &BigIntStepBytesLayout = &BigIntStepBytesLayout {
+    arm0: LAYOUT__1123,
+    arm1: LAYOUT__1169,
+    arm2: LAYOUT__1181,
 };
-pub const LAYOUT__1106: &BigIntStepLayout = &BigIntStepLayout {
-    _super: LAYOUT__1079,
-    load_inst_0: LAYOUT__1101,
-    inst_high: LAYOUT__1107,
+pub const LAYOUT__1108: &BigIntStepLayout = &BigIntStepLayout {
+    _super: LAYOUT__1081,
+    load_inst_0: LAYOUT__1103,
+    inst_high: LAYOUT__1109,
     poly_op: &NondetRegLayout {
         _super: &Reg { offset: 165 },
     },
     mem_op: &NondetRegLayout {
         _super: &Reg { offset: 166 },
     },
-    reg_bits: LAYOUT__1110,
+    reg_bits: LAYOUT__1112,
     coeff_bits: &[
         &NondetRegLayout {
             _super: &Reg { offset: 172 },
@@ -18893,11 +18961,11 @@ pub const LAYOUT__1106: &BigIntStepLayout = &BigIntStepLayout {
             _super: &Reg { offset: 174 },
         },
     ],
-    base_addr_u32: LAYOUT__1104,
-    data_addr_u32: LAYOUT__1111,
-    mem_op_one_hot: LAYOUT__1114,
-    _arguments_big_int_step_bytes: LAYOUT__1115,
-    bytes: LAYOUT__1120,
+    base_addr_u32: LAYOUT__1106,
+    data_addr_u32: LAYOUT__1113,
+    mem_op_one_hot: LAYOUT__1116,
+    _arguments_big_int_step_bytes: LAYOUT__1117,
+    bytes: LAYOUT__1122,
     _2: &IsZeroLayout {
         _super: &NondetRegLayout {
             _super: &Reg { offset: 186 },
@@ -18907,20 +18975,20 @@ pub const LAYOUT__1106: &BigIntStepLayout = &BigIntStepLayout {
         },
     },
 };
-pub const LAYOUT__1180: &BigInt0StateArm2Layout = &BigInt0StateArm2Layout {
-    _super: LAYOUT__1079,
-    _extra0: LAYOUT__1083,
-    _extra1: LAYOUT__1084,
-    _extra2: LAYOUT__1085,
-    _extra3: LAYOUT__1086,
-    _extra4: LAYOUT__1087,
-    _extra5: LAYOUT__1088,
-    _extra6: LAYOUT__1089,
-    _extra7: LAYOUT__1090,
-    _extra8: LAYOUT__1091,
-    _extra9: LAYOUT__1092,
-    _extra10: LAYOUT__1093,
-    _extra11: LAYOUT__1094,
+pub const LAYOUT__1182: &BigInt0StateArm2Layout = &BigInt0StateArm2Layout {
+    _super: LAYOUT__1081,
+    _extra0: LAYOUT__1085,
+    _extra1: LAYOUT__1086,
+    _extra2: LAYOUT__1087,
+    _extra3: LAYOUT__1088,
+    _extra4: LAYOUT__1089,
+    _extra5: LAYOUT__1090,
+    _extra6: LAYOUT__1091,
+    _extra7: LAYOUT__1092,
+    _extra8: LAYOUT__1093,
+    _extra9: LAYOUT__1094,
+    _extra10: LAYOUT__1095,
+    _extra11: LAYOUT__1096,
     _extra12: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 105 },
@@ -19146,20 +19214,20 @@ pub const LAYOUT__1180: &BigInt0StateArm2Layout = &BigInt0StateArm2Layout {
         },
     },
 };
-pub const LAYOUT__1181: &BigInt0StateArm3Layout = &BigInt0StateArm3Layout {
-    _super: LAYOUT__1079,
-    _extra0: LAYOUT__1083,
-    _extra1: LAYOUT__1084,
-    _extra2: LAYOUT__1085,
-    _extra3: LAYOUT__1086,
-    _extra4: LAYOUT__1087,
-    _extra5: LAYOUT__1088,
-    _extra6: LAYOUT__1089,
-    _extra7: LAYOUT__1090,
-    _extra8: LAYOUT__1091,
-    _extra9: LAYOUT__1092,
-    _extra10: LAYOUT__1093,
-    _extra11: LAYOUT__1094,
+pub const LAYOUT__1183: &BigInt0StateArm3Layout = &BigInt0StateArm3Layout {
+    _super: LAYOUT__1081,
+    _extra0: LAYOUT__1085,
+    _extra1: LAYOUT__1086,
+    _extra2: LAYOUT__1087,
+    _extra3: LAYOUT__1088,
+    _extra4: LAYOUT__1089,
+    _extra5: LAYOUT__1090,
+    _extra6: LAYOUT__1091,
+    _extra7: LAYOUT__1092,
+    _extra8: LAYOUT__1093,
+    _extra9: LAYOUT__1094,
+    _extra10: LAYOUT__1095,
+    _extra11: LAYOUT__1096,
     _extra12: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 105 },
@@ -19385,20 +19453,20 @@ pub const LAYOUT__1181: &BigInt0StateArm3Layout = &BigInt0StateArm3Layout {
         },
     },
 };
-pub const LAYOUT__1182: &BigInt0StateArm4Layout = &BigInt0StateArm4Layout {
-    _super: LAYOUT__1079,
-    _extra0: LAYOUT__1083,
-    _extra1: LAYOUT__1084,
-    _extra2: LAYOUT__1085,
-    _extra3: LAYOUT__1086,
-    _extra4: LAYOUT__1087,
-    _extra5: LAYOUT__1088,
-    _extra6: LAYOUT__1089,
-    _extra7: LAYOUT__1090,
-    _extra8: LAYOUT__1091,
-    _extra9: LAYOUT__1092,
-    _extra10: LAYOUT__1093,
-    _extra11: LAYOUT__1094,
+pub const LAYOUT__1184: &BigInt0StateArm4Layout = &BigInt0StateArm4Layout {
+    _super: LAYOUT__1081,
+    _extra0: LAYOUT__1085,
+    _extra1: LAYOUT__1086,
+    _extra2: LAYOUT__1087,
+    _extra3: LAYOUT__1088,
+    _extra4: LAYOUT__1089,
+    _extra5: LAYOUT__1090,
+    _extra6: LAYOUT__1091,
+    _extra7: LAYOUT__1092,
+    _extra8: LAYOUT__1093,
+    _extra9: LAYOUT__1094,
+    _extra10: LAYOUT__1095,
+    _extra11: LAYOUT__1096,
     _extra12: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 105 },
@@ -19624,20 +19692,20 @@ pub const LAYOUT__1182: &BigInt0StateArm4Layout = &BigInt0StateArm4Layout {
         },
     },
 };
-pub const LAYOUT__1183: &BigInt0StateArm5Layout = &BigInt0StateArm5Layout {
-    _super: LAYOUT__1079,
-    _extra0: LAYOUT__1083,
-    _extra1: LAYOUT__1084,
-    _extra2: LAYOUT__1085,
-    _extra3: LAYOUT__1086,
-    _extra4: LAYOUT__1087,
-    _extra5: LAYOUT__1088,
-    _extra6: LAYOUT__1089,
-    _extra7: LAYOUT__1090,
-    _extra8: LAYOUT__1091,
-    _extra9: LAYOUT__1092,
-    _extra10: LAYOUT__1093,
-    _extra11: LAYOUT__1094,
+pub const LAYOUT__1185: &BigInt0StateArm5Layout = &BigInt0StateArm5Layout {
+    _super: LAYOUT__1081,
+    _extra0: LAYOUT__1085,
+    _extra1: LAYOUT__1086,
+    _extra2: LAYOUT__1087,
+    _extra3: LAYOUT__1088,
+    _extra4: LAYOUT__1089,
+    _extra5: LAYOUT__1090,
+    _extra6: LAYOUT__1091,
+    _extra7: LAYOUT__1092,
+    _extra8: LAYOUT__1093,
+    _extra9: LAYOUT__1094,
+    _extra10: LAYOUT__1095,
+    _extra11: LAYOUT__1096,
     _extra12: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 105 },
@@ -19863,20 +19931,20 @@ pub const LAYOUT__1183: &BigInt0StateArm5Layout = &BigInt0StateArm5Layout {
         },
     },
 };
-pub const LAYOUT__1184: &BigInt0StateArm6Layout = &BigInt0StateArm6Layout {
-    _super: LAYOUT__1079,
-    _extra0: LAYOUT__1083,
-    _extra1: LAYOUT__1084,
-    _extra2: LAYOUT__1085,
-    _extra3: LAYOUT__1086,
-    _extra4: LAYOUT__1087,
-    _extra5: LAYOUT__1088,
-    _extra6: LAYOUT__1089,
-    _extra7: LAYOUT__1090,
-    _extra8: LAYOUT__1091,
-    _extra9: LAYOUT__1092,
-    _extra10: LAYOUT__1093,
-    _extra11: LAYOUT__1094,
+pub const LAYOUT__1186: &BigInt0StateArm6Layout = &BigInt0StateArm6Layout {
+    _super: LAYOUT__1081,
+    _extra0: LAYOUT__1085,
+    _extra1: LAYOUT__1086,
+    _extra2: LAYOUT__1087,
+    _extra3: LAYOUT__1088,
+    _extra4: LAYOUT__1089,
+    _extra5: LAYOUT__1090,
+    _extra6: LAYOUT__1091,
+    _extra7: LAYOUT__1092,
+    _extra8: LAYOUT__1093,
+    _extra9: LAYOUT__1094,
+    _extra10: LAYOUT__1095,
+    _extra11: LAYOUT__1096,
     _extra12: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 105 },
@@ -20102,20 +20170,20 @@ pub const LAYOUT__1184: &BigInt0StateArm6Layout = &BigInt0StateArm6Layout {
         },
     },
 };
-pub const LAYOUT__1185: &BigInt0StateArm7Layout = &BigInt0StateArm7Layout {
-    _super: LAYOUT__1079,
-    _extra0: LAYOUT__1083,
-    _extra1: LAYOUT__1084,
-    _extra2: LAYOUT__1085,
-    _extra3: LAYOUT__1086,
-    _extra4: LAYOUT__1087,
-    _extra5: LAYOUT__1088,
-    _extra6: LAYOUT__1089,
-    _extra7: LAYOUT__1090,
-    _extra8: LAYOUT__1091,
-    _extra9: LAYOUT__1092,
-    _extra10: LAYOUT__1093,
-    _extra11: LAYOUT__1094,
+pub const LAYOUT__1187: &BigInt0StateArm7Layout = &BigInt0StateArm7Layout {
+    _super: LAYOUT__1081,
+    _extra0: LAYOUT__1085,
+    _extra1: LAYOUT__1086,
+    _extra2: LAYOUT__1087,
+    _extra3: LAYOUT__1088,
+    _extra4: LAYOUT__1089,
+    _extra5: LAYOUT__1090,
+    _extra6: LAYOUT__1091,
+    _extra7: LAYOUT__1092,
+    _extra8: LAYOUT__1093,
+    _extra9: LAYOUT__1094,
+    _extra10: LAYOUT__1095,
+    _extra11: LAYOUT__1096,
     _extra12: &CycleArgLayout {
         count: &NondetRegLayout {
             _super: &Reg { offset: 105 },
@@ -20341,22 +20409,22 @@ pub const LAYOUT__1185: &BigInt0StateArm7Layout = &BigInt0StateArm7Layout {
         },
     },
 };
-pub const LAYOUT__1098: &BigInt0StateLayout = &BigInt0StateLayout {
-    _super: LAYOUT__1079,
-    arm0: LAYOUT__1099,
-    arm1: LAYOUT__1106,
-    arm2: LAYOUT__1180,
-    arm3: LAYOUT__1181,
-    arm4: LAYOUT__1182,
-    arm5: LAYOUT__1183,
-    arm6: LAYOUT__1184,
-    arm7: LAYOUT__1185,
+pub const LAYOUT__1100: &BigInt0StateLayout = &BigInt0StateLayout {
+    _super: LAYOUT__1081,
+    arm0: LAYOUT__1101,
+    arm1: LAYOUT__1108,
+    arm2: LAYOUT__1182,
+    arm3: LAYOUT__1183,
+    arm4: LAYOUT__1184,
+    arm5: LAYOUT__1185,
+    arm6: LAYOUT__1186,
+    arm7: LAYOUT__1187,
 };
-pub const LAYOUT__1077: &BigInt0Layout = &BigInt0Layout {
-    _0: LAYOUT__1078,
-    state: LAYOUT__1079,
-    _arguments_big_int0_state: LAYOUT__1081,
-    state_redef: LAYOUT__1098,
+pub const LAYOUT__1079: &BigInt0Layout = &BigInt0Layout {
+    _0: LAYOUT__1080,
+    state: LAYOUT__1081,
+    _arguments_big_int0_state: LAYOUT__1083,
+    state_redef: LAYOUT__1100,
 };
 pub const LAYOUT__13: &TopInstResultLayout = &TopInstResultLayout {
     _selector: LAYOUT__12,
@@ -20370,9 +20438,9 @@ pub const LAYOUT__13: &TopInstResultLayout = &TopInstResultLayout {
     arm7: LAYOUT__458,
     arm8: LAYOUT__622,
     arm9: LAYOUT__696,
-    arm10: LAYOUT__964,
-    arm11: LAYOUT__997,
-    arm12: LAYOUT__1077,
+    arm10: LAYOUT__966,
+    arm11: LAYOUT__999,
+    arm12: LAYOUT__1079,
 };
 pub const LAYOUT__7: &TopLayout = &TopLayout {
     cycle: &NondetRegLayout {
@@ -20414,7 +20482,7 @@ pub const LAYOUT__7: &TopLayout = &TopLayout {
     major_onehot: LAYOUT__11,
     inst_result: LAYOUT__13,
 };
-pub const LAYOUT__1187: &DigestRegValues_SuperLayout8LayoutArray = &[
+pub const LAYOUT__1189: &DigestRegValues_SuperLayout8LayoutArray = &[
     &DigestRegValues_SuperLayout {
         low: &NondetRegLayout {
             _super: &Reg { offset: 0 },
@@ -20480,10 +20548,10 @@ pub const LAYOUT__1187: &DigestRegValues_SuperLayout8LayoutArray = &[
         },
     },
 ];
-pub const LAYOUT__1186: &DigestRegLayout = &DigestRegLayout {
-    values: LAYOUT__1187,
+pub const LAYOUT__1188: &DigestRegLayout = &DigestRegLayout {
+    values: LAYOUT__1189,
 };
-pub const LAYOUT__1189: &DigestRegValues_SuperLayout8LayoutArray = &[
+pub const LAYOUT__1191: &DigestRegValues_SuperLayout8LayoutArray = &[
     &DigestRegValues_SuperLayout {
         low: &NondetRegLayout {
             _super: &Reg { offset: 17 },
@@ -20549,10 +20617,10 @@ pub const LAYOUT__1189: &DigestRegValues_SuperLayout8LayoutArray = &[
         },
     },
 ];
-pub const LAYOUT__1188: &DigestRegLayout = &DigestRegLayout {
-    values: LAYOUT__1189,
+pub const LAYOUT__1190: &DigestRegLayout = &DigestRegLayout {
+    values: LAYOUT__1191,
 };
-pub const LAYOUT__1191: &DigestRegValues_SuperLayout8LayoutArray = &[
+pub const LAYOUT__1193: &DigestRegValues_SuperLayout8LayoutArray = &[
     &DigestRegValues_SuperLayout {
         low: &NondetRegLayout {
             _super: &Reg { offset: 33 },
@@ -20618,10 +20686,10 @@ pub const LAYOUT__1191: &DigestRegValues_SuperLayout8LayoutArray = &[
         },
     },
 ];
-pub const LAYOUT__1190: &DigestRegLayout = &DigestRegLayout {
-    values: LAYOUT__1191,
+pub const LAYOUT__1192: &DigestRegLayout = &DigestRegLayout {
+    values: LAYOUT__1193,
 };
-pub const LAYOUT__1193: &DigestRegValues_SuperLayout8LayoutArray = &[
+pub const LAYOUT__1195: &DigestRegValues_SuperLayout8LayoutArray = &[
     &DigestRegValues_SuperLayout {
         low: &NondetRegLayout {
             _super: &Reg { offset: 54 },
@@ -20687,10 +20755,10 @@ pub const LAYOUT__1193: &DigestRegValues_SuperLayout8LayoutArray = &[
         },
     },
 ];
-pub const LAYOUT__1192: &DigestRegLayout = &DigestRegLayout {
-    values: LAYOUT__1193,
+pub const LAYOUT__1194: &DigestRegLayout = &DigestRegLayout {
+    values: LAYOUT__1195,
 };
-pub const LAYOUT__1195: &DigestRegValues_SuperLayout8LayoutArray = &[
+pub const LAYOUT__1197: &DigestRegValues_SuperLayout8LayoutArray = &[
     &DigestRegValues_SuperLayout {
         low: &NondetRegLayout {
             _super: &Reg { offset: 70 },
@@ -20756,10 +20824,10 @@ pub const LAYOUT__1195: &DigestRegValues_SuperLayout8LayoutArray = &[
         },
     },
 ];
-pub const LAYOUT__1194: &DigestRegLayout = &DigestRegLayout {
-    values: LAYOUT__1195,
+pub const LAYOUT__1196: &DigestRegLayout = &DigestRegLayout {
+    values: LAYOUT__1197,
 };
-pub const LAYOUT__1196: &_accumLayout = &_accumLayout {
+pub const LAYOUT__1198: &_accumLayout = &_accumLayout {
     arg_u8: &Arg_ArgU8Layout {
         val: &Reg { offset: 0 },
     },
@@ -20870,20 +20938,20 @@ pub const LAYOUT_TOP: &TopLayout = &TopLayout {
     inst_result: LAYOUT__13,
 };
 pub const LAYOUT_GLOBAL: &_globalLayout = &_globalLayout {
-    input: LAYOUT__1186,
+    input: LAYOUT__1188,
     is_terminate: &NondetRegLayout {
         _super: &Reg { offset: 16 },
     },
-    output: LAYOUT__1188,
-    povw_nonce: LAYOUT__1190,
+    output: LAYOUT__1190,
+    povw_nonce: LAYOUT__1192,
     rng: &NondetExtRegLayout {
         _super: &Reg { offset: 49 },
     },
     shutdown_cycle: &NondetRegLayout {
         _super: &Reg { offset: 53 },
     },
-    state_in: LAYOUT__1192,
-    state_out: LAYOUT__1194,
+    state_in: LAYOUT__1194,
+    state_out: LAYOUT__1196,
     term_a0high: &NondetRegLayout {
         _super: &Reg { offset: 86 },
     },
@@ -20901,5 +20969,5 @@ pub const LAYOUT_GLOBAL: &_globalLayout = &_globalLayout {
     },
 };
 pub const LAYOUT_MIX: &_mixLayout = &_mixLayout {
-    randomness: LAYOUT__1196,
+    randomness: LAYOUT__1198,
 };

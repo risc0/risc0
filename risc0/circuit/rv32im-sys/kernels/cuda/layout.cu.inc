@@ -4794,11 +4794,11 @@ __device__ constexpr ECall0Layout kLayout__622 = ECall0Layout{
 __device__ constexpr DoCycleTableLayout kLayout__697 = DoCycleTableLayout{
   .arg1 = CycleArgLayout{
   .count = NondetRegLayout{
-  ._super = /*offset=*/192},   .cycle = NondetRegLayout{
-  ._super = /*offset=*/193}},   .arg2 = CycleArgLayout{
-  .count = NondetRegLayout{
   ._super = /*offset=*/194},   .cycle = NondetRegLayout{
-  ._super = /*offset=*/195}}};
+  ._super = /*offset=*/195}},   .arg2 = CycleArgLayout{
+  .count = NondetRegLayout{
+  ._super = /*offset=*/196},   .cycle = NondetRegLayout{
+  ._super = /*offset=*/197}}};
 __device__ constexpr NondetRegLayout24LayoutArray kLayout__699 = NondetRegLayout24LayoutArray{NondetRegLayout{
   ._super = /*offset=*/40}, NondetRegLayout{
   ._super = /*offset=*/41}, NondetRegLayout{
@@ -5049,13 +5049,16 @@ __device__ constexpr ArgU16Layout24LayoutArray kLayout__719 = ArgU16Layout24Layo
   .count = NondetRegLayout{
   ._super = /*offset=*/186},   .val = NondetRegLayout{
   ._super = /*offset=*/187}}};
-__device__ constexpr ArgU8Layout2LayoutArray kLayout__720 = ArgU8Layout2LayoutArray{ArgU8Layout{
+__device__ constexpr ArgU8Layout3LayoutArray kLayout__720 = ArgU8Layout3LayoutArray{ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/188},   .val = NondetRegLayout{
   ._super = /*offset=*/189}}, ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/190},   .val = NondetRegLayout{
-  ._super = /*offset=*/191}}};
+  ._super = /*offset=*/191}}, ArgU8Layout{
+  .count = NondetRegLayout{
+  ._super = /*offset=*/192},   .val = NondetRegLayout{
+  ._super = /*offset=*/193}}};
 __device__ constexpr _Arguments_Poseidon0StateLayout kLayout__700 = _Arguments_Poseidon0StateLayout{
   .memoryArg = kLayout__701,   .cycleArg = kLayout__718,   .argU16 = kLayout__719,   .argU8 = kLayout__720};
 __device__ constexpr PoseidonEntry_SuperArm0Layout kLayout__725 = PoseidonEntry_SuperArm0Layout{
@@ -5125,13 +5128,13 @@ __device__ constexpr MemoryReadLayout kLayout__742 = MemoryReadLayout{
 __device__ constexpr PoseidonEcallLayout kLayout__726 = PoseidonEcallLayout{
   ._super = kLayout__698,   .stateAddr = kLayout__727,   .bufInAddr = kLayout__732,   .bufOutAddr = kLayout__737,   .bitsAndCount = kLayout__742,   ._0 = IsZeroLayout{
   ._super = NondetRegLayout{
-  ._super = /*offset=*/196},   .inv = NondetRegLayout{
-  ._super = /*offset=*/197}},   .isElem = NondetRegLayout{
-  ._super = /*offset=*/198},   .checkOut = NondetRegLayout{
-  ._super = /*offset=*/199},   .countZero = IsZeroLayout{
+  ._super = /*offset=*/198},   .inv = NondetRegLayout{
+  ._super = /*offset=*/199}},   .isElem = NondetRegLayout{
+  ._super = /*offset=*/200},   .checkOut = NondetRegLayout{
+  ._super = /*offset=*/201},   .countZero = IsZeroLayout{
   ._super = NondetRegLayout{
-  ._super = /*offset=*/200},   .inv = NondetRegLayout{
-  ._super = /*offset=*/201}}};
+  ._super = /*offset=*/202},   .inv = NondetRegLayout{
+  ._super = /*offset=*/203}}};
 __device__ constexpr PoseidonEntry_SuperLayout kLayout__724 = PoseidonEntry_SuperLayout{
   ._super = kLayout__698,   .arm0 = kLayout__725,   .arm1 = kLayout__726};
 __device__ constexpr MemoryArgLayout8LayoutArray kLayout__747 = MemoryArgLayout8LayoutArray{kLayout__702, kLayout__703, kLayout__704, kLayout__705, kLayout__706, kLayout__707, kLayout__708, kLayout__709};
@@ -5153,8 +5156,8 @@ __device__ constexpr _Arguments_PoseidonEntry_SuperLayout kLayout__746 = _Argume
 __device__ constexpr PoseidonEntryLayout kLayout__723 = PoseidonEntryLayout{
   ._super = kLayout__724,   .pcZero = IsZeroLayout{
   ._super = NondetRegLayout{
-  ._super = /*offset=*/202},   .inv = NondetRegLayout{
-  ._super = /*offset=*/203}},   ._arguments_PoseidonEntry_Super = kLayout__746};
+  ._super = /*offset=*/204},   .inv = NondetRegLayout{
+  ._super = /*offset=*/205}},   ._arguments_PoseidonEntry_Super = kLayout__746};
 __device__ constexpr Poseidon0StateArm0Layout kLayout__722 = Poseidon0StateArm0Layout{
   ._super = kLayout__723,   ._extra0 = kLayout__710,   ._extra1 = kLayout__711,   ._extra2 = kLayout__712,   ._extra3 = kLayout__713,   ._extra4 = kLayout__714,   ._extra5 = kLayout__715,   ._extra6 = kLayout__716,   ._extra7 = kLayout__717,   ._extra8 = CycleArgLayout{
   .count = NondetRegLayout{
@@ -5246,7 +5249,10 @@ __device__ constexpr Poseidon0StateArm0Layout kLayout__722 = Poseidon0StateArm0L
   ._super = /*offset=*/189}},   ._extra37 = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/190},   .val = NondetRegLayout{
-  ._super = /*offset=*/191}}};
+  ._super = /*offset=*/191}},   ._extra38 = ArgU8Layout{
+  .count = NondetRegLayout{
+  ._super = /*offset=*/192},   .val = NondetRegLayout{
+  ._super = /*offset=*/193}}};
 __device__ constexpr ReadElemLayout kLayout__752 = ReadElemLayout{
   .elem32 = kLayout__728};
 __device__ constexpr ReadElemLayout kLayout__753 = ReadElemLayout{
@@ -5389,12 +5395,15 @@ __device__ constexpr Poseidon0StateArm1Layout kLayout__749 = Poseidon0StateArm1L
   ._super = /*offset=*/189}},   ._extra25 = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/190},   .val = NondetRegLayout{
-  ._super = /*offset=*/191}}};
+  ._super = /*offset=*/191}},   ._extra26 = ArgU8Layout{
+  .count = NondetRegLayout{
+  ._super = /*offset=*/192},   .val = NondetRegLayout{
+  ._super = /*offset=*/193}}};
 __device__ constexpr OneHot_3_Layout kLayout__780 = OneHot_3_Layout{
   ._super = NondetRegLayout3LayoutArray{NondetRegLayout{
-  ._super = /*offset=*/196}, NondetRegLayout{
-  ._super = /*offset=*/197}, NondetRegLayout{
-  ._super = /*offset=*/198}}};
+  ._super = /*offset=*/198}, NondetRegLayout{
+  ._super = /*offset=*/199}, NondetRegLayout{
+  ._super = /*offset=*/200}}};
 __device__ constexpr MemoryPageInLayout kLayout__785 = MemoryPageInLayout{
   .io = kLayout__729};
 __device__ constexpr MemoryGet_SuperArm1Layout kLayout__784 = MemoryGet_SuperArm1Layout{
@@ -5558,9 +5567,9 @@ __device__ constexpr PoseidonLoadIn_SuperLayout kLayout__778 = PoseidonLoadIn_Su
   ._super = kLayout__698,   .arm0 = kLayout__779,   .arm1 = kLayout__838,   .arm2 = kLayout__839};
 __device__ constexpr OneHot_3_Layout kLayout__840 = OneHot_3_Layout{
   ._super = NondetRegLayout3LayoutArray{NondetRegLayout{
-  ._super = /*offset=*/199}, NondetRegLayout{
-  ._super = /*offset=*/200}, NondetRegLayout{
-  ._super = /*offset=*/201}}};
+  ._super = /*offset=*/201}, NondetRegLayout{
+  ._super = /*offset=*/202}, NondetRegLayout{
+  ._super = /*offset=*/203}}};
 __device__ constexpr _Arguments_PoseidonLoadIn_SuperLayout kLayout__841 = _Arguments_PoseidonLoadIn_SuperLayout{
   .memoryArg = kLayout__701,   .cycleArg = kLayout__718};
 __device__ constexpr PoseidonLoadInLayout kLayout__777 = PoseidonLoadInLayout{
@@ -5644,7 +5653,10 @@ __device__ constexpr Poseidon0StateArm2Layout kLayout__776 = Poseidon0StateArm2L
   ._super = /*offset=*/189}},   ._extra25 = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/190},   .val = NondetRegLayout{
-  ._super = /*offset=*/191}}};
+  ._super = /*offset=*/191}},   ._extra26 = ArgU8Layout{
+  .count = NondetRegLayout{
+  ._super = /*offset=*/192},   .val = NondetRegLayout{
+  ._super = /*offset=*/193}}};
 __device__ constexpr Poseidon0StateArm3Layout kLayout__842 = Poseidon0StateArm3Layout{
   ._super = kLayout__698,   ._extra0 = kLayout__702,   ._extra1 = kLayout__703,   ._extra2 = kLayout__704,   ._extra3 = kLayout__705,   ._extra4 = kLayout__706,   ._extra5 = kLayout__707,   ._extra6 = kLayout__708,   ._extra7 = kLayout__709,   ._extra8 = kLayout__710,   ._extra9 = kLayout__711,   ._extra10 = kLayout__712,   ._extra11 = kLayout__713,   ._extra12 = kLayout__714,   ._extra13 = kLayout__715,   ._extra14 = kLayout__716,   ._extra15 = kLayout__717,   ._extra16 = CycleArgLayout{
   .count = NondetRegLayout{
@@ -5748,7 +5760,10 @@ __device__ constexpr Poseidon0StateArm3Layout kLayout__842 = Poseidon0StateArm3L
   ._super = /*offset=*/189}},   ._extra49 = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/190},   .val = NondetRegLayout{
-  ._super = /*offset=*/191}}};
+  ._super = /*offset=*/191}},   ._extra50 = ArgU8Layout{
+  .count = NondetRegLayout{
+  ._super = /*offset=*/192},   .val = NondetRegLayout{
+  ._super = /*offset=*/193}}};
 __device__ constexpr Poseidon0StateArm4Layout kLayout__843 = Poseidon0StateArm4Layout{
   ._super = kLayout__698,   ._extra0 = kLayout__702,   ._extra1 = kLayout__703,   ._extra2 = kLayout__704,   ._extra3 = kLayout__705,   ._extra4 = kLayout__706,   ._extra5 = kLayout__707,   ._extra6 = kLayout__708,   ._extra7 = kLayout__709,   ._extra8 = kLayout__710,   ._extra9 = kLayout__711,   ._extra10 = kLayout__712,   ._extra11 = kLayout__713,   ._extra12 = kLayout__714,   ._extra13 = kLayout__715,   ._extra14 = kLayout__716,   ._extra15 = kLayout__717,   ._extra16 = CycleArgLayout{
   .count = NondetRegLayout{
@@ -5852,7 +5867,10 @@ __device__ constexpr Poseidon0StateArm4Layout kLayout__843 = Poseidon0StateArm4L
   ._super = /*offset=*/189}},   ._extra49 = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/190},   .val = NondetRegLayout{
-  ._super = /*offset=*/191}}};
+  ._super = /*offset=*/191}},   ._extra50 = ArgU8Layout{
+  .count = NondetRegLayout{
+  ._super = /*offset=*/192},   .val = NondetRegLayout{
+  ._super = /*offset=*/193}}};
 __device__ constexpr PoseidonCheckOut__0_SuperLayout kLayout__850 = PoseidonCheckOut__0_SuperLayout{
   .goal = kLayout__752};
 __device__ constexpr PoseidonCheckOut__0_SuperLayout kLayout__851 = PoseidonCheckOut__0_SuperLayout{
@@ -5873,8 +5891,8 @@ __device__ constexpr PoseidonCheckOut__0_SuperLayout8LayoutArray kLayout__849 = 
 __device__ constexpr PoseidonCheckOutLayout kLayout__848 = PoseidonCheckOutLayout{
   ._super = kLayout__698,   ._1 = kLayout__849,   .isNormal = IsZeroLayout{
   ._super = NondetRegLayout{
-  ._super = /*offset=*/196},   .inv = NondetRegLayout{
-  ._super = /*offset=*/197}}};
+  ._super = /*offset=*/198},   .inv = NondetRegLayout{
+  ._super = /*offset=*/199}}};
 __device__ constexpr PoseidonDoOut_SuperArm0Layout kLayout__847 = PoseidonDoOut_SuperArm0Layout{
   ._super = kLayout__848,   ._extra0 = ArgU16Layout{
   .count = NondetRegLayout{
@@ -5977,7 +5995,7 @@ __device__ constexpr FieldToWord__0Layout kLayout__865 = FieldToWord__0Layout{
   .arm0 = kLayout__866,   .arm1 = kLayout__868};
 __device__ constexpr FieldToWordLayout kLayout__861 = FieldToWordLayout{
   .low = kLayout__862,   .high = kLayout__863,   .lowIsZero = NondetRegLayout{
-  ._super = /*offset=*/196},   ._arguments_FieldToWord__0 = kLayout__864,   ._2 = kLayout__865};
+  ._super = /*offset=*/198},   ._arguments_FieldToWord__0 = kLayout__864,   ._2 = kLayout__865};
 __device__ constexpr MemoryWriteLayout kLayout__869 = MemoryWriteLayout{
   .io = kLayout__729,   ._0 = kLayout__730};
 __device__ constexpr PoseidonStoreOut__0_SuperLayout kLayout__860 = PoseidonStoreOut__0_SuperLayout{
@@ -6010,7 +6028,7 @@ __device__ constexpr FieldToWord__0Layout kLayout__875 = FieldToWord__0Layout{
   .arm0 = kLayout__876,   .arm1 = kLayout__878};
 __device__ constexpr FieldToWordLayout kLayout__871 = FieldToWordLayout{
   .low = kLayout__872,   .high = kLayout__873,   .lowIsZero = NondetRegLayout{
-  ._super = /*offset=*/197},   ._arguments_FieldToWord__0 = kLayout__874,   ._2 = kLayout__875};
+  ._super = /*offset=*/199},   ._arguments_FieldToWord__0 = kLayout__874,   ._2 = kLayout__875};
 __device__ constexpr MemoryWriteLayout kLayout__879 = MemoryWriteLayout{
   .io = kLayout__734,   ._0 = kLayout__735};
 __device__ constexpr PoseidonStoreOut__0_SuperLayout kLayout__870 = PoseidonStoreOut__0_SuperLayout{
@@ -6043,7 +6061,7 @@ __device__ constexpr FieldToWord__0Layout kLayout__885 = FieldToWord__0Layout{
   .arm0 = kLayout__886,   .arm1 = kLayout__888};
 __device__ constexpr FieldToWordLayout kLayout__881 = FieldToWordLayout{
   .low = kLayout__882,   .high = kLayout__883,   .lowIsZero = NondetRegLayout{
-  ._super = /*offset=*/198},   ._arguments_FieldToWord__0 = kLayout__884,   ._2 = kLayout__885};
+  ._super = /*offset=*/200},   ._arguments_FieldToWord__0 = kLayout__884,   ._2 = kLayout__885};
 __device__ constexpr MemoryWriteLayout kLayout__889 = MemoryWriteLayout{
   .io = kLayout__739,   ._0 = kLayout__740};
 __device__ constexpr PoseidonStoreOut__0_SuperLayout kLayout__880 = PoseidonStoreOut__0_SuperLayout{
@@ -6071,7 +6089,7 @@ __device__ constexpr FieldToWord__0Layout kLayout__895 = FieldToWord__0Layout{
   .arm0 = kLayout__896,   .arm1 = kLayout__897};
 __device__ constexpr FieldToWordLayout kLayout__891 = FieldToWordLayout{
   .low = kLayout__892,   .high = kLayout__893,   .lowIsZero = NondetRegLayout{
-  ._super = /*offset=*/199},   ._arguments_FieldToWord__0 = kLayout__894,   ._2 = kLayout__895};
+  ._super = /*offset=*/201},   ._arguments_FieldToWord__0 = kLayout__894,   ._2 = kLayout__895};
 __device__ constexpr MemoryWriteLayout kLayout__898 = MemoryWriteLayout{
   .io = kLayout__743,   ._0 = kLayout__744};
 __device__ constexpr PoseidonStoreOut__0_SuperLayout kLayout__890 = PoseidonStoreOut__0_SuperLayout{
@@ -6104,7 +6122,7 @@ __device__ constexpr FieldToWord__0Layout kLayout__904 = FieldToWord__0Layout{
   .arm0 = kLayout__905,   .arm1 = kLayout__907};
 __device__ constexpr FieldToWordLayout kLayout__900 = FieldToWordLayout{
   .low = kLayout__901,   .high = kLayout__902,   .lowIsZero = NondetRegLayout{
-  ._super = /*offset=*/200},   ._arguments_FieldToWord__0 = kLayout__903,   ._2 = kLayout__904};
+  ._super = /*offset=*/202},   ._arguments_FieldToWord__0 = kLayout__903,   ._2 = kLayout__904};
 __device__ constexpr MemoryWriteLayout kLayout__908 = MemoryWriteLayout{
   .io = kLayout__758,   ._0 = kLayout__759};
 __device__ constexpr PoseidonStoreOut__0_SuperLayout kLayout__899 = PoseidonStoreOut__0_SuperLayout{
@@ -6137,7 +6155,7 @@ __device__ constexpr FieldToWord__0Layout kLayout__914 = FieldToWord__0Layout{
   .arm0 = kLayout__915,   .arm1 = kLayout__917};
 __device__ constexpr FieldToWordLayout kLayout__910 = FieldToWordLayout{
   .low = kLayout__911,   .high = kLayout__912,   .lowIsZero = NondetRegLayout{
-  ._super = /*offset=*/201},   ._arguments_FieldToWord__0 = kLayout__913,   ._2 = kLayout__914};
+  ._super = /*offset=*/203},   ._arguments_FieldToWord__0 = kLayout__913,   ._2 = kLayout__914};
 __device__ constexpr MemoryWriteLayout kLayout__918 = MemoryWriteLayout{
   .io = kLayout__763,   ._0 = kLayout__764};
 __device__ constexpr PoseidonStoreOut__0_SuperLayout kLayout__909 = PoseidonStoreOut__0_SuperLayout{
@@ -6170,7 +6188,7 @@ __device__ constexpr FieldToWord__0Layout kLayout__924 = FieldToWord__0Layout{
   .arm0 = kLayout__925,   .arm1 = kLayout__927};
 __device__ constexpr FieldToWordLayout kLayout__920 = FieldToWordLayout{
   .low = kLayout__921,   .high = kLayout__922,   .lowIsZero = NondetRegLayout{
-  ._super = /*offset=*/202},   ._arguments_FieldToWord__0 = kLayout__923,   ._2 = kLayout__924};
+  ._super = /*offset=*/204},   ._arguments_FieldToWord__0 = kLayout__923,   ._2 = kLayout__924};
 __device__ constexpr MemoryWriteLayout kLayout__928 = MemoryWriteLayout{
   .io = kLayout__768,   ._0 = kLayout__769};
 __device__ constexpr PoseidonStoreOut__0_SuperLayout kLayout__919 = PoseidonStoreOut__0_SuperLayout{
@@ -6203,7 +6221,7 @@ __device__ constexpr FieldToWord__0Layout kLayout__934 = FieldToWord__0Layout{
   .arm0 = kLayout__935,   .arm1 = kLayout__937};
 __device__ constexpr FieldToWordLayout kLayout__930 = FieldToWordLayout{
   .low = kLayout__931,   .high = kLayout__932,   .lowIsZero = NondetRegLayout{
-  ._super = /*offset=*/203},   ._arguments_FieldToWord__0 = kLayout__933,   ._2 = kLayout__934};
+  ._super = /*offset=*/205},   ._arguments_FieldToWord__0 = kLayout__933,   ._2 = kLayout__934};
 __device__ constexpr MemoryWriteLayout kLayout__938 = MemoryWriteLayout{
   .io = kLayout__773,   ._0 = kLayout__774};
 __device__ constexpr PoseidonStoreOut__0_SuperLayout kLayout__929 = PoseidonStoreOut__0_SuperLayout{
@@ -6212,9 +6230,8 @@ __device__ constexpr PoseidonStoreOut__0_SuperLayout8LayoutArray kLayout__859 = 
 __device__ constexpr PoseidonStoreOutLayout kLayout__858 = PoseidonStoreOutLayout{
   ._super = kLayout__698,   ._1 = kLayout__859,   .isNormal = IsZeroLayout{
   ._super = NondetRegLayout{
-  ._super = /*offset=*/204},   .inv = NondetRegLayout{
-  ._super = /*offset=*/205}},   .extInv = NondetExtRegLayout{
-  ._super = /*offset=*/206}};
+  ._super = /*offset=*/206},   .inv = NondetRegLayout{
+  ._super = /*offset=*/207}}};
 __device__ constexpr PoseidonDoOut_SuperLayout kLayout__846 = PoseidonDoOut_SuperLayout{
   ._super = kLayout__698,   .arm0 = kLayout__847,   .arm1 = kLayout__858};
 __device__ constexpr _Arguments_PoseidonDoOut_SuperLayout kLayout__939 = _Arguments_PoseidonDoOut_SuperLayout{
@@ -6228,16 +6245,19 @@ __device__ constexpr Poseidon0StateArm5Layout kLayout__844 = Poseidon0StateArm5L
   ._super = /*offset=*/189}},   ._extra1 = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/190},   .val = NondetRegLayout{
-  ._super = /*offset=*/191}}};
+  ._super = /*offset=*/191}},   ._extra2 = ArgU8Layout{
+  .count = NondetRegLayout{
+  ._super = /*offset=*/192},   .val = NondetRegLayout{
+  ._super = /*offset=*/193}}};
 __device__ constexpr PoseidonPaging_SuperLayout kLayout__942 = PoseidonPaging_SuperLayout{
   ._super = kLayout__698,   .arm0 = kLayout__698,   .arm1 = kLayout__698,   .arm2 = kLayout__698,   .arm3 = kLayout__698,   .arm4 = kLayout__698,   .arm5 = kLayout__698};
 __device__ constexpr NondetRegLayout6LayoutArray kLayout__944 = NondetRegLayout6LayoutArray{NondetRegLayout{
-  ._super = /*offset=*/198}, NondetRegLayout{
-  ._super = /*offset=*/199}, NondetRegLayout{
   ._super = /*offset=*/200}, NondetRegLayout{
   ._super = /*offset=*/201}, NondetRegLayout{
   ._super = /*offset=*/202}, NondetRegLayout{
-  ._super = /*offset=*/203}};
+  ._super = /*offset=*/203}, NondetRegLayout{
+  ._super = /*offset=*/204}, NondetRegLayout{
+  ._super = /*offset=*/205}};
 __device__ constexpr OneHot_6_Layout kLayout__943 = OneHot_6_Layout{
   ._super = kLayout__944};
 __device__ constexpr NondetU8RegLayout kLayout__946 = NondetU8RegLayout{
@@ -6247,32 +6267,39 @@ __device__ constexpr NondetU8RegLayout kLayout__946 = NondetU8RegLayout{
   ._super = /*offset=*/189}}};
 __device__ constexpr IsU24Layout kLayout__945 = IsU24Layout{
   .low16 = kLayout__862,   ._0 = kLayout__946};
-__device__ constexpr _Arguments_PoseidonPaging__1Layout kLayout__947 = _Arguments_PoseidonPaging__1Layout{
-  .argU16 = ArgU16Layout1LayoutArray{ArgU16Layout{
-  .count = NondetRegLayout{
-  ._super = /*offset=*/157},   .val = NondetRegLayout{
-  ._super = /*offset=*/76}}},   .argU8 = ArgU8Layout1LayoutArray{ArgU8Layout{
-  .count = NondetRegLayout{
-  ._super = /*offset=*/190},   .val = NondetRegLayout{
-  ._super = /*offset=*/191}}}};
-__device__ constexpr NondetU8RegLayout kLayout__951 = NondetU8RegLayout{
+__device__ constexpr NondetU8RegLayout kLayout__948 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/190},   .val = NondetRegLayout{
   ._super = /*offset=*/191}}};
-__device__ constexpr IsU24Layout kLayout__950 = IsU24Layout{
-  .low16 = kLayout__863,   ._0 = kLayout__951};
-__device__ constexpr PoseidonPaging__1Arm0_SuperLayout kLayout__949 = PoseidonPaging__1Arm0_SuperLayout{
-  ._0 = kLayout__950};
-__device__ constexpr PoseidonPaging__1Arm1_SuperLayout kLayout__952 = PoseidonPaging__1Arm1_SuperLayout{
-  ._0 = kLayout__950};
-__device__ constexpr PoseidonPaging__1Layout kLayout__948 = PoseidonPaging__1Layout{
-  .arm0 = kLayout__949,   .arm1 = kLayout__952};
+__device__ constexpr IsU24Layout kLayout__947 = IsU24Layout{
+  .low16 = kLayout__863,   ._0 = kLayout__948};
+__device__ constexpr _Arguments_PoseidonPaging__2Layout kLayout__949 = _Arguments_PoseidonPaging__2Layout{
+  .argU16 = ArgU16Layout1LayoutArray{ArgU16Layout{
+  .count = NondetRegLayout{
+  ._super = /*offset=*/158},   .val = NondetRegLayout{
+  ._super = /*offset=*/159}}},   .argU8 = ArgU8Layout1LayoutArray{ArgU8Layout{
+  .count = NondetRegLayout{
+  ._super = /*offset=*/192},   .val = NondetRegLayout{
+  ._super = /*offset=*/193}}}};
+__device__ constexpr NondetU8RegLayout kLayout__953 = NondetU8RegLayout{
+  .arg = ArgU8Layout{
+  .count = NondetRegLayout{
+  ._super = /*offset=*/192},   .val = NondetRegLayout{
+  ._super = /*offset=*/193}}};
+__device__ constexpr IsU24Layout kLayout__952 = IsU24Layout{
+  .low16 = kLayout__867,   ._0 = kLayout__953};
+__device__ constexpr PoseidonPaging__2Arm0_SuperLayout kLayout__951 = PoseidonPaging__2Arm0_SuperLayout{
+  ._0 = kLayout__952};
+__device__ constexpr PoseidonPaging__2Arm1_SuperLayout kLayout__954 = PoseidonPaging__2Arm1_SuperLayout{
+  ._0 = kLayout__952};
+__device__ constexpr PoseidonPaging__2Layout kLayout__950 = PoseidonPaging__2Layout{
+  .arm0 = kLayout__951,   .arm1 = kLayout__954};
 __device__ constexpr PoseidonPagingLayout kLayout__941 = PoseidonPagingLayout{
   ._super = kLayout__942,   .curIdx = NondetRegLayout{
-  ._super = /*offset=*/196},   .curMode = NondetRegLayout{
-  ._super = /*offset=*/197},   .modeSplit = kLayout__943,   ._0 = kLayout__945,   ._arguments_PoseidonPaging__1 = kLayout__947,   ._3 = kLayout__948,   ._4 = NondetRegLayout{
-  ._super = /*offset=*/204}};
+  ._super = /*offset=*/198},   .curMode = NondetRegLayout{
+  ._super = /*offset=*/199},   .modeSplit = kLayout__943,   ._0 = kLayout__945,   ._1 = kLayout__947,   ._arguments_PoseidonPaging__2 = kLayout__949,   ._4 = kLayout__950,   ._5 = NondetRegLayout{
+  ._super = /*offset=*/206}};
 __device__ constexpr Poseidon0StateArm6Layout kLayout__940 = Poseidon0StateArm6Layout{
   ._super = kLayout__941,   ._extra0 = kLayout__702,   ._extra1 = kLayout__703,   ._extra2 = kLayout__704,   ._extra3 = kLayout__705,   ._extra4 = kLayout__706,   ._extra5 = kLayout__707,   ._extra6 = kLayout__708,   ._extra7 = kLayout__709,   ._extra8 = kLayout__710,   ._extra9 = kLayout__711,   ._extra10 = kLayout__712,   ._extra11 = kLayout__713,   ._extra12 = kLayout__714,   ._extra13 = kLayout__715,   ._extra14 = kLayout__716,   ._extra15 = kLayout__717,   ._extra16 = CycleArgLayout{
   .count = NondetRegLayout{
@@ -6300,103 +6327,103 @@ __device__ constexpr Poseidon0StateArm6Layout kLayout__940 = Poseidon0StateArm6L
   ._super = /*offset=*/154},   .cycle = NondetRegLayout{
   ._super = /*offset=*/155}},   ._extra24 = ArgU16Layout{
   .count = NondetRegLayout{
-  ._super = /*offset=*/158},   .val = NondetRegLayout{
-  ._super = /*offset=*/159}},   ._extra25 = ArgU16Layout{
-  .count = NondetRegLayout{
   ._super = /*offset=*/160},   .val = NondetRegLayout{
-  ._super = /*offset=*/84}},   ._extra26 = ArgU16Layout{
+  ._super = /*offset=*/84}},   ._extra25 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/161},   .val = NondetRegLayout{
-  ._super = /*offset=*/85}},   ._extra27 = ArgU16Layout{
+  ._super = /*offset=*/85}},   ._extra26 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/162},   .val = NondetRegLayout{
-  ._super = /*offset=*/163}},   ._extra28 = ArgU16Layout{
+  ._super = /*offset=*/163}},   ._extra27 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/164},   .val = NondetRegLayout{
-  ._super = /*offset=*/93}},   ._extra29 = ArgU16Layout{
+  ._super = /*offset=*/93}},   ._extra28 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/165},   .val = NondetRegLayout{
-  ._super = /*offset=*/94}},   ._extra30 = ArgU16Layout{
+  ._super = /*offset=*/94}},   ._extra29 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/166},   .val = NondetRegLayout{
-  ._super = /*offset=*/167}},   ._extra31 = ArgU16Layout{
+  ._super = /*offset=*/167}},   ._extra30 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/168},   .val = NondetRegLayout{
-  ._super = /*offset=*/102}},   ._extra32 = ArgU16Layout{
+  ._super = /*offset=*/102}},   ._extra31 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/169},   .val = NondetRegLayout{
-  ._super = /*offset=*/103}},   ._extra33 = ArgU16Layout{
+  ._super = /*offset=*/103}},   ._extra32 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/170},   .val = NondetRegLayout{
-  ._super = /*offset=*/171}},   ._extra34 = ArgU16Layout{
+  ._super = /*offset=*/171}},   ._extra33 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/172},   .val = NondetRegLayout{
-  ._super = /*offset=*/111}},   ._extra35 = ArgU16Layout{
+  ._super = /*offset=*/111}},   ._extra34 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/173},   .val = NondetRegLayout{
-  ._super = /*offset=*/112}},   ._extra36 = ArgU16Layout{
+  ._super = /*offset=*/112}},   ._extra35 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/174},   .val = NondetRegLayout{
-  ._super = /*offset=*/175}},   ._extra37 = ArgU16Layout{
+  ._super = /*offset=*/175}},   ._extra36 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/176},   .val = NondetRegLayout{
-  ._super = /*offset=*/120}},   ._extra38 = ArgU16Layout{
+  ._super = /*offset=*/120}},   ._extra37 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/177},   .val = NondetRegLayout{
-  ._super = /*offset=*/121}},   ._extra39 = ArgU16Layout{
+  ._super = /*offset=*/121}},   ._extra38 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/178},   .val = NondetRegLayout{
-  ._super = /*offset=*/179}},   ._extra40 = ArgU16Layout{
+  ._super = /*offset=*/179}},   ._extra39 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/180},   .val = NondetRegLayout{
-  ._super = /*offset=*/129}},   ._extra41 = ArgU16Layout{
+  ._super = /*offset=*/129}},   ._extra40 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/181},   .val = NondetRegLayout{
-  ._super = /*offset=*/130}},   ._extra42 = ArgU16Layout{
+  ._super = /*offset=*/130}},   ._extra41 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/182},   .val = NondetRegLayout{
-  ._super = /*offset=*/183}},   ._extra43 = ArgU16Layout{
+  ._super = /*offset=*/183}},   ._extra42 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/184},   .val = NondetRegLayout{
-  ._super = /*offset=*/138}},   ._extra44 = ArgU16Layout{
+  ._super = /*offset=*/138}},   ._extra43 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/185},   .val = NondetRegLayout{
-  ._super = /*offset=*/139}},   ._extra45 = ArgU16Layout{
+  ._super = /*offset=*/139}},   ._extra44 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/186},   .val = NondetRegLayout{
   ._super = /*offset=*/187}}};
-__device__ constexpr PoseidonStoreState__0_SuperLayout kLayout__956 = PoseidonStoreState__0_SuperLayout{
-  .ftw = kLayout__861,   .mw = kLayout__869};
-__device__ constexpr PoseidonStoreState__0_SuperLayout kLayout__957 = PoseidonStoreState__0_SuperLayout{
-  .ftw = kLayout__871,   .mw = kLayout__879};
 __device__ constexpr PoseidonStoreState__0_SuperLayout kLayout__958 = PoseidonStoreState__0_SuperLayout{
-  .ftw = kLayout__881,   .mw = kLayout__889};
+  .ftw = kLayout__861,   .mw = kLayout__869};
 __device__ constexpr PoseidonStoreState__0_SuperLayout kLayout__959 = PoseidonStoreState__0_SuperLayout{
-  .ftw = kLayout__891,   .mw = kLayout__898};
+  .ftw = kLayout__871,   .mw = kLayout__879};
 __device__ constexpr PoseidonStoreState__0_SuperLayout kLayout__960 = PoseidonStoreState__0_SuperLayout{
-  .ftw = kLayout__900,   .mw = kLayout__908};
+  .ftw = kLayout__881,   .mw = kLayout__889};
 __device__ constexpr PoseidonStoreState__0_SuperLayout kLayout__961 = PoseidonStoreState__0_SuperLayout{
-  .ftw = kLayout__910,   .mw = kLayout__918};
+  .ftw = kLayout__891,   .mw = kLayout__898};
 __device__ constexpr PoseidonStoreState__0_SuperLayout kLayout__962 = PoseidonStoreState__0_SuperLayout{
-  .ftw = kLayout__920,   .mw = kLayout__928};
+  .ftw = kLayout__900,   .mw = kLayout__908};
 __device__ constexpr PoseidonStoreState__0_SuperLayout kLayout__963 = PoseidonStoreState__0_SuperLayout{
+  .ftw = kLayout__910,   .mw = kLayout__918};
+__device__ constexpr PoseidonStoreState__0_SuperLayout kLayout__964 = PoseidonStoreState__0_SuperLayout{
+  .ftw = kLayout__920,   .mw = kLayout__928};
+__device__ constexpr PoseidonStoreState__0_SuperLayout kLayout__965 = PoseidonStoreState__0_SuperLayout{
   .ftw = kLayout__930,   .mw = kLayout__938};
-__device__ constexpr PoseidonStoreState__0_SuperLayout8LayoutArray kLayout__955 = PoseidonStoreState__0_SuperLayout8LayoutArray{kLayout__956, kLayout__957, kLayout__958, kLayout__959, kLayout__960, kLayout__961, kLayout__962, kLayout__963};
-__device__ constexpr PoseidonStoreStateLayout kLayout__954 = PoseidonStoreStateLayout{
-  ._super = kLayout__698,   ._1 = kLayout__955};
-__device__ constexpr Poseidon0StateArm7Layout kLayout__953 = Poseidon0StateArm7Layout{
-  ._super = kLayout__954,   ._extra0 = ArgU8Layout{
+__device__ constexpr PoseidonStoreState__0_SuperLayout8LayoutArray kLayout__957 = PoseidonStoreState__0_SuperLayout8LayoutArray{kLayout__958, kLayout__959, kLayout__960, kLayout__961, kLayout__962, kLayout__963, kLayout__964, kLayout__965};
+__device__ constexpr PoseidonStoreStateLayout kLayout__956 = PoseidonStoreStateLayout{
+  ._super = kLayout__698,   ._1 = kLayout__957};
+__device__ constexpr Poseidon0StateArm7Layout kLayout__955 = Poseidon0StateArm7Layout{
+  ._super = kLayout__956,   ._extra0 = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/188},   .val = NondetRegLayout{
   ._super = /*offset=*/189}},   ._extra1 = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/190},   .val = NondetRegLayout{
-  ._super = /*offset=*/191}}};
+  ._super = /*offset=*/191}},   ._extra2 = ArgU8Layout{
+  .count = NondetRegLayout{
+  ._super = /*offset=*/192},   .val = NondetRegLayout{
+  ._super = /*offset=*/193}}};
 __device__ constexpr Poseidon0StateLayout kLayout__721 = Poseidon0StateLayout{
-  ._super = kLayout__698,   .arm0 = kLayout__722,   .arm1 = kLayout__749,   .arm2 = kLayout__776,   .arm3 = kLayout__842,   .arm4 = kLayout__843,   .arm5 = kLayout__844,   .arm6 = kLayout__940,   .arm7 = kLayout__953};
+  ._super = kLayout__698,   .arm0 = kLayout__722,   .arm1 = kLayout__749,   .arm2 = kLayout__776,   .arm3 = kLayout__842,   .arm4 = kLayout__843,   .arm5 = kLayout__844,   .arm6 = kLayout__940,   .arm7 = kLayout__955};
 __device__ constexpr Poseidon0Layout kLayout__696 = Poseidon0Layout{
   ._0 = kLayout__697,   .state = kLayout__698,   ._arguments_Poseidon0State = kLayout__700,   .stateRedef = kLayout__721};
-__device__ constexpr DoCycleTableLayout kLayout__965 = DoCycleTableLayout{
+__device__ constexpr DoCycleTableLayout kLayout__967 = DoCycleTableLayout{
   .arg1 = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/68},   .cycle = NondetRegLayout{
@@ -6404,7 +6431,7 @@ __device__ constexpr DoCycleTableLayout kLayout__965 = DoCycleTableLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/70},   .cycle = NondetRegLayout{
   ._super = /*offset=*/71}}};
-__device__ constexpr SBoxLayout24LayoutArray kLayout__970 = SBoxLayout24LayoutArray{SBoxLayout{
+__device__ constexpr SBoxLayout24LayoutArray kLayout__972 = SBoxLayout24LayoutArray{SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/78},   .cubed = NondetRegLayout{
   ._super = /*offset=*/79}}, SBoxLayout{
@@ -6477,9 +6504,9 @@ __device__ constexpr SBoxLayout24LayoutArray kLayout__970 = SBoxLayout24LayoutAr
   ._super = NondetRegLayout{
   ._super = /*offset=*/124},   .cubed = NondetRegLayout{
   ._super = /*offset=*/125}}};
-__device__ constexpr DoExtRoundLayout kLayout__969 = DoExtRoundLayout{
-  ._1 = kLayout__970};
-__device__ constexpr NondetRegLayout8LayoutArray kLayout__972 = NondetRegLayout8LayoutArray{NondetRegLayout{
+__device__ constexpr DoExtRoundLayout kLayout__971 = DoExtRoundLayout{
+  ._1 = kLayout__972};
+__device__ constexpr NondetRegLayout8LayoutArray kLayout__974 = NondetRegLayout8LayoutArray{NondetRegLayout{
   ._super = /*offset=*/126}, NondetRegLayout{
   ._super = /*offset=*/127}, NondetRegLayout{
   ._super = /*offset=*/128}, NondetRegLayout{
@@ -6488,11 +6515,11 @@ __device__ constexpr NondetRegLayout8LayoutArray kLayout__972 = NondetRegLayout8
   ._super = /*offset=*/131}, NondetRegLayout{
   ._super = /*offset=*/132}, NondetRegLayout{
   ._super = /*offset=*/133}};
-__device__ constexpr OneHot_8_Layout kLayout__971 = OneHot_8_Layout{
-  ._super = kLayout__972};
-__device__ constexpr DoExtRoundByIdxLayout kLayout__968 = DoExtRoundByIdxLayout{
-  ._super = kLayout__969,   .idxHot = kLayout__971};
-__device__ constexpr PoseidonExtRoundLayout kLayout__967 = PoseidonExtRoundLayout{
+__device__ constexpr OneHot_8_Layout kLayout__973 = OneHot_8_Layout{
+  ._super = kLayout__974};
+__device__ constexpr DoExtRoundByIdxLayout kLayout__970 = DoExtRoundByIdxLayout{
+  ._super = kLayout__971,   .idxHot = kLayout__973};
+__device__ constexpr PoseidonExtRoundLayout kLayout__969 = PoseidonExtRoundLayout{
   ._super = kLayout__698,   .isRound3 = IsZeroLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/72},   .inv = NondetRegLayout{
@@ -6502,122 +6529,122 @@ __device__ constexpr PoseidonExtRoundLayout kLayout__967 = PoseidonExtRoundLayou
   ._super = /*offset=*/75}},   .lastBlock = IsZeroLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/76},   .inv = NondetRegLayout{
-  ._super = /*offset=*/77}},   .nextInner = kLayout__968};
-__device__ constexpr DoIntRoundLayout kLayout__976 = DoIntRoundLayout{
+  ._super = /*offset=*/77}},   .nextInner = kLayout__970};
+__device__ constexpr DoIntRoundLayout kLayout__978 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/72},   .cubed = NondetRegLayout{
   ._super = /*offset=*/73}}};
-__device__ constexpr DoIntRoundLayout kLayout__977 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__979 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/74},   .cubed = NondetRegLayout{
   ._super = /*offset=*/75}}};
-__device__ constexpr DoIntRoundLayout kLayout__978 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__980 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/76},   .cubed = NondetRegLayout{
   ._super = /*offset=*/77}}};
-__device__ constexpr DoIntRoundLayout kLayout__979 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__981 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/78},   .cubed = NondetRegLayout{
   ._super = /*offset=*/79}}};
-__device__ constexpr DoIntRoundLayout kLayout__980 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__982 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/80},   .cubed = NondetRegLayout{
   ._super = /*offset=*/81}}};
-__device__ constexpr DoIntRoundLayout kLayout__981 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__983 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/82},   .cubed = NondetRegLayout{
   ._super = /*offset=*/83}}};
-__device__ constexpr DoIntRoundLayout kLayout__982 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__984 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/84},   .cubed = NondetRegLayout{
   ._super = /*offset=*/85}}};
-__device__ constexpr DoIntRoundLayout kLayout__983 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__985 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/86},   .cubed = NondetRegLayout{
   ._super = /*offset=*/87}}};
-__device__ constexpr DoIntRoundLayout kLayout__984 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__986 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/88},   .cubed = NondetRegLayout{
   ._super = /*offset=*/89}}};
-__device__ constexpr DoIntRoundLayout kLayout__985 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__987 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/90},   .cubed = NondetRegLayout{
   ._super = /*offset=*/91}}};
-__device__ constexpr DoIntRoundLayout kLayout__986 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__988 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/92},   .cubed = NondetRegLayout{
   ._super = /*offset=*/93}}};
-__device__ constexpr DoIntRoundLayout kLayout__987 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__989 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/94},   .cubed = NondetRegLayout{
   ._super = /*offset=*/95}}};
-__device__ constexpr DoIntRoundLayout kLayout__988 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__990 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/96},   .cubed = NondetRegLayout{
   ._super = /*offset=*/97}}};
-__device__ constexpr DoIntRoundLayout kLayout__989 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__991 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/98},   .cubed = NondetRegLayout{
   ._super = /*offset=*/99}}};
-__device__ constexpr DoIntRoundLayout kLayout__990 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__992 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/100},   .cubed = NondetRegLayout{
   ._super = /*offset=*/101}}};
-__device__ constexpr DoIntRoundLayout kLayout__991 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__993 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/102},   .cubed = NondetRegLayout{
   ._super = /*offset=*/103}}};
-__device__ constexpr DoIntRoundLayout kLayout__992 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__994 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/104},   .cubed = NondetRegLayout{
   ._super = /*offset=*/105}}};
-__device__ constexpr DoIntRoundLayout kLayout__993 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__995 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/106},   .cubed = NondetRegLayout{
   ._super = /*offset=*/107}}};
-__device__ constexpr DoIntRoundLayout kLayout__994 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__996 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/108},   .cubed = NondetRegLayout{
   ._super = /*offset=*/109}}};
-__device__ constexpr DoIntRoundLayout kLayout__995 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__997 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/110},   .cubed = NondetRegLayout{
   ._super = /*offset=*/111}}};
-__device__ constexpr DoIntRoundLayout kLayout__996 = DoIntRoundLayout{
+__device__ constexpr DoIntRoundLayout kLayout__998 = DoIntRoundLayout{
   .sbox = SBoxLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/112},   .cubed = NondetRegLayout{
   ._super = /*offset=*/113}}};
-__device__ constexpr DoIntRoundLayout21LayoutArray kLayout__975 = DoIntRoundLayout21LayoutArray{kLayout__976, kLayout__977, kLayout__978, kLayout__979, kLayout__980, kLayout__981, kLayout__982, kLayout__983, kLayout__984, kLayout__985, kLayout__986, kLayout__987, kLayout__988, kLayout__989, kLayout__990, kLayout__991, kLayout__992, kLayout__993, kLayout__994, kLayout__995, kLayout__996};
-__device__ constexpr DoIntRoundsLayout kLayout__974 = DoIntRoundsLayout{
-  ._super = kLayout__975};
-__device__ constexpr PoseidonIntRoundsLayout kLayout__973 = PoseidonIntRoundsLayout{
-  ._super = kLayout__698,   .nextInner = kLayout__974};
-__device__ constexpr Poseidon1StateLayout kLayout__966 = Poseidon1StateLayout{
-  ._super = kLayout__698,   .arm0 = kLayout__967,   .arm1 = kLayout__973,   .arm2 = kLayout__698,   .arm3 = kLayout__698,   .arm4 = kLayout__698,   .arm5 = kLayout__698,   .arm6 = kLayout__698,   .arm7 = kLayout__698};
-__device__ constexpr Poseidon1Layout kLayout__964 = Poseidon1Layout{
-  ._0 = kLayout__965,   .state = kLayout__698,   .stateRedef = kLayout__966};
-__device__ constexpr DoCycleTableLayout kLayout__998 = DoCycleTableLayout{
+__device__ constexpr DoIntRoundLayout21LayoutArray kLayout__977 = DoIntRoundLayout21LayoutArray{kLayout__978, kLayout__979, kLayout__980, kLayout__981, kLayout__982, kLayout__983, kLayout__984, kLayout__985, kLayout__986, kLayout__987, kLayout__988, kLayout__989, kLayout__990, kLayout__991, kLayout__992, kLayout__993, kLayout__994, kLayout__995, kLayout__996, kLayout__997, kLayout__998};
+__device__ constexpr DoIntRoundsLayout kLayout__976 = DoIntRoundsLayout{
+  ._super = kLayout__977};
+__device__ constexpr PoseidonIntRoundsLayout kLayout__975 = PoseidonIntRoundsLayout{
+  ._super = kLayout__698,   .nextInner = kLayout__976};
+__device__ constexpr Poseidon1StateLayout kLayout__968 = Poseidon1StateLayout{
+  ._super = kLayout__698,   .arm0 = kLayout__969,   .arm1 = kLayout__975,   .arm2 = kLayout__698,   .arm3 = kLayout__698,   .arm4 = kLayout__698,   .arm5 = kLayout__698,   .arm6 = kLayout__698,   .arm7 = kLayout__698};
+__device__ constexpr Poseidon1Layout kLayout__966 = Poseidon1Layout{
+  ._0 = kLayout__967,   .state = kLayout__698,   .stateRedef = kLayout__968};
+__device__ constexpr DoCycleTableLayout kLayout__1000 = DoCycleTableLayout{
   .arg1 = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/187},   .cycle = NondetRegLayout{
@@ -6625,7 +6652,7 @@ __device__ constexpr DoCycleTableLayout kLayout__998 = DoCycleTableLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/189},   .cycle = NondetRegLayout{
   ._super = /*offset=*/190}}};
-__device__ constexpr NondetRegLayout32LayoutArray kLayout__1000 = NondetRegLayout32LayoutArray{NondetRegLayout{
+__device__ constexpr NondetRegLayout32LayoutArray kLayout__1002 = NondetRegLayout32LayoutArray{NondetRegLayout{
   ._super = /*offset=*/36}, NondetRegLayout{
   ._super = /*offset=*/37}, NondetRegLayout{
   ._super = /*offset=*/38}, NondetRegLayout{
@@ -6658,7 +6685,7 @@ __device__ constexpr NondetRegLayout32LayoutArray kLayout__1000 = NondetRegLayou
   ._super = /*offset=*/65}, NondetRegLayout{
   ._super = /*offset=*/66}, NondetRegLayout{
   ._super = /*offset=*/67}};
-__device__ constexpr NondetRegLayout32LayoutArray kLayout__1001 = NondetRegLayout32LayoutArray{NondetRegLayout{
+__device__ constexpr NondetRegLayout32LayoutArray kLayout__1003 = NondetRegLayout32LayoutArray{NondetRegLayout{
   ._super = /*offset=*/68}, NondetRegLayout{
   ._super = /*offset=*/69}, NondetRegLayout{
   ._super = /*offset=*/70}, NondetRegLayout{
@@ -6691,7 +6718,7 @@ __device__ constexpr NondetRegLayout32LayoutArray kLayout__1001 = NondetRegLayou
   ._super = /*offset=*/97}, NondetRegLayout{
   ._super = /*offset=*/98}, NondetRegLayout{
   ._super = /*offset=*/99}};
-__device__ constexpr NondetRegLayout32LayoutArray kLayout__1002 = NondetRegLayout32LayoutArray{NondetRegLayout{
+__device__ constexpr NondetRegLayout32LayoutArray kLayout__1004 = NondetRegLayout32LayoutArray{NondetRegLayout{
   ._super = /*offset=*/100}, NondetRegLayout{
   ._super = /*offset=*/101}, NondetRegLayout{
   ._super = /*offset=*/102}, NondetRegLayout{
@@ -6724,7 +6751,7 @@ __device__ constexpr NondetRegLayout32LayoutArray kLayout__1002 = NondetRegLayou
   ._super = /*offset=*/129}, NondetRegLayout{
   ._super = /*offset=*/130}, NondetRegLayout{
   ._super = /*offset=*/131}};
-__device__ constexpr ShaStateLayout kLayout__999 = ShaStateLayout{
+__device__ constexpr ShaStateLayout kLayout__1001 = ShaStateLayout{
   .stateInAddr = NondetRegLayout{
   ._super = /*offset=*/29},   .stateOutAddr = NondetRegLayout{
   ._super = /*offset=*/30},   .dataAddr = NondetRegLayout{
@@ -6732,79 +6759,79 @@ __device__ constexpr ShaStateLayout kLayout__999 = ShaStateLayout{
   ._super = /*offset=*/32},   .kAddr = NondetRegLayout{
   ._super = /*offset=*/33},   .round = NondetRegLayout{
   ._super = /*offset=*/34},   .nextState = NondetRegLayout{
-  ._super = /*offset=*/35},   .a = kLayout__1000,   .e = kLayout__1001,   .w = kLayout__1002};
-__device__ constexpr MemoryArgLayout kLayout__1005 = MemoryArgLayout{
+  ._super = /*offset=*/35},   .a = kLayout__1002,   .e = kLayout__1003,   .w = kLayout__1004};
+__device__ constexpr MemoryArgLayout kLayout__1007 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/132},   .addr = NondetRegLayout{
   ._super = /*offset=*/133},   .cycle = NondetRegLayout{
   ._super = /*offset=*/134},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/135},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/136}};
-__device__ constexpr MemoryArgLayout kLayout__1006 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1008 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/137},   .addr = NondetRegLayout{
   ._super = /*offset=*/133},   .cycle = NondetRegLayout{
   ._super = /*offset=*/138},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/139},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/140}};
-__device__ constexpr MemoryArgLayout kLayout__1007 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1009 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/141},   .addr = NondetRegLayout{
   ._super = /*offset=*/142},   .cycle = NondetRegLayout{
   ._super = /*offset=*/143},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/144},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/145}};
-__device__ constexpr MemoryArgLayout kLayout__1008 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1010 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/146},   .addr = NondetRegLayout{
   ._super = /*offset=*/142},   .cycle = NondetRegLayout{
   ._super = /*offset=*/147},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/148},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/149}};
-__device__ constexpr MemoryArgLayout kLayout__1009 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1011 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/150},   .addr = NondetRegLayout{
   ._super = /*offset=*/151},   .cycle = NondetRegLayout{
   ._super = /*offset=*/152},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/153},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/154}};
-__device__ constexpr MemoryArgLayout kLayout__1010 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1012 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/155},   .addr = NondetRegLayout{
   ._super = /*offset=*/151},   .cycle = NondetRegLayout{
   ._super = /*offset=*/156},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/157},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/158}};
-__device__ constexpr MemoryArgLayout kLayout__1011 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1013 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/159},   .addr = NondetRegLayout{
   ._super = /*offset=*/160},   .cycle = NondetRegLayout{
   ._super = /*offset=*/161},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/162},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/163}};
-__device__ constexpr MemoryArgLayout kLayout__1012 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1014 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/164},   .addr = NondetRegLayout{
   ._super = /*offset=*/160},   .cycle = NondetRegLayout{
   ._super = /*offset=*/165},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/166},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/167}};
-__device__ constexpr MemoryArgLayout kLayout__1013 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1015 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/168},   .addr = NondetRegLayout{
   ._super = /*offset=*/169},   .cycle = NondetRegLayout{
   ._super = /*offset=*/170},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/171},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/172}};
-__device__ constexpr MemoryArgLayout kLayout__1014 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1016 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/173},   .addr = NondetRegLayout{
   ._super = /*offset=*/169},   .cycle = NondetRegLayout{
   ._super = /*offset=*/174},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/175},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/176}};
-__device__ constexpr MemoryArgLayout10LayoutArray kLayout__1004 = MemoryArgLayout10LayoutArray{kLayout__1005, kLayout__1006, kLayout__1007, kLayout__1008, kLayout__1009, kLayout__1010, kLayout__1011, kLayout__1012, kLayout__1013, kLayout__1014};
-__device__ constexpr CycleArgLayout5LayoutArray kLayout__1015 = CycleArgLayout5LayoutArray{CycleArgLayout{
+__device__ constexpr MemoryArgLayout10LayoutArray kLayout__1006 = MemoryArgLayout10LayoutArray{kLayout__1007, kLayout__1008, kLayout__1009, kLayout__1010, kLayout__1011, kLayout__1012, kLayout__1013, kLayout__1014, kLayout__1015, kLayout__1016};
+__device__ constexpr CycleArgLayout5LayoutArray kLayout__1017 = CycleArgLayout5LayoutArray{CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/177},   .cycle = NondetRegLayout{
   ._super = /*offset=*/178}}, CycleArgLayout{
@@ -6820,125 +6847,125 @@ __device__ constexpr CycleArgLayout5LayoutArray kLayout__1015 = CycleArgLayout5L
   .count = NondetRegLayout{
   ._super = /*offset=*/185},   .cycle = NondetRegLayout{
   ._super = /*offset=*/186}}};
-__device__ constexpr _Arguments_Sha0StateLayout kLayout__1003 = _Arguments_Sha0StateLayout{
-  .memoryArg = kLayout__1004,   .cycleArg = kLayout__1015};
-__device__ constexpr MemoryIOLayout kLayout__1020 = MemoryIOLayout{
-  .oldTxn = kLayout__1005,   .newTxn = kLayout__1006};
-__device__ constexpr IsCycleLayout kLayout__1022 = IsCycleLayout{
+__device__ constexpr _Arguments_Sha0StateLayout kLayout__1005 = _Arguments_Sha0StateLayout{
+  .memoryArg = kLayout__1006,   .cycleArg = kLayout__1017};
+__device__ constexpr MemoryIOLayout kLayout__1022 = MemoryIOLayout{
+  .oldTxn = kLayout__1007,   .newTxn = kLayout__1008};
+__device__ constexpr IsCycleLayout kLayout__1024 = IsCycleLayout{
   .arg = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/177},   .cycle = NondetRegLayout{
   ._super = /*offset=*/178}}};
-__device__ constexpr IsForwardLayout kLayout__1021 = IsForwardLayout{
-  ._0 = kLayout__1022};
-__device__ constexpr MemoryReadLayout kLayout__1019 = MemoryReadLayout{
-  .io = kLayout__1020,   ._0 = kLayout__1021};
-__device__ constexpr ReadAddrLayout kLayout__1018 = ReadAddrLayout{
-  .addr32 = kLayout__1019};
-__device__ constexpr MemoryIOLayout kLayout__1025 = MemoryIOLayout{
-  .oldTxn = kLayout__1007,   .newTxn = kLayout__1008};
-__device__ constexpr IsCycleLayout kLayout__1027 = IsCycleLayout{
+__device__ constexpr IsForwardLayout kLayout__1023 = IsForwardLayout{
+  ._0 = kLayout__1024};
+__device__ constexpr MemoryReadLayout kLayout__1021 = MemoryReadLayout{
+  .io = kLayout__1022,   ._0 = kLayout__1023};
+__device__ constexpr ReadAddrLayout kLayout__1020 = ReadAddrLayout{
+  .addr32 = kLayout__1021};
+__device__ constexpr MemoryIOLayout kLayout__1027 = MemoryIOLayout{
+  .oldTxn = kLayout__1009,   .newTxn = kLayout__1010};
+__device__ constexpr IsCycleLayout kLayout__1029 = IsCycleLayout{
   .arg = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/179},   .cycle = NondetRegLayout{
   ._super = /*offset=*/180}}};
-__device__ constexpr IsForwardLayout kLayout__1026 = IsForwardLayout{
-  ._0 = kLayout__1027};
-__device__ constexpr MemoryReadLayout kLayout__1024 = MemoryReadLayout{
-  .io = kLayout__1025,   ._0 = kLayout__1026};
-__device__ constexpr ReadAddrLayout kLayout__1023 = ReadAddrLayout{
-  .addr32 = kLayout__1024};
-__device__ constexpr MemoryIOLayout kLayout__1030 = MemoryIOLayout{
-  .oldTxn = kLayout__1009,   .newTxn = kLayout__1010};
-__device__ constexpr IsCycleLayout kLayout__1032 = IsCycleLayout{
+__device__ constexpr IsForwardLayout kLayout__1028 = IsForwardLayout{
+  ._0 = kLayout__1029};
+__device__ constexpr MemoryReadLayout kLayout__1026 = MemoryReadLayout{
+  .io = kLayout__1027,   ._0 = kLayout__1028};
+__device__ constexpr ReadAddrLayout kLayout__1025 = ReadAddrLayout{
+  .addr32 = kLayout__1026};
+__device__ constexpr MemoryIOLayout kLayout__1032 = MemoryIOLayout{
+  .oldTxn = kLayout__1011,   .newTxn = kLayout__1012};
+__device__ constexpr IsCycleLayout kLayout__1034 = IsCycleLayout{
   .arg = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/181},   .cycle = NondetRegLayout{
   ._super = /*offset=*/182}}};
-__device__ constexpr IsForwardLayout kLayout__1031 = IsForwardLayout{
-  ._0 = kLayout__1032};
-__device__ constexpr MemoryReadLayout kLayout__1029 = MemoryReadLayout{
-  .io = kLayout__1030,   ._0 = kLayout__1031};
-__device__ constexpr ReadAddrLayout kLayout__1028 = ReadAddrLayout{
-  .addr32 = kLayout__1029};
-__device__ constexpr MemoryIOLayout kLayout__1034 = MemoryIOLayout{
-  .oldTxn = kLayout__1011,   .newTxn = kLayout__1012};
-__device__ constexpr IsCycleLayout kLayout__1036 = IsCycleLayout{
+__device__ constexpr IsForwardLayout kLayout__1033 = IsForwardLayout{
+  ._0 = kLayout__1034};
+__device__ constexpr MemoryReadLayout kLayout__1031 = MemoryReadLayout{
+  .io = kLayout__1032,   ._0 = kLayout__1033};
+__device__ constexpr ReadAddrLayout kLayout__1030 = ReadAddrLayout{
+  .addr32 = kLayout__1031};
+__device__ constexpr MemoryIOLayout kLayout__1036 = MemoryIOLayout{
+  .oldTxn = kLayout__1013,   .newTxn = kLayout__1014};
+__device__ constexpr IsCycleLayout kLayout__1038 = IsCycleLayout{
   .arg = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/183},   .cycle = NondetRegLayout{
   ._super = /*offset=*/184}}};
-__device__ constexpr IsForwardLayout kLayout__1035 = IsForwardLayout{
-  ._0 = kLayout__1036};
-__device__ constexpr MemoryReadLayout kLayout__1033 = MemoryReadLayout{
-  .io = kLayout__1034,   ._0 = kLayout__1035};
-__device__ constexpr MemoryIOLayout kLayout__1039 = MemoryIOLayout{
-  .oldTxn = kLayout__1013,   .newTxn = kLayout__1014};
-__device__ constexpr IsCycleLayout kLayout__1041 = IsCycleLayout{
+__device__ constexpr IsForwardLayout kLayout__1037 = IsForwardLayout{
+  ._0 = kLayout__1038};
+__device__ constexpr MemoryReadLayout kLayout__1035 = MemoryReadLayout{
+  .io = kLayout__1036,   ._0 = kLayout__1037};
+__device__ constexpr MemoryIOLayout kLayout__1041 = MemoryIOLayout{
+  .oldTxn = kLayout__1015,   .newTxn = kLayout__1016};
+__device__ constexpr IsCycleLayout kLayout__1043 = IsCycleLayout{
   .arg = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/185},   .cycle = NondetRegLayout{
   ._super = /*offset=*/186}}};
-__device__ constexpr IsForwardLayout kLayout__1040 = IsForwardLayout{
-  ._0 = kLayout__1041};
-__device__ constexpr MemoryReadLayout kLayout__1038 = MemoryReadLayout{
-  .io = kLayout__1039,   ._0 = kLayout__1040};
-__device__ constexpr ReadAddrLayout kLayout__1037 = ReadAddrLayout{
-  .addr32 = kLayout__1038};
-__device__ constexpr ShaEcallLayout kLayout__1017 = ShaEcallLayout{
-  ._super = kLayout__999,   .stateInAddr = kLayout__1018,   .stateOutAddr = kLayout__1023,   .dataAddr = kLayout__1028,   ._0 = kLayout__1033,   .kAddr = kLayout__1037};
-__device__ constexpr MemoryWriteLayout kLayout__1044 = MemoryWriteLayout{
-  .io = kLayout__1030,   ._0 = kLayout__1031};
-__device__ constexpr MemoryWriteLayout kLayout__1045 = MemoryWriteLayout{
-  .io = kLayout__1034,   ._0 = kLayout__1035};
-__device__ constexpr ShaLoadStateLayout kLayout__1043 = ShaLoadStateLayout{
-  ._super = kLayout__999,   .lastRound = IsZeroLayout{
+__device__ constexpr IsForwardLayout kLayout__1042 = IsForwardLayout{
+  ._0 = kLayout__1043};
+__device__ constexpr MemoryReadLayout kLayout__1040 = MemoryReadLayout{
+  .io = kLayout__1041,   ._0 = kLayout__1042};
+__device__ constexpr ReadAddrLayout kLayout__1039 = ReadAddrLayout{
+  .addr32 = kLayout__1040};
+__device__ constexpr ShaEcallLayout kLayout__1019 = ShaEcallLayout{
+  ._super = kLayout__1001,   .stateInAddr = kLayout__1020,   .stateOutAddr = kLayout__1025,   .dataAddr = kLayout__1030,   ._0 = kLayout__1035,   .kAddr = kLayout__1039};
+__device__ constexpr MemoryWriteLayout kLayout__1046 = MemoryWriteLayout{
+  .io = kLayout__1032,   ._0 = kLayout__1033};
+__device__ constexpr MemoryWriteLayout kLayout__1047 = MemoryWriteLayout{
+  .io = kLayout__1036,   ._0 = kLayout__1037};
+__device__ constexpr ShaLoadStateLayout kLayout__1045 = ShaLoadStateLayout{
+  ._super = kLayout__1001,   .lastRound = IsZeroLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/191},   .inv = NondetRegLayout{
   ._super = /*offset=*/192}},   .countZero = IsZeroLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/193},   .inv = NondetRegLayout{
-  ._super = /*offset=*/194}},   .a32 = kLayout__1019,   .e32 = kLayout__1024,   ._0 = kLayout__1044,   ._1 = kLayout__1045};
-__device__ constexpr Sha0StateArm1Layout kLayout__1042 = Sha0StateArm1Layout{
-  ._super = kLayout__1043,   ._extra0 = kLayout__1013,   ._extra1 = kLayout__1014,   ._extra2 = CycleArgLayout{
+  ._super = /*offset=*/194}},   .a32 = kLayout__1021,   .e32 = kLayout__1026,   ._0 = kLayout__1046,   ._1 = kLayout__1047};
+__device__ constexpr Sha0StateArm1Layout kLayout__1044 = Sha0StateArm1Layout{
+  ._super = kLayout__1045,   ._extra0 = kLayout__1015,   ._extra1 = kLayout__1016,   ._extra2 = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/185},   .cycle = NondetRegLayout{
   ._super = /*offset=*/186}}};
-__device__ constexpr UnpackReg_32__16_Layout kLayout__1049 = UnpackReg_32__16_Layout{
-  ._super = kLayout__1000};
-__device__ constexpr CarryExtractLayout kLayout__1050 = CarryExtractLayout{
+__device__ constexpr UnpackReg_32__16_Layout kLayout__1051 = UnpackReg_32__16_Layout{
+  ._super = kLayout__1002};
+__device__ constexpr CarryExtractLayout kLayout__1052 = CarryExtractLayout{
   .bit0 = NondetRegLayout{
   ._super = /*offset=*/193},   .bit1 = NondetRegLayout{
   ._super = /*offset=*/194},   .bit2 = NondetRegLayout{
   ._super = /*offset=*/195}};
-__device__ constexpr CarryExtractLayout kLayout__1051 = CarryExtractLayout{
+__device__ constexpr CarryExtractLayout kLayout__1053 = CarryExtractLayout{
   .bit0 = NondetRegLayout{
   ._super = /*offset=*/196},   .bit1 = NondetRegLayout{
   ._super = /*offset=*/197},   .bit2 = NondetRegLayout{
   ._super = /*offset=*/198}};
-__device__ constexpr CarryAndExpandLayout kLayout__1048 = CarryAndExpandLayout{
-  ._super = kLayout__1049,   .lowCarry = kLayout__1050,   .highCarry = kLayout__1051};
-__device__ constexpr UnpackReg_32__16_Layout kLayout__1053 = UnpackReg_32__16_Layout{
-  ._super = kLayout__1001};
-__device__ constexpr CarryExtractLayout kLayout__1054 = CarryExtractLayout{
+__device__ constexpr CarryAndExpandLayout kLayout__1050 = CarryAndExpandLayout{
+  ._super = kLayout__1051,   .lowCarry = kLayout__1052,   .highCarry = kLayout__1053};
+__device__ constexpr UnpackReg_32__16_Layout kLayout__1055 = UnpackReg_32__16_Layout{
+  ._super = kLayout__1003};
+__device__ constexpr CarryExtractLayout kLayout__1056 = CarryExtractLayout{
   .bit0 = NondetRegLayout{
   ._super = /*offset=*/199},   .bit1 = NondetRegLayout{
   ._super = /*offset=*/200},   .bit2 = NondetRegLayout{
   ._super = /*offset=*/201}};
-__device__ constexpr CarryExtractLayout kLayout__1055 = CarryExtractLayout{
+__device__ constexpr CarryExtractLayout kLayout__1057 = CarryExtractLayout{
   .bit0 = NondetRegLayout{
   ._super = /*offset=*/202},   .bit1 = NondetRegLayout{
   ._super = /*offset=*/203},   .bit2 = NondetRegLayout{
   ._super = /*offset=*/204}};
-__device__ constexpr CarryAndExpandLayout kLayout__1052 = CarryAndExpandLayout{
-  ._super = kLayout__1053,   .lowCarry = kLayout__1054,   .highCarry = kLayout__1055};
-__device__ constexpr ShaLoadDataLayout kLayout__1047 = ShaLoadDataLayout{
-  ._super = kLayout__999,   .lastRound = IsZeroLayout{
+__device__ constexpr CarryAndExpandLayout kLayout__1054 = CarryAndExpandLayout{
+  ._super = kLayout__1055,   .lowCarry = kLayout__1056,   .highCarry = kLayout__1057};
+__device__ constexpr ShaLoadDataLayout kLayout__1049 = ShaLoadDataLayout{
+  ._super = kLayout__1001,   .lastRound = IsZeroLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/191},   .inv = NondetRegLayout{
-  ._super = /*offset=*/192}},   .k = kLayout__1019,   .wMem = kLayout__1024,   .wBits = kLayout__1002,   .a = kLayout__1048,   .e = kLayout__1052};
-__device__ constexpr Sha0StateArm2Layout kLayout__1046 = Sha0StateArm2Layout{
-  ._super = kLayout__1047,   ._extra0 = kLayout__1009,   ._extra1 = kLayout__1010,   ._extra2 = kLayout__1011,   ._extra3 = kLayout__1012,   ._extra4 = kLayout__1013,   ._extra5 = kLayout__1014,   ._extra6 = CycleArgLayout{
+  ._super = /*offset=*/192}},   .k = kLayout__1021,   .wMem = kLayout__1026,   .wBits = kLayout__1004,   .a = kLayout__1050,   .e = kLayout__1054};
+__device__ constexpr Sha0StateArm2Layout kLayout__1048 = Sha0StateArm2Layout{
+  ._super = kLayout__1049,   ._extra0 = kLayout__1011,   ._extra1 = kLayout__1012,   ._extra2 = kLayout__1013,   ._extra3 = kLayout__1014,   ._extra4 = kLayout__1015,   ._extra5 = kLayout__1016,   ._extra6 = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/181},   .cycle = NondetRegLayout{
   ._super = /*offset=*/182}},   ._extra7 = CycleArgLayout{
@@ -6948,31 +6975,31 @@ __device__ constexpr Sha0StateArm2Layout kLayout__1046 = Sha0StateArm2Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/185},   .cycle = NondetRegLayout{
   ._super = /*offset=*/186}}};
-__device__ constexpr UnpackReg_32__16_Layout kLayout__1059 = UnpackReg_32__16_Layout{
-  ._super = kLayout__1002};
-__device__ constexpr CarryAndExpandLayout kLayout__1058 = CarryAndExpandLayout{
-  ._super = kLayout__1059,   .lowCarry = kLayout__1050,   .highCarry = kLayout__1051};
+__device__ constexpr UnpackReg_32__16_Layout kLayout__1061 = UnpackReg_32__16_Layout{
+  ._super = kLayout__1004};
 __device__ constexpr CarryAndExpandLayout kLayout__1060 = CarryAndExpandLayout{
-  ._super = kLayout__1049,   .lowCarry = kLayout__1054,   .highCarry = kLayout__1055};
-__device__ constexpr CarryExtractLayout kLayout__1062 = CarryExtractLayout{
+  ._super = kLayout__1061,   .lowCarry = kLayout__1052,   .highCarry = kLayout__1053};
+__device__ constexpr CarryAndExpandLayout kLayout__1062 = CarryAndExpandLayout{
+  ._super = kLayout__1051,   .lowCarry = kLayout__1056,   .highCarry = kLayout__1057};
+__device__ constexpr CarryExtractLayout kLayout__1064 = CarryExtractLayout{
   .bit0 = NondetRegLayout{
   ._super = /*offset=*/205},   .bit1 = NondetRegLayout{
   ._super = /*offset=*/206},   .bit2 = NondetRegLayout{
   ._super = /*offset=*/207}};
-__device__ constexpr CarryExtractLayout kLayout__1063 = CarryExtractLayout{
+__device__ constexpr CarryExtractLayout kLayout__1065 = CarryExtractLayout{
   .bit0 = NondetRegLayout{
   ._super = /*offset=*/208},   .bit1 = NondetRegLayout{
   ._super = /*offset=*/209},   .bit2 = NondetRegLayout{
   ._super = /*offset=*/210}};
-__device__ constexpr CarryAndExpandLayout kLayout__1061 = CarryAndExpandLayout{
-  ._super = kLayout__1053,   .lowCarry = kLayout__1062,   .highCarry = kLayout__1063};
-__device__ constexpr ShaMixLayout kLayout__1057 = ShaMixLayout{
-  ._super = kLayout__999,   .lastRound = IsZeroLayout{
+__device__ constexpr CarryAndExpandLayout kLayout__1063 = CarryAndExpandLayout{
+  ._super = kLayout__1055,   .lowCarry = kLayout__1064,   .highCarry = kLayout__1065};
+__device__ constexpr ShaMixLayout kLayout__1059 = ShaMixLayout{
+  ._super = kLayout__1001,   .lastRound = IsZeroLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/191},   .inv = NondetRegLayout{
-  ._super = /*offset=*/192}},   .k = kLayout__1019,   .wBits = kLayout__1058,   .a = kLayout__1060,   .e = kLayout__1061};
-__device__ constexpr Sha0StateArm3Layout kLayout__1056 = Sha0StateArm3Layout{
-  ._super = kLayout__1057,   ._extra0 = kLayout__1007,   ._extra1 = kLayout__1008,   ._extra2 = kLayout__1009,   ._extra3 = kLayout__1010,   ._extra4 = kLayout__1011,   ._extra5 = kLayout__1012,   ._extra6 = kLayout__1013,   ._extra7 = kLayout__1014,   ._extra8 = CycleArgLayout{
+  ._super = /*offset=*/192}},   .k = kLayout__1021,   .wBits = kLayout__1060,   .a = kLayout__1062,   .e = kLayout__1063};
+__device__ constexpr Sha0StateArm3Layout kLayout__1058 = Sha0StateArm3Layout{
+  ._super = kLayout__1059,   ._extra0 = kLayout__1009,   ._extra1 = kLayout__1010,   ._extra2 = kLayout__1011,   ._extra3 = kLayout__1012,   ._extra4 = kLayout__1013,   ._extra5 = kLayout__1014,   ._extra6 = kLayout__1015,   ._extra7 = kLayout__1016,   ._extra8 = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/179},   .cycle = NondetRegLayout{
   ._super = /*offset=*/180}},   ._extra9 = CycleArgLayout{
@@ -6985,44 +7012,44 @@ __device__ constexpr Sha0StateArm3Layout kLayout__1056 = Sha0StateArm3Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/185},   .cycle = NondetRegLayout{
   ._super = /*offset=*/186}}};
-__device__ constexpr CarryExtractLayout kLayout__1067 = CarryExtractLayout{
+__device__ constexpr CarryExtractLayout kLayout__1069 = CarryExtractLayout{
   .bit0 = NondetRegLayout{
   ._super = /*offset=*/195},   .bit1 = NondetRegLayout{
   ._super = /*offset=*/196},   .bit2 = NondetRegLayout{
   ._super = /*offset=*/197}};
-__device__ constexpr CarryExtractLayout kLayout__1068 = CarryExtractLayout{
+__device__ constexpr CarryExtractLayout kLayout__1070 = CarryExtractLayout{
   .bit0 = NondetRegLayout{
   ._super = /*offset=*/198},   .bit1 = NondetRegLayout{
   ._super = /*offset=*/199},   .bit2 = NondetRegLayout{
   ._super = /*offset=*/200}};
-__device__ constexpr CarryAndExpandLayout kLayout__1066 = CarryAndExpandLayout{
-  ._super = kLayout__1049,   .lowCarry = kLayout__1067,   .highCarry = kLayout__1068};
-__device__ constexpr CarryExtractLayout kLayout__1070 = CarryExtractLayout{
+__device__ constexpr CarryAndExpandLayout kLayout__1068 = CarryAndExpandLayout{
+  ._super = kLayout__1051,   .lowCarry = kLayout__1069,   .highCarry = kLayout__1070};
+__device__ constexpr CarryExtractLayout kLayout__1072 = CarryExtractLayout{
   .bit0 = NondetRegLayout{
   ._super = /*offset=*/201},   .bit1 = NondetRegLayout{
   ._super = /*offset=*/202},   .bit2 = NondetRegLayout{
   ._super = /*offset=*/203}};
-__device__ constexpr CarryExtractLayout kLayout__1071 = CarryExtractLayout{
+__device__ constexpr CarryExtractLayout kLayout__1073 = CarryExtractLayout{
   .bit0 = NondetRegLayout{
   ._super = /*offset=*/204},   .bit1 = NondetRegLayout{
   ._super = /*offset=*/205},   .bit2 = NondetRegLayout{
   ._super = /*offset=*/206}};
-__device__ constexpr CarryAndExpandLayout kLayout__1069 = CarryAndExpandLayout{
-  ._super = kLayout__1053,   .lowCarry = kLayout__1070,   .highCarry = kLayout__1071};
-__device__ constexpr MemoryWriteLayout kLayout__1072 = MemoryWriteLayout{
-  .io = kLayout__1020,   ._0 = kLayout__1021};
-__device__ constexpr MemoryWriteLayout kLayout__1073 = MemoryWriteLayout{
-  .io = kLayout__1025,   ._0 = kLayout__1026};
-__device__ constexpr ShaStoreStateLayout kLayout__1065 = ShaStoreStateLayout{
-  ._super = kLayout__999,   .lastRound = IsZeroLayout{
+__device__ constexpr CarryAndExpandLayout kLayout__1071 = CarryAndExpandLayout{
+  ._super = kLayout__1055,   .lowCarry = kLayout__1072,   .highCarry = kLayout__1073};
+__device__ constexpr MemoryWriteLayout kLayout__1074 = MemoryWriteLayout{
+  .io = kLayout__1022,   ._0 = kLayout__1023};
+__device__ constexpr MemoryWriteLayout kLayout__1075 = MemoryWriteLayout{
+  .io = kLayout__1027,   ._0 = kLayout__1028};
+__device__ constexpr ShaStoreStateLayout kLayout__1067 = ShaStoreStateLayout{
+  ._super = kLayout__1001,   .lastRound = IsZeroLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/191},   .inv = NondetRegLayout{
   ._super = /*offset=*/192}},   .countZero = IsZeroLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/193},   .inv = NondetRegLayout{
-  ._super = /*offset=*/194}},   .a = kLayout__1066,   .e = kLayout__1069,   ._1 = kLayout__1072,   ._2 = kLayout__1073};
-__device__ constexpr Sha0StateArm4Layout kLayout__1064 = Sha0StateArm4Layout{
-  ._super = kLayout__1065,   ._extra0 = kLayout__1009,   ._extra1 = kLayout__1010,   ._extra2 = kLayout__1011,   ._extra3 = kLayout__1012,   ._extra4 = kLayout__1013,   ._extra5 = kLayout__1014,   ._extra6 = CycleArgLayout{
+  ._super = /*offset=*/194}},   .a = kLayout__1068,   .e = kLayout__1071,   ._1 = kLayout__1074,   ._2 = kLayout__1075};
+__device__ constexpr Sha0StateArm4Layout kLayout__1066 = Sha0StateArm4Layout{
+  ._super = kLayout__1067,   ._extra0 = kLayout__1011,   ._extra1 = kLayout__1012,   ._extra2 = kLayout__1013,   ._extra3 = kLayout__1014,   ._extra4 = kLayout__1015,   ._extra5 = kLayout__1016,   ._extra6 = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/181},   .cycle = NondetRegLayout{
   ._super = /*offset=*/182}},   ._extra7 = CycleArgLayout{
@@ -7032,8 +7059,8 @@ __device__ constexpr Sha0StateArm4Layout kLayout__1064 = Sha0StateArm4Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/185},   .cycle = NondetRegLayout{
   ._super = /*offset=*/186}}};
-__device__ constexpr Sha0StateArm5Layout kLayout__1074 = Sha0StateArm5Layout{
-  ._super = kLayout__999,   ._extra0 = kLayout__1005,   ._extra1 = kLayout__1006,   ._extra2 = kLayout__1007,   ._extra3 = kLayout__1008,   ._extra4 = kLayout__1009,   ._extra5 = kLayout__1010,   ._extra6 = kLayout__1011,   ._extra7 = kLayout__1012,   ._extra8 = kLayout__1013,   ._extra9 = kLayout__1014,   ._extra10 = CycleArgLayout{
+__device__ constexpr Sha0StateArm5Layout kLayout__1076 = Sha0StateArm5Layout{
+  ._super = kLayout__1001,   ._extra0 = kLayout__1007,   ._extra1 = kLayout__1008,   ._extra2 = kLayout__1009,   ._extra3 = kLayout__1010,   ._extra4 = kLayout__1011,   ._extra5 = kLayout__1012,   ._extra6 = kLayout__1013,   ._extra7 = kLayout__1014,   ._extra8 = kLayout__1015,   ._extra9 = kLayout__1016,   ._extra10 = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/177},   .cycle = NondetRegLayout{
   ._super = /*offset=*/178}},   ._extra11 = CycleArgLayout{
@@ -7049,8 +7076,8 @@ __device__ constexpr Sha0StateArm5Layout kLayout__1074 = Sha0StateArm5Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/185},   .cycle = NondetRegLayout{
   ._super = /*offset=*/186}}};
-__device__ constexpr Sha0StateArm6Layout kLayout__1075 = Sha0StateArm6Layout{
-  ._super = kLayout__999,   ._extra0 = kLayout__1005,   ._extra1 = kLayout__1006,   ._extra2 = kLayout__1007,   ._extra3 = kLayout__1008,   ._extra4 = kLayout__1009,   ._extra5 = kLayout__1010,   ._extra6 = kLayout__1011,   ._extra7 = kLayout__1012,   ._extra8 = kLayout__1013,   ._extra9 = kLayout__1014,   ._extra10 = CycleArgLayout{
+__device__ constexpr Sha0StateArm6Layout kLayout__1077 = Sha0StateArm6Layout{
+  ._super = kLayout__1001,   ._extra0 = kLayout__1007,   ._extra1 = kLayout__1008,   ._extra2 = kLayout__1009,   ._extra3 = kLayout__1010,   ._extra4 = kLayout__1011,   ._extra5 = kLayout__1012,   ._extra6 = kLayout__1013,   ._extra7 = kLayout__1014,   ._extra8 = kLayout__1015,   ._extra9 = kLayout__1016,   ._extra10 = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/177},   .cycle = NondetRegLayout{
   ._super = /*offset=*/178}},   ._extra11 = CycleArgLayout{
@@ -7066,8 +7093,8 @@ __device__ constexpr Sha0StateArm6Layout kLayout__1075 = Sha0StateArm6Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/185},   .cycle = NondetRegLayout{
   ._super = /*offset=*/186}}};
-__device__ constexpr Sha0StateArm7Layout kLayout__1076 = Sha0StateArm7Layout{
-  ._super = kLayout__999,   ._extra0 = kLayout__1005,   ._extra1 = kLayout__1006,   ._extra2 = kLayout__1007,   ._extra3 = kLayout__1008,   ._extra4 = kLayout__1009,   ._extra5 = kLayout__1010,   ._extra6 = kLayout__1011,   ._extra7 = kLayout__1012,   ._extra8 = kLayout__1013,   ._extra9 = kLayout__1014,   ._extra10 = CycleArgLayout{
+__device__ constexpr Sha0StateArm7Layout kLayout__1078 = Sha0StateArm7Layout{
+  ._super = kLayout__1001,   ._extra0 = kLayout__1007,   ._extra1 = kLayout__1008,   ._extra2 = kLayout__1009,   ._extra3 = kLayout__1010,   ._extra4 = kLayout__1011,   ._extra5 = kLayout__1012,   ._extra6 = kLayout__1013,   ._extra7 = kLayout__1014,   ._extra8 = kLayout__1015,   ._extra9 = kLayout__1016,   ._extra10 = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/177},   .cycle = NondetRegLayout{
   ._super = /*offset=*/178}},   ._extra11 = CycleArgLayout{
@@ -7083,11 +7110,11 @@ __device__ constexpr Sha0StateArm7Layout kLayout__1076 = Sha0StateArm7Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/185},   .cycle = NondetRegLayout{
   ._super = /*offset=*/186}}};
-__device__ constexpr Sha0StateLayout kLayout__1016 = Sha0StateLayout{
-  ._super = kLayout__999,   .arm0 = kLayout__1017,   .arm1 = kLayout__1042,   .arm2 = kLayout__1046,   .arm3 = kLayout__1056,   .arm4 = kLayout__1064,   .arm5 = kLayout__1074,   .arm6 = kLayout__1075,   .arm7 = kLayout__1076};
-__device__ constexpr Sha0Layout kLayout__997 = Sha0Layout{
-  ._0 = kLayout__998,   .state = kLayout__999,   ._arguments_Sha0State = kLayout__1003,   .stateRedef = kLayout__1016};
-__device__ constexpr DoCycleTableLayout kLayout__1078 = DoCycleTableLayout{
+__device__ constexpr Sha0StateLayout kLayout__1018 = Sha0StateLayout{
+  ._super = kLayout__1001,   .arm0 = kLayout__1019,   .arm1 = kLayout__1044,   .arm2 = kLayout__1048,   .arm3 = kLayout__1058,   .arm4 = kLayout__1066,   .arm5 = kLayout__1076,   .arm6 = kLayout__1077,   .arm7 = kLayout__1078};
+__device__ constexpr Sha0Layout kLayout__999 = Sha0Layout{
+  ._0 = kLayout__1000,   .state = kLayout__1001,   ._arguments_Sha0State = kLayout__1005,   .stateRedef = kLayout__1018};
+__device__ constexpr DoCycleTableLayout kLayout__1080 = DoCycleTableLayout{
   .arg1 = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/161},   .cycle = NondetRegLayout{
@@ -7095,7 +7122,7 @@ __device__ constexpr DoCycleTableLayout kLayout__1078 = DoCycleTableLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/163},   .cycle = NondetRegLayout{
   ._super = /*offset=*/164}}};
-__device__ constexpr NondetRegLayout16LayoutArray kLayout__1080 = NondetRegLayout16LayoutArray{NondetRegLayout{
+__device__ constexpr NondetRegLayout16LayoutArray kLayout__1082 = NondetRegLayout16LayoutArray{NondetRegLayout{
   ._super = /*offset=*/34}, NondetRegLayout{
   ._super = /*offset=*/35}, NondetRegLayout{
   ._super = /*offset=*/36}, NondetRegLayout{
@@ -7112,100 +7139,100 @@ __device__ constexpr NondetRegLayout16LayoutArray kLayout__1080 = NondetRegLayou
   ._super = /*offset=*/47}, NondetRegLayout{
   ._super = /*offset=*/48}, NondetRegLayout{
   ._super = /*offset=*/49}};
-__device__ constexpr BigIntStateLayout kLayout__1079 = BigIntStateLayout{
+__device__ constexpr BigIntStateLayout kLayout__1081 = BigIntStateLayout{
   .isEcall = NondetRegLayout{
   ._super = /*offset=*/29},   .mode = NondetRegLayout{
   ._super = /*offset=*/30},   .pc = NondetRegLayout{
   ._super = /*offset=*/31},   .polyOp = NondetRegLayout{
   ._super = /*offset=*/32},   .coeff = NondetRegLayout{
-  ._super = /*offset=*/33},   .bytes = kLayout__1080,   .nextState = NondetRegLayout{
+  ._super = /*offset=*/33},   .bytes = kLayout__1082,   .nextState = NondetRegLayout{
   ._super = /*offset=*/50}};
-__device__ constexpr MemoryArgLayout kLayout__1083 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1085 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/51},   .addr = NondetRegLayout{
   ._super = /*offset=*/52},   .cycle = NondetRegLayout{
   ._super = /*offset=*/53},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/54},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/55}};
-__device__ constexpr MemoryArgLayout kLayout__1084 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1086 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/56},   .addr = NondetRegLayout{
   ._super = /*offset=*/52},   .cycle = NondetRegLayout{
   ._super = /*offset=*/57},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/58},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/59}};
-__device__ constexpr MemoryArgLayout kLayout__1085 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1087 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/60},   .addr = NondetRegLayout{
   ._super = /*offset=*/61},   .cycle = NondetRegLayout{
   ._super = /*offset=*/62},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/63},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/64}};
-__device__ constexpr MemoryArgLayout kLayout__1086 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1088 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/65},   .addr = NondetRegLayout{
   ._super = /*offset=*/61},   .cycle = NondetRegLayout{
   ._super = /*offset=*/66},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/67},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/68}};
-__device__ constexpr MemoryArgLayout kLayout__1087 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1089 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/69},   .addr = NondetRegLayout{
   ._super = /*offset=*/70},   .cycle = NondetRegLayout{
   ._super = /*offset=*/71},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/72},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/73}};
-__device__ constexpr MemoryArgLayout kLayout__1088 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1090 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/74},   .addr = NondetRegLayout{
   ._super = /*offset=*/70},   .cycle = NondetRegLayout{
   ._super = /*offset=*/75},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/76},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/77}};
-__device__ constexpr MemoryArgLayout kLayout__1089 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1091 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/78},   .addr = NondetRegLayout{
   ._super = /*offset=*/79},   .cycle = NondetRegLayout{
   ._super = /*offset=*/80},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/81},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/82}};
-__device__ constexpr MemoryArgLayout kLayout__1090 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1092 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/83},   .addr = NondetRegLayout{
   ._super = /*offset=*/79},   .cycle = NondetRegLayout{
   ._super = /*offset=*/84},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/85},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/86}};
-__device__ constexpr MemoryArgLayout kLayout__1091 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1093 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/87},   .addr = NondetRegLayout{
   ._super = /*offset=*/88},   .cycle = NondetRegLayout{
   ._super = /*offset=*/89},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/90},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/91}};
-__device__ constexpr MemoryArgLayout kLayout__1092 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1094 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/92},   .addr = NondetRegLayout{
   ._super = /*offset=*/88},   .cycle = NondetRegLayout{
   ._super = /*offset=*/93},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/94},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/95}};
-__device__ constexpr MemoryArgLayout kLayout__1093 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1095 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/96},   .addr = NondetRegLayout{
   ._super = /*offset=*/97},   .cycle = NondetRegLayout{
   ._super = /*offset=*/98},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/99},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/100}};
-__device__ constexpr MemoryArgLayout kLayout__1094 = MemoryArgLayout{
+__device__ constexpr MemoryArgLayout kLayout__1096 = MemoryArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/101},   .addr = NondetRegLayout{
   ._super = /*offset=*/97},   .cycle = NondetRegLayout{
   ._super = /*offset=*/102},   .dataLow = NondetRegLayout{
   ._super = /*offset=*/103},   .dataHigh = NondetRegLayout{
   ._super = /*offset=*/104}};
-__device__ constexpr MemoryArgLayout12LayoutArray kLayout__1082 = MemoryArgLayout12LayoutArray{kLayout__1083, kLayout__1084, kLayout__1085, kLayout__1086, kLayout__1087, kLayout__1088, kLayout__1089, kLayout__1090, kLayout__1091, kLayout__1092, kLayout__1093, kLayout__1094};
-__device__ constexpr CycleArgLayout6LayoutArray kLayout__1095 = CycleArgLayout6LayoutArray{CycleArgLayout{
+__device__ constexpr MemoryArgLayout12LayoutArray kLayout__1084 = MemoryArgLayout12LayoutArray{kLayout__1085, kLayout__1086, kLayout__1087, kLayout__1088, kLayout__1089, kLayout__1090, kLayout__1091, kLayout__1092, kLayout__1093, kLayout__1094, kLayout__1095, kLayout__1096};
+__device__ constexpr CycleArgLayout6LayoutArray kLayout__1097 = CycleArgLayout6LayoutArray{CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/105},   .cycle = NondetRegLayout{
   ._super = /*offset=*/106}}, CycleArgLayout{
@@ -7224,7 +7251,7 @@ __device__ constexpr CycleArgLayout6LayoutArray kLayout__1095 = CycleArgLayout6L
   .count = NondetRegLayout{
   ._super = /*offset=*/115},   .cycle = NondetRegLayout{
   ._super = /*offset=*/116}}};
-__device__ constexpr ArgU8Layout18LayoutArray kLayout__1096 = ArgU8Layout18LayoutArray{ArgU8Layout{
+__device__ constexpr ArgU8Layout18LayoutArray kLayout__1098 = ArgU8Layout18LayoutArray{ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/117},   .val = NondetRegLayout{
   ._super = /*offset=*/118}}, ArgU8Layout{
@@ -7279,7 +7306,7 @@ __device__ constexpr ArgU8Layout18LayoutArray kLayout__1096 = ArgU8Layout18Layou
   .count = NondetRegLayout{
   ._super = /*offset=*/151},   .val = NondetRegLayout{
   ._super = /*offset=*/152}}};
-__device__ constexpr ArgU16Layout4LayoutArray kLayout__1097 = ArgU16Layout4LayoutArray{ArgU16Layout{
+__device__ constexpr ArgU16Layout4LayoutArray kLayout__1099 = ArgU16Layout4LayoutArray{ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/153},   .val = NondetRegLayout{
   ._super = /*offset=*/154}}, ArgU16Layout{
@@ -7292,22 +7319,22 @@ __device__ constexpr ArgU16Layout4LayoutArray kLayout__1097 = ArgU16Layout4Layou
   .count = NondetRegLayout{
   ._super = /*offset=*/159},   .val = NondetRegLayout{
   ._super = /*offset=*/160}}};
-__device__ constexpr _Arguments_BigInt0StateLayout kLayout__1081 = _Arguments_BigInt0StateLayout{
-  .memoryArg = kLayout__1082,   .cycleArg = kLayout__1095,   .argU8 = kLayout__1096,   .argU16 = kLayout__1097};
-__device__ constexpr MemoryIOLayout kLayout__1102 = MemoryIOLayout{
-  .oldTxn = kLayout__1083,   .newTxn = kLayout__1084};
-__device__ constexpr MemoryReadLayout kLayout__1101 = MemoryReadLayout{
-  .io = kLayout__1102,   ._0 = kLayout__510};
-__device__ constexpr MemoryIOLayout kLayout__1105 = MemoryIOLayout{
+__device__ constexpr _Arguments_BigInt0StateLayout kLayout__1083 = _Arguments_BigInt0StateLayout{
+  .memoryArg = kLayout__1084,   .cycleArg = kLayout__1097,   .argU8 = kLayout__1098,   .argU16 = kLayout__1099};
+__device__ constexpr MemoryIOLayout kLayout__1104 = MemoryIOLayout{
   .oldTxn = kLayout__1085,   .newTxn = kLayout__1086};
-__device__ constexpr MemoryReadLayout kLayout__1104 = MemoryReadLayout{
-  .io = kLayout__1105,   ._0 = kLayout__514};
-__device__ constexpr ReadAddrLayout kLayout__1103 = ReadAddrLayout{
-  .addr32 = kLayout__1104};
-__device__ constexpr BigIntEcallLayout kLayout__1100 = BigIntEcallLayout{
-  ._super = kLayout__1079,   .mode = kLayout__1101,   .pc = kLayout__1103};
-__device__ constexpr BigInt0StateArm0Layout kLayout__1099 = BigInt0StateArm0Layout{
-  ._super = kLayout__1100,   ._extra0 = kLayout__1087,   ._extra1 = kLayout__1088,   ._extra2 = kLayout__1089,   ._extra3 = kLayout__1090,   ._extra4 = kLayout__1091,   ._extra5 = kLayout__1092,   ._extra6 = kLayout__1093,   ._extra7 = kLayout__1094,   ._extra8 = CycleArgLayout{
+__device__ constexpr MemoryReadLayout kLayout__1103 = MemoryReadLayout{
+  .io = kLayout__1104,   ._0 = kLayout__510};
+__device__ constexpr MemoryIOLayout kLayout__1107 = MemoryIOLayout{
+  .oldTxn = kLayout__1087,   .newTxn = kLayout__1088};
+__device__ constexpr MemoryReadLayout kLayout__1106 = MemoryReadLayout{
+  .io = kLayout__1107,   ._0 = kLayout__514};
+__device__ constexpr ReadAddrLayout kLayout__1105 = ReadAddrLayout{
+  .addr32 = kLayout__1106};
+__device__ constexpr BigIntEcallLayout kLayout__1102 = BigIntEcallLayout{
+  ._super = kLayout__1081,   .mode = kLayout__1103,   .pc = kLayout__1105};
+__device__ constexpr BigInt0StateArm0Layout kLayout__1101 = BigInt0StateArm0Layout{
+  ._super = kLayout__1102,   ._extra0 = kLayout__1089,   ._extra1 = kLayout__1090,   ._extra2 = kLayout__1091,   ._extra3 = kLayout__1092,   ._extra4 = kLayout__1093,   ._extra5 = kLayout__1094,   ._extra6 = kLayout__1095,   ._extra7 = kLayout__1096,   ._extra8 = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/109},   .cycle = NondetRegLayout{
   ._super = /*offset=*/110}},   ._extra9 = CycleArgLayout{
@@ -7386,51 +7413,51 @@ __device__ constexpr BigInt0StateArm0Layout kLayout__1099 = BigInt0StateArm0Layo
   .count = NondetRegLayout{
   ._super = /*offset=*/159},   .val = NondetRegLayout{
   ._super = /*offset=*/160}}};
-__device__ constexpr NondetU8RegLayout kLayout__1108 = NondetU8RegLayout{
+__device__ constexpr NondetU8RegLayout kLayout__1110 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/117},   .val = NondetRegLayout{
   ._super = /*offset=*/118}}};
-__device__ constexpr NondetU8RegLayout kLayout__1109 = NondetU8RegLayout{
+__device__ constexpr NondetU8RegLayout kLayout__1111 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/119},   .val = NondetRegLayout{
   ._super = /*offset=*/120}}};
-__device__ constexpr SplitWordLayout kLayout__1107 = SplitWordLayout{
-  .byte0 = kLayout__1108,   .byte1 = kLayout__1109};
-__device__ constexpr NondetRegLayout5LayoutArray kLayout__1110 = NondetRegLayout5LayoutArray{NondetRegLayout{
+__device__ constexpr SplitWordLayout kLayout__1109 = SplitWordLayout{
+  .byte0 = kLayout__1110,   .byte1 = kLayout__1111};
+__device__ constexpr NondetRegLayout5LayoutArray kLayout__1112 = NondetRegLayout5LayoutArray{NondetRegLayout{
   ._super = /*offset=*/167}, NondetRegLayout{
   ._super = /*offset=*/168}, NondetRegLayout{
   ._super = /*offset=*/169}, NondetRegLayout{
   ._super = /*offset=*/170}, NondetRegLayout{
   ._super = /*offset=*/171}};
-__device__ constexpr NondetU16RegLayout kLayout__1112 = NondetU16RegLayout{
+__device__ constexpr NondetU16RegLayout kLayout__1114 = NondetU16RegLayout{
   .arg = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/153},   .val = NondetRegLayout{
   ._super = /*offset=*/154}}};
-__device__ constexpr NondetU16RegLayout kLayout__1113 = NondetU16RegLayout{
+__device__ constexpr NondetU16RegLayout kLayout__1115 = NondetU16RegLayout{
   .arg = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/155},   .val = NondetRegLayout{
   ._super = /*offset=*/156}}};
-__device__ constexpr NormalizeU32Layout kLayout__1111 = NormalizeU32Layout{
-  .low16 = kLayout__1112,   .lowCarry = NondetRegLayout{
-  ._super = /*offset=*/175},   .high16 = kLayout__1113,   .highCarry = NondetRegLayout{
+__device__ constexpr NormalizeU32Layout kLayout__1113 = NormalizeU32Layout{
+  .low16 = kLayout__1114,   .lowCarry = NondetRegLayout{
+  ._super = /*offset=*/175},   .high16 = kLayout__1115,   .highCarry = NondetRegLayout{
   ._super = /*offset=*/176}};
-__device__ constexpr OneHot_3_Layout kLayout__1114 = OneHot_3_Layout{
+__device__ constexpr OneHot_3_Layout kLayout__1116 = OneHot_3_Layout{
   ._super = NondetRegLayout3LayoutArray{NondetRegLayout{
   ._super = /*offset=*/177}, NondetRegLayout{
   ._super = /*offset=*/178}, NondetRegLayout{
   ._super = /*offset=*/179}}};
-__device__ constexpr ArgU16Layout2LayoutArray kLayout__1116 = ArgU16Layout2LayoutArray{ArgU16Layout{
+__device__ constexpr ArgU16Layout2LayoutArray kLayout__1118 = ArgU16Layout2LayoutArray{ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/157},   .val = NondetRegLayout{
   ._super = /*offset=*/158}}, ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/159},   .val = NondetRegLayout{
   ._super = /*offset=*/160}}};
-__device__ constexpr ArgU8Layout16LayoutArray kLayout__1117 = ArgU8Layout16LayoutArray{ArgU8Layout{
+__device__ constexpr ArgU8Layout16LayoutArray kLayout__1119 = ArgU8Layout16LayoutArray{ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/121},   .val = NondetRegLayout{
   ._super = /*offset=*/122}}, ArgU8Layout{
@@ -7479,8 +7506,8 @@ __device__ constexpr ArgU8Layout16LayoutArray kLayout__1117 = ArgU8Layout16Layou
   .count = NondetRegLayout{
   ._super = /*offset=*/151},   .val = NondetRegLayout{
   ._super = /*offset=*/152}}};
-__device__ constexpr MemoryArgLayout8LayoutArray kLayout__1118 = MemoryArgLayout8LayoutArray{kLayout__1087, kLayout__1088, kLayout__1089, kLayout__1090, kLayout__1091, kLayout__1092, kLayout__1093, kLayout__1094};
-__device__ constexpr CycleArgLayout4LayoutArray kLayout__1119 = CycleArgLayout4LayoutArray{CycleArgLayout{
+__device__ constexpr MemoryArgLayout8LayoutArray kLayout__1120 = MemoryArgLayout8LayoutArray{kLayout__1089, kLayout__1090, kLayout__1091, kLayout__1092, kLayout__1093, kLayout__1094, kLayout__1095, kLayout__1096};
+__device__ constexpr CycleArgLayout4LayoutArray kLayout__1121 = CycleArgLayout4LayoutArray{CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/109},   .cycle = NondetRegLayout{
   ._super = /*offset=*/110}}, CycleArgLayout{
@@ -7493,191 +7520,191 @@ __device__ constexpr CycleArgLayout4LayoutArray kLayout__1119 = CycleArgLayout4L
   .count = NondetRegLayout{
   ._super = /*offset=*/115},   .cycle = NondetRegLayout{
   ._super = /*offset=*/116}}};
-__device__ constexpr _Arguments_BigIntStepBytesLayout kLayout__1115 = _Arguments_BigIntStepBytesLayout{
-  .argU16 = kLayout__1116,   .argU8 = kLayout__1117,   .memoryArg = kLayout__1118,   .cycleArg = kLayout__1119};
-__device__ constexpr NondetU16RegLayout kLayout__1124 = NondetU16RegLayout{
+__device__ constexpr _Arguments_BigIntStepBytesLayout kLayout__1117 = _Arguments_BigIntStepBytesLayout{
+  .argU16 = kLayout__1118,   .argU8 = kLayout__1119,   .memoryArg = kLayout__1120,   .cycleArg = kLayout__1121};
+__device__ constexpr NondetU16RegLayout kLayout__1126 = NondetU16RegLayout{
   .arg = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/157},   .val = NondetRegLayout{
   ._super = /*offset=*/158}}};
-__device__ constexpr NondetU16RegLayout kLayout__1125 = NondetU16RegLayout{
+__device__ constexpr NondetU16RegLayout kLayout__1127 = NondetU16RegLayout{
   .arg = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/159},   .val = NondetRegLayout{
   ._super = /*offset=*/160}}};
-__device__ constexpr AddrDecomposeBitsLayout kLayout__1123 = AddrDecomposeBitsLayout{
+__device__ constexpr AddrDecomposeBitsLayout kLayout__1125 = AddrDecomposeBitsLayout{
   .low0 = NondetRegLayout{
   ._super = /*offset=*/180},   .low1 = NondetRegLayout{
-  ._super = /*offset=*/181},   .upperDiff = kLayout__1124,   ._0 = IsZeroLayout{
+  ._super = /*offset=*/181},   .upperDiff = kLayout__1126,   ._0 = IsZeroLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/182},   .inv = NondetRegLayout{
-  ._super = /*offset=*/183}},   .med14 = kLayout__1125};
-__device__ constexpr BigIntAddrLayout kLayout__1122 = BigIntAddrLayout{
-  ._super = kLayout__1123,   ._0 = IsZeroLayout{
+  ._super = /*offset=*/183}},   .med14 = kLayout__1127};
+__device__ constexpr BigIntAddrLayout kLayout__1124 = BigIntAddrLayout{
+  ._super = kLayout__1125,   ._0 = IsZeroLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/184},   .inv = NondetRegLayout{
   ._super = /*offset=*/185}}};
-__device__ constexpr NondetU8RegLayout kLayout__1130 = NondetU8RegLayout{
+__device__ constexpr NondetU8RegLayout kLayout__1132 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/121},   .val = NondetRegLayout{
   ._super = /*offset=*/122}}};
-__device__ constexpr NondetU8RegLayout kLayout__1131 = NondetU8RegLayout{
+__device__ constexpr NondetU8RegLayout kLayout__1133 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/123},   .val = NondetRegLayout{
   ._super = /*offset=*/124}}};
-__device__ constexpr SplitWordLayout kLayout__1129 = SplitWordLayout{
-  .byte0 = kLayout__1130,   .byte1 = kLayout__1131};
-__device__ constexpr NondetU8RegLayout kLayout__1133 = NondetU8RegLayout{
+__device__ constexpr SplitWordLayout kLayout__1131 = SplitWordLayout{
+  .byte0 = kLayout__1132,   .byte1 = kLayout__1133};
+__device__ constexpr NondetU8RegLayout kLayout__1135 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/125},   .val = NondetRegLayout{
   ._super = /*offset=*/126}}};
-__device__ constexpr NondetU8RegLayout kLayout__1134 = NondetU8RegLayout{
+__device__ constexpr NondetU8RegLayout kLayout__1136 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/127},   .val = NondetRegLayout{
   ._super = /*offset=*/128}}};
-__device__ constexpr SplitWordLayout kLayout__1132 = SplitWordLayout{
-  .byte0 = kLayout__1133,   .byte1 = kLayout__1134};
-__device__ constexpr SplitU32Layout kLayout__1128 = SplitU32Layout{
-  .low = kLayout__1129,   .high = kLayout__1132};
-__device__ constexpr MemoryIOLayout kLayout__1136 = MemoryIOLayout{
-  .oldTxn = kLayout__1087,   .newTxn = kLayout__1088};
-__device__ constexpr MemoryReadLayout kLayout__1135 = MemoryReadLayout{
-  .io = kLayout__1136,   ._0 = kLayout__518};
-__device__ constexpr BigIntReadWords_SuperLayout kLayout__1127 = BigIntReadWords_SuperLayout{
-  ._super = kLayout__1128,   ._0 = kLayout__1135};
-__device__ constexpr NondetU8RegLayout kLayout__1140 = NondetU8RegLayout{
+__device__ constexpr SplitWordLayout kLayout__1134 = SplitWordLayout{
+  .byte0 = kLayout__1135,   .byte1 = kLayout__1136};
+__device__ constexpr SplitU32Layout kLayout__1130 = SplitU32Layout{
+  .low = kLayout__1131,   .high = kLayout__1134};
+__device__ constexpr MemoryIOLayout kLayout__1138 = MemoryIOLayout{
+  .oldTxn = kLayout__1089,   .newTxn = kLayout__1090};
+__device__ constexpr MemoryReadLayout kLayout__1137 = MemoryReadLayout{
+  .io = kLayout__1138,   ._0 = kLayout__518};
+__device__ constexpr BigIntReadWords_SuperLayout kLayout__1129 = BigIntReadWords_SuperLayout{
+  ._super = kLayout__1130,   ._0 = kLayout__1137};
+__device__ constexpr NondetU8RegLayout kLayout__1142 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/129},   .val = NondetRegLayout{
   ._super = /*offset=*/130}}};
-__device__ constexpr NondetU8RegLayout kLayout__1141 = NondetU8RegLayout{
+__device__ constexpr NondetU8RegLayout kLayout__1143 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/131},   .val = NondetRegLayout{
   ._super = /*offset=*/132}}};
-__device__ constexpr SplitWordLayout kLayout__1139 = SplitWordLayout{
-  .byte0 = kLayout__1140,   .byte1 = kLayout__1141};
-__device__ constexpr NondetU8RegLayout kLayout__1143 = NondetU8RegLayout{
+__device__ constexpr SplitWordLayout kLayout__1141 = SplitWordLayout{
+  .byte0 = kLayout__1142,   .byte1 = kLayout__1143};
+__device__ constexpr NondetU8RegLayout kLayout__1145 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/133},   .val = NondetRegLayout{
   ._super = /*offset=*/134}}};
-__device__ constexpr NondetU8RegLayout kLayout__1144 = NondetU8RegLayout{
+__device__ constexpr NondetU8RegLayout kLayout__1146 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/135},   .val = NondetRegLayout{
   ._super = /*offset=*/136}}};
-__device__ constexpr SplitWordLayout kLayout__1142 = SplitWordLayout{
-  .byte0 = kLayout__1143,   .byte1 = kLayout__1144};
-__device__ constexpr SplitU32Layout kLayout__1138 = SplitU32Layout{
-  .low = kLayout__1139,   .high = kLayout__1142};
-__device__ constexpr MemoryIOLayout kLayout__1146 = MemoryIOLayout{
-  .oldTxn = kLayout__1089,   .newTxn = kLayout__1090};
-__device__ constexpr MemoryReadLayout kLayout__1145 = MemoryReadLayout{
-  .io = kLayout__1146,   ._0 = kLayout__522};
-__device__ constexpr BigIntReadWords_SuperLayout kLayout__1137 = BigIntReadWords_SuperLayout{
-  ._super = kLayout__1138,   ._0 = kLayout__1145};
-__device__ constexpr NondetU8RegLayout kLayout__1150 = NondetU8RegLayout{
+__device__ constexpr SplitWordLayout kLayout__1144 = SplitWordLayout{
+  .byte0 = kLayout__1145,   .byte1 = kLayout__1146};
+__device__ constexpr SplitU32Layout kLayout__1140 = SplitU32Layout{
+  .low = kLayout__1141,   .high = kLayout__1144};
+__device__ constexpr MemoryIOLayout kLayout__1148 = MemoryIOLayout{
+  .oldTxn = kLayout__1091,   .newTxn = kLayout__1092};
+__device__ constexpr MemoryReadLayout kLayout__1147 = MemoryReadLayout{
+  .io = kLayout__1148,   ._0 = kLayout__522};
+__device__ constexpr BigIntReadWords_SuperLayout kLayout__1139 = BigIntReadWords_SuperLayout{
+  ._super = kLayout__1140,   ._0 = kLayout__1147};
+__device__ constexpr NondetU8RegLayout kLayout__1152 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/137},   .val = NondetRegLayout{
   ._super = /*offset=*/138}}};
-__device__ constexpr NondetU8RegLayout kLayout__1151 = NondetU8RegLayout{
+__device__ constexpr NondetU8RegLayout kLayout__1153 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/139},   .val = NondetRegLayout{
   ._super = /*offset=*/140}}};
-__device__ constexpr SplitWordLayout kLayout__1149 = SplitWordLayout{
-  .byte0 = kLayout__1150,   .byte1 = kLayout__1151};
-__device__ constexpr NondetU8RegLayout kLayout__1153 = NondetU8RegLayout{
+__device__ constexpr SplitWordLayout kLayout__1151 = SplitWordLayout{
+  .byte0 = kLayout__1152,   .byte1 = kLayout__1153};
+__device__ constexpr NondetU8RegLayout kLayout__1155 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/141},   .val = NondetRegLayout{
   ._super = /*offset=*/142}}};
-__device__ constexpr NondetU8RegLayout kLayout__1154 = NondetU8RegLayout{
+__device__ constexpr NondetU8RegLayout kLayout__1156 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/143},   .val = NondetRegLayout{
   ._super = /*offset=*/144}}};
-__device__ constexpr SplitWordLayout kLayout__1152 = SplitWordLayout{
-  .byte0 = kLayout__1153,   .byte1 = kLayout__1154};
-__device__ constexpr SplitU32Layout kLayout__1148 = SplitU32Layout{
-  .low = kLayout__1149,   .high = kLayout__1152};
-__device__ constexpr MemoryIOLayout kLayout__1156 = MemoryIOLayout{
-  .oldTxn = kLayout__1091,   .newTxn = kLayout__1092};
-__device__ constexpr MemoryReadLayout kLayout__1155 = MemoryReadLayout{
-  .io = kLayout__1156,   ._0 = kLayout__526};
-__device__ constexpr BigIntReadWords_SuperLayout kLayout__1147 = BigIntReadWords_SuperLayout{
-  ._super = kLayout__1148,   ._0 = kLayout__1155};
-__device__ constexpr NondetU8RegLayout kLayout__1160 = NondetU8RegLayout{
+__device__ constexpr SplitWordLayout kLayout__1154 = SplitWordLayout{
+  .byte0 = kLayout__1155,   .byte1 = kLayout__1156};
+__device__ constexpr SplitU32Layout kLayout__1150 = SplitU32Layout{
+  .low = kLayout__1151,   .high = kLayout__1154};
+__device__ constexpr MemoryIOLayout kLayout__1158 = MemoryIOLayout{
+  .oldTxn = kLayout__1093,   .newTxn = kLayout__1094};
+__device__ constexpr MemoryReadLayout kLayout__1157 = MemoryReadLayout{
+  .io = kLayout__1158,   ._0 = kLayout__526};
+__device__ constexpr BigIntReadWords_SuperLayout kLayout__1149 = BigIntReadWords_SuperLayout{
+  ._super = kLayout__1150,   ._0 = kLayout__1157};
+__device__ constexpr NondetU8RegLayout kLayout__1162 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/145},   .val = NondetRegLayout{
   ._super = /*offset=*/146}}};
-__device__ constexpr NondetU8RegLayout kLayout__1161 = NondetU8RegLayout{
+__device__ constexpr NondetU8RegLayout kLayout__1163 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/147},   .val = NondetRegLayout{
   ._super = /*offset=*/148}}};
-__device__ constexpr SplitWordLayout kLayout__1159 = SplitWordLayout{
-  .byte0 = kLayout__1160,   .byte1 = kLayout__1161};
-__device__ constexpr NondetU8RegLayout kLayout__1163 = NondetU8RegLayout{
+__device__ constexpr SplitWordLayout kLayout__1161 = SplitWordLayout{
+  .byte0 = kLayout__1162,   .byte1 = kLayout__1163};
+__device__ constexpr NondetU8RegLayout kLayout__1165 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/149},   .val = NondetRegLayout{
   ._super = /*offset=*/150}}};
-__device__ constexpr NondetU8RegLayout kLayout__1164 = NondetU8RegLayout{
+__device__ constexpr NondetU8RegLayout kLayout__1166 = NondetU8RegLayout{
   .arg = ArgU8Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/151},   .val = NondetRegLayout{
   ._super = /*offset=*/152}}};
-__device__ constexpr SplitWordLayout kLayout__1162 = SplitWordLayout{
-  .byte0 = kLayout__1163,   .byte1 = kLayout__1164};
-__device__ constexpr SplitU32Layout kLayout__1158 = SplitU32Layout{
-  .low = kLayout__1159,   .high = kLayout__1162};
-__device__ constexpr MemoryIOLayout kLayout__1166 = MemoryIOLayout{
-  .oldTxn = kLayout__1093,   .newTxn = kLayout__1094};
-__device__ constexpr MemoryReadLayout kLayout__1165 = MemoryReadLayout{
-  .io = kLayout__1166,   ._0 = kLayout__530};
-__device__ constexpr BigIntReadWords_SuperLayout kLayout__1157 = BigIntReadWords_SuperLayout{
-  ._super = kLayout__1158,   ._0 = kLayout__1165};
-__device__ constexpr BigIntReadWords_SuperLayout4LayoutArray kLayout__1126 = BigIntReadWords_SuperLayout4LayoutArray{kLayout__1127, kLayout__1137, kLayout__1147, kLayout__1157};
-__device__ constexpr BigIntReadLayout kLayout__1121 = BigIntReadLayout{
-  .addr = kLayout__1122,   .words = kLayout__1126};
-__device__ constexpr NondetU8RegLayout16LayoutArray kLayout__1169 = NondetU8RegLayout16LayoutArray{kLayout__1130, kLayout__1131, kLayout__1133, kLayout__1134, kLayout__1140, kLayout__1141, kLayout__1143, kLayout__1144, kLayout__1150, kLayout__1151, kLayout__1153, kLayout__1154, kLayout__1160, kLayout__1161, kLayout__1163, kLayout__1164};
-__device__ constexpr BigIntWitnessLayout kLayout__1168 = BigIntWitnessLayout{
-  ._super = kLayout__1169};
-__device__ constexpr MemoryWriteLayout kLayout__1172 = MemoryWriteLayout{
-  .io = kLayout__1136,   ._0 = kLayout__518};
-__device__ constexpr BigIntWrite__0_SuperLayout kLayout__1171 = BigIntWrite__0_SuperLayout{
-  ._0 = kLayout__1172};
+__device__ constexpr SplitWordLayout kLayout__1164 = SplitWordLayout{
+  .byte0 = kLayout__1165,   .byte1 = kLayout__1166};
+__device__ constexpr SplitU32Layout kLayout__1160 = SplitU32Layout{
+  .low = kLayout__1161,   .high = kLayout__1164};
+__device__ constexpr MemoryIOLayout kLayout__1168 = MemoryIOLayout{
+  .oldTxn = kLayout__1095,   .newTxn = kLayout__1096};
+__device__ constexpr MemoryReadLayout kLayout__1167 = MemoryReadLayout{
+  .io = kLayout__1168,   ._0 = kLayout__530};
+__device__ constexpr BigIntReadWords_SuperLayout kLayout__1159 = BigIntReadWords_SuperLayout{
+  ._super = kLayout__1160,   ._0 = kLayout__1167};
+__device__ constexpr BigIntReadWords_SuperLayout4LayoutArray kLayout__1128 = BigIntReadWords_SuperLayout4LayoutArray{kLayout__1129, kLayout__1139, kLayout__1149, kLayout__1159};
+__device__ constexpr BigIntReadLayout kLayout__1123 = BigIntReadLayout{
+  .addr = kLayout__1124,   .words = kLayout__1128};
+__device__ constexpr NondetU8RegLayout16LayoutArray kLayout__1171 = NondetU8RegLayout16LayoutArray{kLayout__1132, kLayout__1133, kLayout__1135, kLayout__1136, kLayout__1142, kLayout__1143, kLayout__1145, kLayout__1146, kLayout__1152, kLayout__1153, kLayout__1155, kLayout__1156, kLayout__1162, kLayout__1163, kLayout__1165, kLayout__1166};
+__device__ constexpr BigIntWitnessLayout kLayout__1170 = BigIntWitnessLayout{
+  ._super = kLayout__1171};
 __device__ constexpr MemoryWriteLayout kLayout__1174 = MemoryWriteLayout{
-  .io = kLayout__1146,   ._0 = kLayout__522};
+  .io = kLayout__1138,   ._0 = kLayout__518};
 __device__ constexpr BigIntWrite__0_SuperLayout kLayout__1173 = BigIntWrite__0_SuperLayout{
   ._0 = kLayout__1174};
 __device__ constexpr MemoryWriteLayout kLayout__1176 = MemoryWriteLayout{
-  .io = kLayout__1156,   ._0 = kLayout__526};
+  .io = kLayout__1148,   ._0 = kLayout__522};
 __device__ constexpr BigIntWrite__0_SuperLayout kLayout__1175 = BigIntWrite__0_SuperLayout{
   ._0 = kLayout__1176};
 __device__ constexpr MemoryWriteLayout kLayout__1178 = MemoryWriteLayout{
-  .io = kLayout__1166,   ._0 = kLayout__530};
+  .io = kLayout__1158,   ._0 = kLayout__526};
 __device__ constexpr BigIntWrite__0_SuperLayout kLayout__1177 = BigIntWrite__0_SuperLayout{
   ._0 = kLayout__1178};
-__device__ constexpr BigIntWrite__0_SuperLayout4LayoutArray kLayout__1170 = BigIntWrite__0_SuperLayout4LayoutArray{kLayout__1171, kLayout__1173, kLayout__1175, kLayout__1177};
-__device__ constexpr BigIntWriteLayout kLayout__1167 = BigIntWriteLayout{
-  ._super = kLayout__1168,   .addr = kLayout__1122,   ._1 = kLayout__1170};
-__device__ constexpr BigIntStepBytesArm2Layout kLayout__1179 = BigIntStepBytesArm2Layout{
-  ._super = kLayout__1168,   ._extra0 = ArgU16Layout{
+__device__ constexpr MemoryWriteLayout kLayout__1180 = MemoryWriteLayout{
+  .io = kLayout__1168,   ._0 = kLayout__530};
+__device__ constexpr BigIntWrite__0_SuperLayout kLayout__1179 = BigIntWrite__0_SuperLayout{
+  ._0 = kLayout__1180};
+__device__ constexpr BigIntWrite__0_SuperLayout4LayoutArray kLayout__1172 = BigIntWrite__0_SuperLayout4LayoutArray{kLayout__1173, kLayout__1175, kLayout__1177, kLayout__1179};
+__device__ constexpr BigIntWriteLayout kLayout__1169 = BigIntWriteLayout{
+  ._super = kLayout__1170,   .addr = kLayout__1124,   ._1 = kLayout__1172};
+__device__ constexpr BigIntStepBytesArm2Layout kLayout__1181 = BigIntStepBytesArm2Layout{
+  ._super = kLayout__1170,   ._extra0 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/157},   .val = NondetRegLayout{
   ._super = /*offset=*/158}},   ._extra1 = ArgU16Layout{
   .count = NondetRegLayout{
   ._super = /*offset=*/159},   .val = NondetRegLayout{
-  ._super = /*offset=*/160}},   ._extra2 = kLayout__1087,   ._extra3 = kLayout__1088,   ._extra4 = kLayout__1089,   ._extra5 = kLayout__1090,   ._extra6 = kLayout__1091,   ._extra7 = kLayout__1092,   ._extra8 = kLayout__1093,   ._extra9 = kLayout__1094,   ._extra10 = CycleArgLayout{
+  ._super = /*offset=*/160}},   ._extra2 = kLayout__1089,   ._extra3 = kLayout__1090,   ._extra4 = kLayout__1091,   ._extra5 = kLayout__1092,   ._extra6 = kLayout__1093,   ._extra7 = kLayout__1094,   ._extra8 = kLayout__1095,   ._extra9 = kLayout__1096,   ._extra10 = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/109},   .cycle = NondetRegLayout{
   ._super = /*offset=*/110}},   ._extra11 = CycleArgLayout{
@@ -7690,20 +7717,20 @@ __device__ constexpr BigIntStepBytesArm2Layout kLayout__1179 = BigIntStepBytesAr
   .count = NondetRegLayout{
   ._super = /*offset=*/115},   .cycle = NondetRegLayout{
   ._super = /*offset=*/116}}};
-__device__ constexpr BigIntStepBytesLayout kLayout__1120 = BigIntStepBytesLayout{
-  .arm0 = kLayout__1121,   .arm1 = kLayout__1167,   .arm2 = kLayout__1179};
-__device__ constexpr BigIntStepLayout kLayout__1106 = BigIntStepLayout{
-  ._super = kLayout__1079,   .loadInst_0 = kLayout__1101,   .instHigh = kLayout__1107,   .polyOp = NondetRegLayout{
+__device__ constexpr BigIntStepBytesLayout kLayout__1122 = BigIntStepBytesLayout{
+  .arm0 = kLayout__1123,   .arm1 = kLayout__1169,   .arm2 = kLayout__1181};
+__device__ constexpr BigIntStepLayout kLayout__1108 = BigIntStepLayout{
+  ._super = kLayout__1081,   .loadInst_0 = kLayout__1103,   .instHigh = kLayout__1109,   .polyOp = NondetRegLayout{
   ._super = /*offset=*/165},   .memOp = NondetRegLayout{
-  ._super = /*offset=*/166},   .regBits = kLayout__1110,   .coeffBits = NondetRegLayout3LayoutArray{NondetRegLayout{
+  ._super = /*offset=*/166},   .regBits = kLayout__1112,   .coeffBits = NondetRegLayout3LayoutArray{NondetRegLayout{
   ._super = /*offset=*/172}, NondetRegLayout{
   ._super = /*offset=*/173}, NondetRegLayout{
-  ._super = /*offset=*/174}},   .baseAddrU32 = kLayout__1104,   .dataAddrU32 = kLayout__1111,   .memOpOneHot = kLayout__1114,   ._arguments_BigIntStepBytes = kLayout__1115,   .bytes = kLayout__1120,   ._2 = IsZeroLayout{
+  ._super = /*offset=*/174}},   .baseAddrU32 = kLayout__1106,   .dataAddrU32 = kLayout__1113,   .memOpOneHot = kLayout__1116,   ._arguments_BigIntStepBytes = kLayout__1117,   .bytes = kLayout__1122,   ._2 = IsZeroLayout{
   ._super = NondetRegLayout{
   ._super = /*offset=*/186},   .inv = NondetRegLayout{
   ._super = /*offset=*/187}}};
-__device__ constexpr BigInt0StateArm2Layout kLayout__1180 = BigInt0StateArm2Layout{
-  ._super = kLayout__1079,   ._extra0 = kLayout__1083,   ._extra1 = kLayout__1084,   ._extra2 = kLayout__1085,   ._extra3 = kLayout__1086,   ._extra4 = kLayout__1087,   ._extra5 = kLayout__1088,   ._extra6 = kLayout__1089,   ._extra7 = kLayout__1090,   ._extra8 = kLayout__1091,   ._extra9 = kLayout__1092,   ._extra10 = kLayout__1093,   ._extra11 = kLayout__1094,   ._extra12 = CycleArgLayout{
+__device__ constexpr BigInt0StateArm2Layout kLayout__1182 = BigInt0StateArm2Layout{
+  ._super = kLayout__1081,   ._extra0 = kLayout__1085,   ._extra1 = kLayout__1086,   ._extra2 = kLayout__1087,   ._extra3 = kLayout__1088,   ._extra4 = kLayout__1089,   ._extra5 = kLayout__1090,   ._extra6 = kLayout__1091,   ._extra7 = kLayout__1092,   ._extra8 = kLayout__1093,   ._extra9 = kLayout__1094,   ._extra10 = kLayout__1095,   ._extra11 = kLayout__1096,   ._extra12 = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/105},   .cycle = NondetRegLayout{
   ._super = /*offset=*/106}},   ._extra13 = CycleArgLayout{
@@ -7788,8 +7815,8 @@ __device__ constexpr BigInt0StateArm2Layout kLayout__1180 = BigInt0StateArm2Layo
   .count = NondetRegLayout{
   ._super = /*offset=*/159},   .val = NondetRegLayout{
   ._super = /*offset=*/160}}};
-__device__ constexpr BigInt0StateArm3Layout kLayout__1181 = BigInt0StateArm3Layout{
-  ._super = kLayout__1079,   ._extra0 = kLayout__1083,   ._extra1 = kLayout__1084,   ._extra2 = kLayout__1085,   ._extra3 = kLayout__1086,   ._extra4 = kLayout__1087,   ._extra5 = kLayout__1088,   ._extra6 = kLayout__1089,   ._extra7 = kLayout__1090,   ._extra8 = kLayout__1091,   ._extra9 = kLayout__1092,   ._extra10 = kLayout__1093,   ._extra11 = kLayout__1094,   ._extra12 = CycleArgLayout{
+__device__ constexpr BigInt0StateArm3Layout kLayout__1183 = BigInt0StateArm3Layout{
+  ._super = kLayout__1081,   ._extra0 = kLayout__1085,   ._extra1 = kLayout__1086,   ._extra2 = kLayout__1087,   ._extra3 = kLayout__1088,   ._extra4 = kLayout__1089,   ._extra5 = kLayout__1090,   ._extra6 = kLayout__1091,   ._extra7 = kLayout__1092,   ._extra8 = kLayout__1093,   ._extra9 = kLayout__1094,   ._extra10 = kLayout__1095,   ._extra11 = kLayout__1096,   ._extra12 = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/105},   .cycle = NondetRegLayout{
   ._super = /*offset=*/106}},   ._extra13 = CycleArgLayout{
@@ -7874,8 +7901,8 @@ __device__ constexpr BigInt0StateArm3Layout kLayout__1181 = BigInt0StateArm3Layo
   .count = NondetRegLayout{
   ._super = /*offset=*/159},   .val = NondetRegLayout{
   ._super = /*offset=*/160}}};
-__device__ constexpr BigInt0StateArm4Layout kLayout__1182 = BigInt0StateArm4Layout{
-  ._super = kLayout__1079,   ._extra0 = kLayout__1083,   ._extra1 = kLayout__1084,   ._extra2 = kLayout__1085,   ._extra3 = kLayout__1086,   ._extra4 = kLayout__1087,   ._extra5 = kLayout__1088,   ._extra6 = kLayout__1089,   ._extra7 = kLayout__1090,   ._extra8 = kLayout__1091,   ._extra9 = kLayout__1092,   ._extra10 = kLayout__1093,   ._extra11 = kLayout__1094,   ._extra12 = CycleArgLayout{
+__device__ constexpr BigInt0StateArm4Layout kLayout__1184 = BigInt0StateArm4Layout{
+  ._super = kLayout__1081,   ._extra0 = kLayout__1085,   ._extra1 = kLayout__1086,   ._extra2 = kLayout__1087,   ._extra3 = kLayout__1088,   ._extra4 = kLayout__1089,   ._extra5 = kLayout__1090,   ._extra6 = kLayout__1091,   ._extra7 = kLayout__1092,   ._extra8 = kLayout__1093,   ._extra9 = kLayout__1094,   ._extra10 = kLayout__1095,   ._extra11 = kLayout__1096,   ._extra12 = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/105},   .cycle = NondetRegLayout{
   ._super = /*offset=*/106}},   ._extra13 = CycleArgLayout{
@@ -7960,8 +7987,8 @@ __device__ constexpr BigInt0StateArm4Layout kLayout__1182 = BigInt0StateArm4Layo
   .count = NondetRegLayout{
   ._super = /*offset=*/159},   .val = NondetRegLayout{
   ._super = /*offset=*/160}}};
-__device__ constexpr BigInt0StateArm5Layout kLayout__1183 = BigInt0StateArm5Layout{
-  ._super = kLayout__1079,   ._extra0 = kLayout__1083,   ._extra1 = kLayout__1084,   ._extra2 = kLayout__1085,   ._extra3 = kLayout__1086,   ._extra4 = kLayout__1087,   ._extra5 = kLayout__1088,   ._extra6 = kLayout__1089,   ._extra7 = kLayout__1090,   ._extra8 = kLayout__1091,   ._extra9 = kLayout__1092,   ._extra10 = kLayout__1093,   ._extra11 = kLayout__1094,   ._extra12 = CycleArgLayout{
+__device__ constexpr BigInt0StateArm5Layout kLayout__1185 = BigInt0StateArm5Layout{
+  ._super = kLayout__1081,   ._extra0 = kLayout__1085,   ._extra1 = kLayout__1086,   ._extra2 = kLayout__1087,   ._extra3 = kLayout__1088,   ._extra4 = kLayout__1089,   ._extra5 = kLayout__1090,   ._extra6 = kLayout__1091,   ._extra7 = kLayout__1092,   ._extra8 = kLayout__1093,   ._extra9 = kLayout__1094,   ._extra10 = kLayout__1095,   ._extra11 = kLayout__1096,   ._extra12 = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/105},   .cycle = NondetRegLayout{
   ._super = /*offset=*/106}},   ._extra13 = CycleArgLayout{
@@ -8046,8 +8073,8 @@ __device__ constexpr BigInt0StateArm5Layout kLayout__1183 = BigInt0StateArm5Layo
   .count = NondetRegLayout{
   ._super = /*offset=*/159},   .val = NondetRegLayout{
   ._super = /*offset=*/160}}};
-__device__ constexpr BigInt0StateArm6Layout kLayout__1184 = BigInt0StateArm6Layout{
-  ._super = kLayout__1079,   ._extra0 = kLayout__1083,   ._extra1 = kLayout__1084,   ._extra2 = kLayout__1085,   ._extra3 = kLayout__1086,   ._extra4 = kLayout__1087,   ._extra5 = kLayout__1088,   ._extra6 = kLayout__1089,   ._extra7 = kLayout__1090,   ._extra8 = kLayout__1091,   ._extra9 = kLayout__1092,   ._extra10 = kLayout__1093,   ._extra11 = kLayout__1094,   ._extra12 = CycleArgLayout{
+__device__ constexpr BigInt0StateArm6Layout kLayout__1186 = BigInt0StateArm6Layout{
+  ._super = kLayout__1081,   ._extra0 = kLayout__1085,   ._extra1 = kLayout__1086,   ._extra2 = kLayout__1087,   ._extra3 = kLayout__1088,   ._extra4 = kLayout__1089,   ._extra5 = kLayout__1090,   ._extra6 = kLayout__1091,   ._extra7 = kLayout__1092,   ._extra8 = kLayout__1093,   ._extra9 = kLayout__1094,   ._extra10 = kLayout__1095,   ._extra11 = kLayout__1096,   ._extra12 = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/105},   .cycle = NondetRegLayout{
   ._super = /*offset=*/106}},   ._extra13 = CycleArgLayout{
@@ -8132,8 +8159,8 @@ __device__ constexpr BigInt0StateArm6Layout kLayout__1184 = BigInt0StateArm6Layo
   .count = NondetRegLayout{
   ._super = /*offset=*/159},   .val = NondetRegLayout{
   ._super = /*offset=*/160}}};
-__device__ constexpr BigInt0StateArm7Layout kLayout__1185 = BigInt0StateArm7Layout{
-  ._super = kLayout__1079,   ._extra0 = kLayout__1083,   ._extra1 = kLayout__1084,   ._extra2 = kLayout__1085,   ._extra3 = kLayout__1086,   ._extra4 = kLayout__1087,   ._extra5 = kLayout__1088,   ._extra6 = kLayout__1089,   ._extra7 = kLayout__1090,   ._extra8 = kLayout__1091,   ._extra9 = kLayout__1092,   ._extra10 = kLayout__1093,   ._extra11 = kLayout__1094,   ._extra12 = CycleArgLayout{
+__device__ constexpr BigInt0StateArm7Layout kLayout__1187 = BigInt0StateArm7Layout{
+  ._super = kLayout__1081,   ._extra0 = kLayout__1085,   ._extra1 = kLayout__1086,   ._extra2 = kLayout__1087,   ._extra3 = kLayout__1088,   ._extra4 = kLayout__1089,   ._extra5 = kLayout__1090,   ._extra6 = kLayout__1091,   ._extra7 = kLayout__1092,   ._extra8 = kLayout__1093,   ._extra9 = kLayout__1094,   ._extra10 = kLayout__1095,   ._extra11 = kLayout__1096,   ._extra12 = CycleArgLayout{
   .count = NondetRegLayout{
   ._super = /*offset=*/105},   .cycle = NondetRegLayout{
   ._super = /*offset=*/106}},   ._extra13 = CycleArgLayout{
@@ -8218,12 +8245,12 @@ __device__ constexpr BigInt0StateArm7Layout kLayout__1185 = BigInt0StateArm7Layo
   .count = NondetRegLayout{
   ._super = /*offset=*/159},   .val = NondetRegLayout{
   ._super = /*offset=*/160}}};
-__device__ constexpr BigInt0StateLayout kLayout__1098 = BigInt0StateLayout{
-  ._super = kLayout__1079,   .arm0 = kLayout__1099,   .arm1 = kLayout__1106,   .arm2 = kLayout__1180,   .arm3 = kLayout__1181,   .arm4 = kLayout__1182,   .arm5 = kLayout__1183,   .arm6 = kLayout__1184,   .arm7 = kLayout__1185};
-__device__ constexpr BigInt0Layout kLayout__1077 = BigInt0Layout{
-  ._0 = kLayout__1078,   .state = kLayout__1079,   ._arguments_BigInt0State = kLayout__1081,   .stateRedef = kLayout__1098};
+__device__ constexpr BigInt0StateLayout kLayout__1100 = BigInt0StateLayout{
+  ._super = kLayout__1081,   .arm0 = kLayout__1101,   .arm1 = kLayout__1108,   .arm2 = kLayout__1182,   .arm3 = kLayout__1183,   .arm4 = kLayout__1184,   .arm5 = kLayout__1185,   .arm6 = kLayout__1186,   .arm7 = kLayout__1187};
+__device__ constexpr BigInt0Layout kLayout__1079 = BigInt0Layout{
+  ._0 = kLayout__1080,   .state = kLayout__1081,   ._arguments_BigInt0State = kLayout__1083,   .stateRedef = kLayout__1100};
 __device__ constexpr TopInstResultLayout kLayout__13 = TopInstResultLayout{
-  ._selector = kLayout__12,   .arm0 = kLayout__14,   .arm1 = kLayout__103,   .arm2 = kLayout__121,   .arm3 = kLayout__134,   .arm4 = kLayout__224,   .arm5 = kLayout__342,   .arm6 = kLayout__400,   .arm7 = kLayout__458,   .arm8 = kLayout__622,   .arm9 = kLayout__696,   .arm10 = kLayout__964,   .arm11 = kLayout__997,   .arm12 = kLayout__1077};
+  ._selector = kLayout__12,   .arm0 = kLayout__14,   .arm1 = kLayout__103,   .arm2 = kLayout__121,   .arm3 = kLayout__134,   .arm4 = kLayout__224,   .arm5 = kLayout__342,   .arm6 = kLayout__400,   .arm7 = kLayout__458,   .arm8 = kLayout__622,   .arm9 = kLayout__696,   .arm10 = kLayout__966,   .arm11 = kLayout__999,   .arm12 = kLayout__1079};
 __device__ constexpr TopLayout kLayout__7 = TopLayout{
   .cycle = NondetRegLayout{
   ._super = /*offset=*/0},   .nextPcLow = NondetRegLayout{
@@ -8238,7 +8265,7 @@ __device__ constexpr TopLayout kLayout__7 = TopLayout{
   ._super = /*offset=*/0}},   .major = NondetRegLayout{
   ._super = /*offset=*/19},   .minor = NondetRegLayout{
   ._super = /*offset=*/20},   .instInput = kLayout__8,   .majorOnehot = kLayout__11,   .instResult = kLayout__13};
-__device__ constexpr DigestRegValues_SuperLayout8LayoutArray kLayout__1187 = DigestRegValues_SuperLayout8LayoutArray{DigestRegValues_SuperLayout{
+__device__ constexpr DigestRegValues_SuperLayout8LayoutArray kLayout__1189 = DigestRegValues_SuperLayout8LayoutArray{DigestRegValues_SuperLayout{
   .low = NondetRegLayout{
   ._super = /*offset=*/0},   .high = NondetRegLayout{
   ._super = /*offset=*/1}}, DigestRegValues_SuperLayout{
@@ -8263,9 +8290,9 @@ __device__ constexpr DigestRegValues_SuperLayout8LayoutArray kLayout__1187 = Dig
   .low = NondetRegLayout{
   ._super = /*offset=*/14},   .high = NondetRegLayout{
   ._super = /*offset=*/15}}};
-__device__ constexpr DigestRegLayout kLayout__1186 = DigestRegLayout{
-  .values = kLayout__1187};
-__device__ constexpr DigestRegValues_SuperLayout8LayoutArray kLayout__1189 = DigestRegValues_SuperLayout8LayoutArray{DigestRegValues_SuperLayout{
+__device__ constexpr DigestRegLayout kLayout__1188 = DigestRegLayout{
+  .values = kLayout__1189};
+__device__ constexpr DigestRegValues_SuperLayout8LayoutArray kLayout__1191 = DigestRegValues_SuperLayout8LayoutArray{DigestRegValues_SuperLayout{
   .low = NondetRegLayout{
   ._super = /*offset=*/17},   .high = NondetRegLayout{
   ._super = /*offset=*/18}}, DigestRegValues_SuperLayout{
@@ -8290,9 +8317,9 @@ __device__ constexpr DigestRegValues_SuperLayout8LayoutArray kLayout__1189 = Dig
   .low = NondetRegLayout{
   ._super = /*offset=*/31},   .high = NondetRegLayout{
   ._super = /*offset=*/32}}};
-__device__ constexpr DigestRegLayout kLayout__1188 = DigestRegLayout{
-  .values = kLayout__1189};
-__device__ constexpr DigestRegValues_SuperLayout8LayoutArray kLayout__1191 = DigestRegValues_SuperLayout8LayoutArray{DigestRegValues_SuperLayout{
+__device__ constexpr DigestRegLayout kLayout__1190 = DigestRegLayout{
+  .values = kLayout__1191};
+__device__ constexpr DigestRegValues_SuperLayout8LayoutArray kLayout__1193 = DigestRegValues_SuperLayout8LayoutArray{DigestRegValues_SuperLayout{
   .low = NondetRegLayout{
   ._super = /*offset=*/33},   .high = NondetRegLayout{
   ._super = /*offset=*/34}}, DigestRegValues_SuperLayout{
@@ -8317,9 +8344,9 @@ __device__ constexpr DigestRegValues_SuperLayout8LayoutArray kLayout__1191 = Dig
   .low = NondetRegLayout{
   ._super = /*offset=*/47},   .high = NondetRegLayout{
   ._super = /*offset=*/48}}};
-__device__ constexpr DigestRegLayout kLayout__1190 = DigestRegLayout{
-  .values = kLayout__1191};
-__device__ constexpr DigestRegValues_SuperLayout8LayoutArray kLayout__1193 = DigestRegValues_SuperLayout8LayoutArray{DigestRegValues_SuperLayout{
+__device__ constexpr DigestRegLayout kLayout__1192 = DigestRegLayout{
+  .values = kLayout__1193};
+__device__ constexpr DigestRegValues_SuperLayout8LayoutArray kLayout__1195 = DigestRegValues_SuperLayout8LayoutArray{DigestRegValues_SuperLayout{
   .low = NondetRegLayout{
   ._super = /*offset=*/54},   .high = NondetRegLayout{
   ._super = /*offset=*/55}}, DigestRegValues_SuperLayout{
@@ -8344,9 +8371,9 @@ __device__ constexpr DigestRegValues_SuperLayout8LayoutArray kLayout__1193 = Dig
   .low = NondetRegLayout{
   ._super = /*offset=*/68},   .high = NondetRegLayout{
   ._super = /*offset=*/69}}};
-__device__ constexpr DigestRegLayout kLayout__1192 = DigestRegLayout{
-  .values = kLayout__1193};
-__device__ constexpr DigestRegValues_SuperLayout8LayoutArray kLayout__1195 = DigestRegValues_SuperLayout8LayoutArray{DigestRegValues_SuperLayout{
+__device__ constexpr DigestRegLayout kLayout__1194 = DigestRegLayout{
+  .values = kLayout__1195};
+__device__ constexpr DigestRegValues_SuperLayout8LayoutArray kLayout__1197 = DigestRegValues_SuperLayout8LayoutArray{DigestRegValues_SuperLayout{
   .low = NondetRegLayout{
   ._super = /*offset=*/70},   .high = NondetRegLayout{
   ._super = /*offset=*/71}}, DigestRegValues_SuperLayout{
@@ -8371,9 +8398,9 @@ __device__ constexpr DigestRegValues_SuperLayout8LayoutArray kLayout__1195 = Dig
   .low = NondetRegLayout{
   ._super = /*offset=*/84},   .high = NondetRegLayout{
   ._super = /*offset=*/85}}};
-__device__ constexpr DigestRegLayout kLayout__1194 = DigestRegLayout{
-  .values = kLayout__1195};
-__device__ constexpr _accumLayout kLayout__1196 = _accumLayout{
+__device__ constexpr DigestRegLayout kLayout__1196 = DigestRegLayout{
+  .values = kLayout__1197};
+__device__ constexpr _accumLayout kLayout__1198 = _accumLayout{
   .argU8 = Arg_ArgU8Layout{
   .val = /*offset=*/0},   .argU16 = Arg_ArgU16Layout{
   .val = /*offset=*/4},   .memoryArg = Arg_MemoryArgLayout{
@@ -8400,14 +8427,14 @@ __device__ constexpr TopLayout kLayout_Top = TopLayout{
   ._super = /*offset=*/19},   .minor = NondetRegLayout{
   ._super = /*offset=*/20},   .instInput = kLayout__8,   .majorOnehot = kLayout__11,   .instResult = kLayout__13};
 __device__ constexpr _globalLayout kLayoutGlobal = _globalLayout{
-  .input = kLayout__1186,   .isTerminate = NondetRegLayout{
-  ._super = /*offset=*/16},   .output = kLayout__1188,   .povwNonce = kLayout__1190,   .rng = NondetExtRegLayout{
+  .input = kLayout__1188,   .isTerminate = NondetRegLayout{
+  ._super = /*offset=*/16},   .output = kLayout__1190,   .povwNonce = kLayout__1192,   .rng = NondetExtRegLayout{
   ._super = /*offset=*/49},   .shutdownCycle = NondetRegLayout{
-  ._super = /*offset=*/53},   .stateIn = kLayout__1192,   .stateOut = kLayout__1194,   .termA0high = NondetRegLayout{
+  ._super = /*offset=*/53},   .stateIn = kLayout__1194,   .stateOut = kLayout__1196,   .termA0high = NondetRegLayout{
   ._super = /*offset=*/86},   .termA0low = NondetRegLayout{
   ._super = /*offset=*/87},   .termA1high = NondetRegLayout{
   ._super = /*offset=*/88},   .termA1low = NondetRegLayout{
   ._super = /*offset=*/89},   .totalCycles = NondetRegLayout{
   ._super = /*offset=*/90}};
 __device__ constexpr _mixLayout kLayoutMix = _mixLayout{
-  .randomness = kLayout__1196};
+  .randomness = kLayout__1198};

@@ -5111,12 +5111,11 @@ impl risc0_zkp::layout::Component for PoseidonStateLayout {
     }
 }
 pub type ArgU16Layout24LayoutArray = [&'static ArgU16Layout; 24];
-pub type ArgU8Layout2LayoutArray = [&'static ArgU8Layout; 2];
 pub struct _Arguments_Poseidon0StateLayout {
     pub memory_arg: &'static MemoryArgLayout16LayoutArray,
     pub cycle_arg: &'static CycleArgLayout8LayoutArray,
     pub arg_u16: &'static ArgU16Layout24LayoutArray,
-    pub arg_u8: &'static ArgU8Layout2LayoutArray,
+    pub arg_u8: &'static ArgU8Layout3LayoutArray,
 }
 impl risc0_zkp::layout::Component for _Arguments_Poseidon0StateLayout {
     fn ty_name(&self) -> &'static str {
@@ -5302,6 +5301,7 @@ pub struct Poseidon0StateArm0Layout {
     pub _extra35: &'static ArgU16Layout,
     pub _extra36: &'static ArgU8Layout,
     pub _extra37: &'static ArgU8Layout,
+    pub _extra38: &'static ArgU8Layout,
 }
 impl risc0_zkp::layout::Component for Poseidon0StateArm0Layout {
     fn ty_name(&self) -> &'static str {
@@ -5348,6 +5348,7 @@ impl risc0_zkp::layout::Component for Poseidon0StateArm0Layout {
         v.visit_component("_extra35", self._extra35)?;
         v.visit_component("_extra36", self._extra36)?;
         v.visit_component("_extra37", self._extra37)?;
+        v.visit_component("_extra38", self._extra38)?;
         Ok(())
     }
 }
@@ -5408,6 +5409,7 @@ pub struct Poseidon0StateArm1Layout {
     pub _extra23: &'static ArgU16Layout,
     pub _extra24: &'static ArgU8Layout,
     pub _extra25: &'static ArgU8Layout,
+    pub _extra26: &'static ArgU8Layout,
 }
 impl risc0_zkp::layout::Component for Poseidon0StateArm1Layout {
     fn ty_name(&self) -> &'static str {
@@ -5442,6 +5444,7 @@ impl risc0_zkp::layout::Component for Poseidon0StateArm1Layout {
         v.visit_component("_extra23", self._extra23)?;
         v.visit_component("_extra24", self._extra24)?;
         v.visit_component("_extra25", self._extra25)?;
+        v.visit_component("_extra26", self._extra26)?;
         Ok(())
     }
 }
@@ -5659,6 +5662,7 @@ pub struct Poseidon0StateArm2Layout {
     pub _extra23: &'static ArgU16Layout,
     pub _extra24: &'static ArgU8Layout,
     pub _extra25: &'static ArgU8Layout,
+    pub _extra26: &'static ArgU8Layout,
 }
 impl risc0_zkp::layout::Component for Poseidon0StateArm2Layout {
     fn ty_name(&self) -> &'static str {
@@ -5693,6 +5697,7 @@ impl risc0_zkp::layout::Component for Poseidon0StateArm2Layout {
         v.visit_component("_extra23", self._extra23)?;
         v.visit_component("_extra24", self._extra24)?;
         v.visit_component("_extra25", self._extra25)?;
+        v.visit_component("_extra26", self._extra26)?;
         Ok(())
     }
 }
@@ -5748,6 +5753,7 @@ pub struct Poseidon0StateArm3Layout {
     pub _extra47: &'static ArgU16Layout,
     pub _extra48: &'static ArgU8Layout,
     pub _extra49: &'static ArgU8Layout,
+    pub _extra50: &'static ArgU8Layout,
 }
 impl risc0_zkp::layout::Component for Poseidon0StateArm3Layout {
     fn ty_name(&self) -> &'static str {
@@ -5806,6 +5812,7 @@ impl risc0_zkp::layout::Component for Poseidon0StateArm3Layout {
         v.visit_component("_extra47", self._extra47)?;
         v.visit_component("_extra48", self._extra48)?;
         v.visit_component("_extra49", self._extra49)?;
+        v.visit_component("_extra50", self._extra50)?;
         Ok(())
     }
 }
@@ -5861,6 +5868,7 @@ pub struct Poseidon0StateArm4Layout {
     pub _extra47: &'static ArgU16Layout,
     pub _extra48: &'static ArgU8Layout,
     pub _extra49: &'static ArgU8Layout,
+    pub _extra50: &'static ArgU8Layout,
 }
 impl risc0_zkp::layout::Component for Poseidon0StateArm4Layout {
     fn ty_name(&self) -> &'static str {
@@ -5919,6 +5927,7 @@ impl risc0_zkp::layout::Component for Poseidon0StateArm4Layout {
         v.visit_component("_extra47", self._extra47)?;
         v.visit_component("_extra48", self._extra48)?;
         v.visit_component("_extra49", self._extra49)?;
+        v.visit_component("_extra50", self._extra50)?;
         Ok(())
     }
 }
@@ -6114,7 +6123,6 @@ pub struct PoseidonStoreOutLayout {
     pub _super: &'static PoseidonStateLayout,
     pub _1: &'static PoseidonStoreOut__0_SuperLayout8LayoutArray,
     pub is_normal: &'static IsZeroLayout,
-    pub ext_inv: &'static NondetExtRegLayout,
 }
 impl risc0_zkp::layout::Component for PoseidonStoreOutLayout {
     fn ty_name(&self) -> &'static str {
@@ -6125,7 +6133,6 @@ impl risc0_zkp::layout::Component for PoseidonStoreOutLayout {
         v.visit_component("_super", self._super)?;
         v.visit_component("_1", self._1)?;
         v.visit_component("is_normal", self.is_normal)?;
-        v.visit_component("ext_inv", self.ext_inv)?;
         Ok(())
     }
 }
@@ -6185,6 +6192,7 @@ pub struct Poseidon0StateArm5Layout {
     pub _super: &'static PoseidonDoOutLayout,
     pub _extra0: &'static ArgU8Layout,
     pub _extra1: &'static ArgU8Layout,
+    pub _extra2: &'static ArgU8Layout,
 }
 impl risc0_zkp::layout::Component for Poseidon0StateArm5Layout {
     fn ty_name(&self) -> &'static str {
@@ -6195,6 +6203,7 @@ impl risc0_zkp::layout::Component for Poseidon0StateArm5Layout {
         v.visit_component("_super", self._super)?;
         v.visit_component("_extra0", self._extra0)?;
         v.visit_component("_extra1", self._extra1)?;
+        v.visit_component("_extra2", self._extra2)?;
         Ok(())
     }
 }
@@ -6239,13 +6248,13 @@ impl risc0_zkp::layout::Component for IsU24Layout {
     }
 }
 pub type ArgU8Layout1LayoutArray = [&'static ArgU8Layout; 1];
-pub struct _Arguments_PoseidonPaging__1Layout {
+pub struct _Arguments_PoseidonPaging__2Layout {
     pub arg_u16: &'static ArgU16Layout1LayoutArray,
     pub arg_u8: &'static ArgU8Layout1LayoutArray,
 }
-impl risc0_zkp::layout::Component for _Arguments_PoseidonPaging__1Layout {
+impl risc0_zkp::layout::Component for _Arguments_PoseidonPaging__2Layout {
     fn ty_name(&self) -> &'static str {
-        "_Arguments_PoseidonPaging__1Layout"
+        "_Arguments_PoseidonPaging__2Layout"
     }
     #[allow(unused_variables)]
     fn walk<V: risc0_zkp::layout::Visitor>(&self, v: &mut V) -> core::fmt::Result {
@@ -6254,12 +6263,12 @@ impl risc0_zkp::layout::Component for _Arguments_PoseidonPaging__1Layout {
         Ok(())
     }
 }
-pub struct PoseidonPaging__1Arm0_SuperLayout {
+pub struct PoseidonPaging__2Arm0_SuperLayout {
     pub _0: &'static IsU24Layout,
 }
-impl risc0_zkp::layout::Component for PoseidonPaging__1Arm0_SuperLayout {
+impl risc0_zkp::layout::Component for PoseidonPaging__2Arm0_SuperLayout {
     fn ty_name(&self) -> &'static str {
-        "PoseidonPaging__1Arm0_SuperLayout"
+        "PoseidonPaging__2Arm0_SuperLayout"
     }
     #[allow(unused_variables)]
     fn walk<V: risc0_zkp::layout::Visitor>(&self, v: &mut V) -> core::fmt::Result {
@@ -6267,12 +6276,12 @@ impl risc0_zkp::layout::Component for PoseidonPaging__1Arm0_SuperLayout {
         Ok(())
     }
 }
-pub struct PoseidonPaging__1Arm1_SuperLayout {
+pub struct PoseidonPaging__2Arm1_SuperLayout {
     pub _0: &'static IsU24Layout,
 }
-impl risc0_zkp::layout::Component for PoseidonPaging__1Arm1_SuperLayout {
+impl risc0_zkp::layout::Component for PoseidonPaging__2Arm1_SuperLayout {
     fn ty_name(&self) -> &'static str {
-        "PoseidonPaging__1Arm1_SuperLayout"
+        "PoseidonPaging__2Arm1_SuperLayout"
     }
     #[allow(unused_variables)]
     fn walk<V: risc0_zkp::layout::Visitor>(&self, v: &mut V) -> core::fmt::Result {
@@ -6280,13 +6289,13 @@ impl risc0_zkp::layout::Component for PoseidonPaging__1Arm1_SuperLayout {
         Ok(())
     }
 }
-pub struct PoseidonPaging__1Layout {
-    pub arm0: &'static PoseidonPaging__1Arm0_SuperLayout,
-    pub arm1: &'static PoseidonPaging__1Arm1_SuperLayout,
+pub struct PoseidonPaging__2Layout {
+    pub arm0: &'static PoseidonPaging__2Arm0_SuperLayout,
+    pub arm1: &'static PoseidonPaging__2Arm1_SuperLayout,
 }
-impl risc0_zkp::layout::Component for PoseidonPaging__1Layout {
+impl risc0_zkp::layout::Component for PoseidonPaging__2Layout {
     fn ty_name(&self) -> &'static str {
-        "PoseidonPaging__1Layout"
+        "PoseidonPaging__2Layout"
     }
     #[allow(unused_variables)]
     fn walk<V: risc0_zkp::layout::Visitor>(&self, v: &mut V) -> core::fmt::Result {
@@ -6301,9 +6310,10 @@ pub struct PoseidonPagingLayout {
     pub cur_mode: &'static NondetRegLayout,
     pub mode_split: &'static OneHot_6_Layout,
     pub _0: &'static IsU24Layout,
-    pub _arguments_poseidon_paging__1: &'static _Arguments_PoseidonPaging__1Layout,
-    pub _3: &'static PoseidonPaging__1Layout,
-    pub _4: &'static NondetRegLayout,
+    pub _1: &'static IsU24Layout,
+    pub _arguments_poseidon_paging__2: &'static _Arguments_PoseidonPaging__2Layout,
+    pub _4: &'static PoseidonPaging__2Layout,
+    pub _5: &'static NondetRegLayout,
 }
 impl risc0_zkp::layout::Component for PoseidonPagingLayout {
     fn ty_name(&self) -> &'static str {
@@ -6316,12 +6326,13 @@ impl risc0_zkp::layout::Component for PoseidonPagingLayout {
         v.visit_component("cur_mode", self.cur_mode)?;
         v.visit_component("mode_split", self.mode_split)?;
         v.visit_component("_0", self._0)?;
+        v.visit_component("_1", self._1)?;
         v.visit_component(
-            "_arguments_poseidon_paging__1",
-            self._arguments_poseidon_paging__1,
+            "_arguments_poseidon_paging__2",
+            self._arguments_poseidon_paging__2,
         )?;
-        v.visit_component("_3", self._3)?;
         v.visit_component("_4", self._4)?;
+        v.visit_component("_5", self._5)?;
         Ok(())
     }
 }
@@ -6372,7 +6383,6 @@ pub struct Poseidon0StateArm6Layout {
     pub _extra42: &'static ArgU16Layout,
     pub _extra43: &'static ArgU16Layout,
     pub _extra44: &'static ArgU16Layout,
-    pub _extra45: &'static ArgU16Layout,
 }
 impl risc0_zkp::layout::Component for Poseidon0StateArm6Layout {
     fn ty_name(&self) -> &'static str {
@@ -6426,7 +6436,6 @@ impl risc0_zkp::layout::Component for Poseidon0StateArm6Layout {
         v.visit_component("_extra42", self._extra42)?;
         v.visit_component("_extra43", self._extra43)?;
         v.visit_component("_extra44", self._extra44)?;
-        v.visit_component("_extra45", self._extra45)?;
         Ok(())
     }
 }
@@ -6466,6 +6475,7 @@ pub struct Poseidon0StateArm7Layout {
     pub _super: &'static PoseidonStoreStateLayout,
     pub _extra0: &'static ArgU8Layout,
     pub _extra1: &'static ArgU8Layout,
+    pub _extra2: &'static ArgU8Layout,
 }
 impl risc0_zkp::layout::Component for Poseidon0StateArm7Layout {
     fn ty_name(&self) -> &'static str {
@@ -6476,6 +6486,7 @@ impl risc0_zkp::layout::Component for Poseidon0StateArm7Layout {
         v.visit_component("_super", self._super)?;
         v.visit_component("_extra0", self._extra0)?;
         v.visit_component("_extra1", self._extra1)?;
+        v.visit_component("_extra2", self._extra2)?;
         Ok(())
     }
 }
