@@ -47,6 +47,9 @@ use crate::{
     sha, MaybePruned,
 };
 
+/// Number of rows to use for the recursion circuit witness as a power of 2.
+pub const RECURSION_PO2: usize = 18;
+
 /// A succinct receipt, produced via recursion, proving the execution of the zkVM with a [STARK].
 ///
 /// Using recursion, a [CompositeReceipt][crate::CompositeReceipt] can be compressed to form a
@@ -139,7 +142,14 @@ impl<Claim> SuccinctReceipt<Claim> {
             .get(&self.hashfn)
             .ok_or(VerificationError::InvalidHashSuite)?;
 
-        let check_code = |_, &control_id: &Digest| -> Result<(), VerificationError> {
+        let check_code = |po2: u32, &control_id: &Digest| -> Result<(), VerificationError> {
+            // Every recursion program runs with a trace of exactly 2^RECURSION_PO2 rows, and a
+            // control ID commits to the code of a program at that size.
+            if po2 as usize != RECURSION_PO2 {
+                tracing::debug!("succinct receipt seal has po2 {po2}, expected {RECURSION_PO2}");
+                return Err(VerificationError::InvalidProof);
+            }
+
             // Ensure that the control_id decoded from the seal matches the one in the
             // SuccinctReceipt metadata.
             if control_id != self.control_id {

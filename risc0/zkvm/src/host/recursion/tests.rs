@@ -21,6 +21,7 @@ use risc0_zkp::{
     adapter::{CircuitInfo, PROOF_SYSTEM_INFO},
     core::digest::{digest, Digest, DIGEST_SHORTS},
     field::baby_bear::BabyBearElem,
+    verify::VerificationError,
 };
 use risc0_zkvm_methods::{multi_test::MultiTestSpec, MULTI_TEST_ELF, MULTI_TEST_ID};
 
@@ -555,7 +556,10 @@ fn test_po2_16() {
             proof_system_info: PROOF_SYSTEM_INFO,
             circuit_info: CircuitImpl::CIRCUIT_INFO,
         });
-    receipt.verify_integrity_with_context(&ctx).unwrap();
+    // The recursion prover can run a program at another size, but a succinct receipt is only
+    // valid at RECURSION_PO2, even when the control root commits to the program at that size.
+    let err = receipt.verify_integrity_with_context(&ctx).unwrap_err();
+    assert!(matches!(err, VerificationError::InvalidProof), "{err}");
 }
 
 #[test_log::test]
