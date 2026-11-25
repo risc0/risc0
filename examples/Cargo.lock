@@ -4459,7 +4459,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-build"
-version = "3.0.7"
+version = "3.0.8"
 dependencies = [
  "anyhow",
  "cargo_metadata",
@@ -4493,7 +4493,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-circuit-keccak"
-version = "4.1.0"
+version = "4.2.0"
 dependencies = [
  "anyhow",
  "bytemuck",
@@ -4513,7 +4513,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-circuit-keccak-sys"
-version = "4.1.0"
+version = "4.2.0"
 dependencies = [
  "cc",
  "cust",
@@ -4527,7 +4527,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-circuit-recursion"
-version = "4.1.0"
+version = "4.2.0"
 dependencies = [
  "anyhow",
  "bytemuck",
@@ -4552,7 +4552,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-circuit-recursion-control-zkrs"
-version = "4.1.0"
+version = "4.2.0"
 dependencies = [
  "liblzma",
  "phf",
@@ -4561,7 +4561,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-circuit-recursion-sys"
-version = "4.1.0"
+version = "4.2.0"
 dependencies = [
  "glob",
  "risc0-build-kernel",
@@ -4572,7 +4572,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-circuit-recursion-zkrs"
-version = "4.1.0"
+version = "4.2.0"
 dependencies = [
  "liblzma",
  "phf",
@@ -4581,7 +4581,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-circuit-rv32im"
-version = "4.1.0"
+version = "4.2.0"
 dependencies = [
  "anyhow",
  "bit-vec",
@@ -4613,7 +4613,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-circuit-rv32im-sys"
-version = "4.1.0"
+version = "4.2.0"
 dependencies = [
  "cc",
  "cust",
@@ -4637,7 +4637,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-groth16"
-version = "3.0.6"
+version = "3.0.7"
 dependencies = [
  "anyhow",
  "ark-bn254",
@@ -4745,7 +4745,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-zkvm"
-version = "3.1.0"
+version = "3.2.0"
 dependencies = [
  "addr2line",
  "anyhow",
@@ -4793,7 +4793,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-zkvm-methods"
-version = "3.1.0"
+version = "3.2.0"
 dependencies = [
  "borsh",
  "ciborium",
@@ -4822,7 +4822,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-zkvm-receipts"
-version = "3.1.0"
+version = "3.2.0"
 
 [[package]]
 name = "rkyv"

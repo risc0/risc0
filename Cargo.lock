@@ -1451,7 +1451,7 @@ dependencies = [
 
 [[package]]
 name = "cargo-risczero"
-version = "3.1.0"
+version = "3.2.0"
 dependencies = [
  "anyhow",
  "bincode",
@@ -6559,7 +6559,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-bigint2-methods"
-version = "3.1.0"
+version = "3.2.0"
 dependencies = [
  "risc0-build",
 ]
@@ -6589,7 +6589,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-build"
-version = "3.0.7"
+version = "3.0.8"
 dependencies = [
  "anyhow",
  "cargo_metadata 0.19.2",
@@ -6623,7 +6623,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-circuit-keccak"
-version = "4.1.0"
+version = "4.2.0"
 dependencies = [
  "anyhow",
  "bytemuck",
@@ -6655,7 +6655,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-circuit-keccak-sys"
-version = "4.1.0"
+version = "4.2.0"
 dependencies = [
  "cc",
  "cust",
@@ -6669,7 +6669,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-circuit-recursion"
-version = "4.1.0"
+version = "4.2.0"
 dependencies = [
  "anyhow",
  "bytemuck",
@@ -6697,7 +6697,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-circuit-recursion-control-zkrs"
-version = "4.1.0"
+version = "4.2.0"
 dependencies = [
  "liblzma",
  "phf",
@@ -6706,7 +6706,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-circuit-recursion-sys"
-version = "4.1.0"
+version = "4.2.0"
 dependencies = [
  "glob",
  "risc0-build-kernel",
@@ -6717,7 +6717,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-circuit-recursion-zkrs"
-version = "4.1.0"
+version = "4.2.0"
 dependencies = [
  "liblzma",
  "phf",
@@ -6726,7 +6726,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-circuit-rv32im"
-version = "4.1.0"
+version = "4.2.0"
 dependencies = [
  "anyhow",
  "bit-vec 0.8.0",
@@ -6763,7 +6763,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-circuit-rv32im-sys"
-version = "4.1.0"
+version = "4.2.0"
 dependencies = [
  "cc",
  "cust",
@@ -6801,7 +6801,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-groth16"
-version = "3.0.6"
+version = "3.0.7"
 dependencies = [
  "anyhow",
  "ark-bn254",
@@ -6842,7 +6842,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-povw"
-version = "0.4.4"
+version = "0.4.5"
 dependencies = [
  "anyhow",
  "borsh",
@@ -6874,7 +6874,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-r0vm"
-version = "3.1.0"
+version = "3.2.0"
 dependencies = [
  "anyhow",
  "assert_cmd",
@@ -6978,7 +6978,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-zkvm"
-version = "3.1.0"
+version = "3.2.0"
 dependencies = [
  "addr2line",
  "anyhow",
@@ -7054,7 +7054,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-zkvm-methods"
-version = "3.1.0"
+version = "3.2.0"
 dependencies = [
  "bincode",
  "borsh",
@@ -7086,7 +7086,7 @@ dependencies = [
 
 [[package]]
 name = "risc0-zkvm-receipts"
-version = "3.1.0"
+version = "3.2.0"
 
 [[package]]
 name = "rlimit"
