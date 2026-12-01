@@ -318,7 +318,7 @@ mod tests {
     fn composite_receipt_verifier_parameters_is_stable() {
         assert_eq!(
             CompositeReceiptVerifierParameters::default().digest(),
-            digest!("70dcee7593309c3ec726b81b6efbde4411ab2c17b186b040fb2d3669b8934d13")
+            digest!("685145e3adb610c8b7d542aba98886ad9af18ef36e6b240fbe4420f206af9ecc")
         );
     }
 }
