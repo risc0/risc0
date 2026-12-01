@@ -810,20 +810,26 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[0](recursion::MicroOp)/decode(OneHot)/select(Reg)(compiler/edsl/edsl.h:129)
     auto x345 = args[2][99 * steps + ((cycle - 0) & mask)];
     assert(x345 != Fp::invalid());
-    // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[0](recursion::MicroOp)/decode(OneHot)/constop(Reg)(zirgen/circuit/recursion/micro.cpp:29)
-    auto x346 = args[2][90 * steps + ((cycle - 0) & mask)];
-    assert(x346 != Fp::invalid());
     // top(recursion::Top)/code(recursion::Code)/inst(Mux)/micro_ops(recursion::MicroInsts)/inst[0](recursion::MicroInst)/operand[0](Reg)(zirgen/circuit/recursion/micro.cpp:24)
-    auto x347 = args[0][9 * steps + ((cycle - 0) & mask)];
-    assert(x347 != Fp::invalid());
+    auto x346 = args[0][9 * steps + ((cycle - 0) & mask)];
+    assert(x346 != Fp::invalid());
     // top(recursion::Top)/code(recursion::Code)/inst(Mux)/micro_ops(recursion::MicroInsts)/inst[0](recursion::MicroInst)/operand[2](Reg)(zirgen/circuit/recursion/micro.cpp:26)
-    auto x348 = args[0][11 * steps + ((cycle - 0) & mask)];
-    assert(x348 != Fp::invalid());
+    auto x347 = args[0][11 * steps + ((cycle - 0) & mask)];
+    assert(x347 != Fp::invalid());
     // top(recursion::Top)/code(recursion::Code)/inst(Mux)/micro_ops(recursion::MicroInsts)/inst[0](recursion::MicroInst)/operand[1](Reg)(zirgen/circuit/recursion/micro.cpp:25)
-    auto x349 = args[0][10 * steps + ((cycle - 0) & mask)];
+    auto x348 = args[0][10 * steps + ((cycle - 0) & mask)];
+    assert(x348 != Fp::invalid());
+    // zirgen/circuit/recursion/wom.cpp:112
+    {
+      auto& reg = args[2][15 * steps + cycle];
+      assert(reg == Fp::invalid() || reg == x314);
+      reg = x314;
+    }
+    // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[0](recursion::MicroOp)/decode(OneHot)/constop(Reg)(zirgen/circuit/recursion/micro.cpp:35)
+    auto x349 = args[2][90 * steps + ((cycle - 0) & mask)];
     assert(x349 != Fp::invalid());
-    if (x346 != 0) {
-      extern_log(ctx, cycle, "%u> CONST: %e", {x314, x347, x349, x348, x311});
+    if (x349 != 0) {
+      extern_log(ctx, cycle, "%u> CONST: %e", {x314, x346, x348, x347, x311});
       // zirgen/circuit/recursion/wom.cpp:22
       {
         auto& reg = args[2][5 * steps + cycle];
@@ -884,29 +890,23 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         assert(reg == Fp::invalid() || reg == x311);
         reg = x311;
       }
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][15 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x314);
-        reg = x314;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][16 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x347);
-        reg = x347;
+        assert(reg == Fp::invalid() || reg == x346);
+        reg = x346;
       }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][17 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x349);
-        reg = x349;
+        assert(reg == Fp::invalid() || reg == x348);
+        reg = x348;
       }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][18 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x348);
-        reg = x348;
+        assert(reg == Fp::invalid() || reg == x347);
+        reg = x347;
       }
       // zirgen/circuit/recursion/wom.cpp:61
       {
@@ -935,7 +935,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     }
     if (x337 != 0) {
       {
-        auto [x355, x356, x357, x358] = extern_womRead(ctx, cycle, "", {x347});
+        auto [x355, x356, x357, x358] = extern_womRead(ctx, cycle, "", {x346});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][6 * steps + cycle];
@@ -961,11 +961,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x358;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][5 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x347);
-        reg = x347;
+        assert(reg == Fp::invalid() || reg == x346);
+        reg = x346;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x359 = args[2][6 * steps + ((cycle - 0) & mask)];
@@ -980,7 +980,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       auto x362 = args[2][9 * steps + ((cycle - 0) & mask)];
       assert(x362 != Fp::invalid());
       {
-        auto [x363, x364, x365, x366] = extern_womRead(ctx, cycle, "", {x349});
+        auto [x363, x364, x365, x366] = extern_womRead(ctx, cycle, "", {x348});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][11 * steps + cycle];
@@ -1006,11 +1006,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x366;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][10 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x349);
-        reg = x349;
+        assert(reg == Fp::invalid() || reg == x348);
+        reg = x348;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x367 = args[2][11 * steps + ((cycle - 0) & mask)];
@@ -1024,20 +1024,14 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x370 = args[2][14 * steps + ((cycle - 0) & mask)];
       assert(x370 != Fp::invalid());
-      // zirgen/circuit/recursion/micro.cpp:38
+      // zirgen/circuit/recursion/micro.cpp:44
       auto x371 = x359 + x367;
-      // zirgen/circuit/recursion/micro.cpp:38
+      // zirgen/circuit/recursion/micro.cpp:44
       auto x372 = x360 + x368;
-      // zirgen/circuit/recursion/micro.cpp:38
+      // zirgen/circuit/recursion/micro.cpp:44
       auto x373 = x361 + x369;
-      // zirgen/circuit/recursion/micro.cpp:38
+      // zirgen/circuit/recursion/micro.cpp:44
       auto x374 = x362 + x370;
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][15 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x314);
-        reg = x314;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][16 * steps + cycle];
@@ -1096,7 +1090,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     }
     if (x338 != 0) {
       {
-        auto [x384, x385, x386, x387] = extern_womRead(ctx, cycle, "", {x347});
+        auto [x384, x385, x386, x387] = extern_womRead(ctx, cycle, "", {x346});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][6 * steps + cycle];
@@ -1122,11 +1116,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x387;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][5 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x347);
-        reg = x347;
+        assert(reg == Fp::invalid() || reg == x346);
+        reg = x346;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x388 = args[2][6 * steps + ((cycle - 0) & mask)];
@@ -1141,7 +1135,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       auto x391 = args[2][9 * steps + ((cycle - 0) & mask)];
       assert(x391 != Fp::invalid());
       {
-        auto [x392, x393, x394, x395] = extern_womRead(ctx, cycle, "", {x349});
+        auto [x392, x393, x394, x395] = extern_womRead(ctx, cycle, "", {x348});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][11 * steps + cycle];
@@ -1167,11 +1161,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x395;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][10 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x349);
-        reg = x349;
+        assert(reg == Fp::invalid() || reg == x348);
+        reg = x348;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x396 = args[2][11 * steps + ((cycle - 0) & mask)];
@@ -1185,20 +1179,14 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x399 = args[2][14 * steps + ((cycle - 0) & mask)];
       assert(x399 != Fp::invalid());
-      // zirgen/circuit/recursion/micro.cpp:44
+      // zirgen/circuit/recursion/micro.cpp:50
       auto x400 = x388 - x396;
-      // zirgen/circuit/recursion/micro.cpp:44
+      // zirgen/circuit/recursion/micro.cpp:50
       auto x401 = x389 - x397;
-      // zirgen/circuit/recursion/micro.cpp:44
+      // zirgen/circuit/recursion/micro.cpp:50
       auto x402 = x390 - x398;
-      // zirgen/circuit/recursion/micro.cpp:44
+      // zirgen/circuit/recursion/micro.cpp:50
       auto x403 = x391 - x399;
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][15 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x314);
-        reg = x314;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][16 * steps + cycle];
@@ -1257,7 +1245,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     }
     if (x339 != 0) {
       {
-        auto [x413, x414, x415, x416] = extern_womRead(ctx, cycle, "", {x347});
+        auto [x413, x414, x415, x416] = extern_womRead(ctx, cycle, "", {x346});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][6 * steps + cycle];
@@ -1283,11 +1271,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x416;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][5 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x347);
-        reg = x347;
+        assert(reg == Fp::invalid() || reg == x346);
+        reg = x346;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x417 = args[2][6 * steps + ((cycle - 0) & mask)];
@@ -1302,7 +1290,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       auto x420 = args[2][9 * steps + ((cycle - 0) & mask)];
       assert(x420 != Fp::invalid());
       {
-        auto [x421, x422, x423, x424] = extern_womRead(ctx, cycle, "", {x349});
+        auto [x421, x422, x423, x424] = extern_womRead(ctx, cycle, "", {x348});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][11 * steps + cycle];
@@ -1328,11 +1316,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x424;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][10 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x349);
-        reg = x349;
+        assert(reg == Fp::invalid() || reg == x348);
+        reg = x348;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x425 = args[2][11 * steps + ((cycle - 0) & mask)];
@@ -1346,74 +1334,68 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x428 = args[2][14 * steps + ((cycle - 0) & mask)];
       assert(x428 != Fp::invalid());
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x429 = x417 * x425;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x430 = x417 * x426;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x431 = x417 * x427;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x432 = x417 * x428;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x433 = x418 * x428;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x434 = x419 * x428;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x435 = x420 * x428;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x436 = x418 * x425;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x437 = x418 * x426;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x438 = x418 * x427;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x439 = x419 * x425;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x440 = x419 * x426;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x441 = x419 * x427;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x442 = x420 * x425;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x443 = x420 * x426;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x444 = x420 * x427;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x445 = x435 * x299;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x446 = x430 + x436;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x447 = x431 + x437;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x448 = x432 + x438;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x449 = x433 + x441;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x450 = x434 + x444;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x451 = x450 * x299;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x452 = x447 + x439;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x453 = x448 + x440;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x454 = x449 + x443;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x455 = x452 + x445;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x456 = x453 + x442;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x457 = x446 + x451;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x458 = x454 * x299;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x459 = x429 + x458;
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][15 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x314);
-        reg = x314;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][16 * steps + cycle];
@@ -1470,11 +1452,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       assert(x468 != Fp::invalid());
       extern_log(ctx, cycle, "%u> MUL: %e * %e -> %e", {x314, x417, x418, x419, x420, x425, x426, x427, x428, x465, x466, x467, x468});
     }
-    // zirgen/circuit/recursion/micro.cpp:53
-    auto x469 = x340 * x349;
+    // zirgen/circuit/recursion/micro.cpp:59
+    auto x469 = x340 * x348;
     if (x469 != 0) {
       {
-        auto [x470, x471, x472, x473] = extern_womRead(ctx, cycle, "", {x347});
+        auto [x470, x471, x472, x473] = extern_womRead(ctx, cycle, "", {x346});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][6 * steps + cycle];
@@ -1500,11 +1482,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x473;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][5 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x347);
-        reg = x347;
+        assert(reg == Fp::invalid() || reg == x346);
+        reg = x346;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x474 = args[2][6 * steps + ((cycle - 0) & mask)];
@@ -1549,86 +1531,80 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         reg = x311;
       }
       {
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x478 = x476 + x476;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x479 = x477 + x477;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x480 = x474 * x478;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x481 = x474 * x474;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x482 = x475 * x479;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x483 = x476 * x300;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x484 = x477 * x300;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x485 = x477 * x477;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x486 = x475 * x475;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x487 = x476 * x476;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x488 = x485 * x300;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x489 = -x474;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x490 = -x475;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x491 = x480 - x486;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x492 = x482 - x487;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x493 = x491 + x488;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x494 = x493 * x300;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x495 = x494 * x493;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x496 = x492 * x300;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x497 = x481 + x496;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x498 = x497 * x497;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x499 = x498 + x495;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x500 = inv(x499);
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x501 = x497 * x500;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x502 = x493 * x500;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x503 = x474 * x501;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x504 = x475 * x502;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x505 = x489 * x502;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x506 = x490 * x501;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x507 = x476 * x501;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x508 = x477 * x501;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x509 = x483 * x502;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x510 = x484 * x502;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x511 = x504 - x508;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x512 = x506 - x510;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x513 = x503 + x509;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x514 = x505 + x507;
-        // zirgen/circuit/recursion/wom.cpp:97
-        {
-          auto& reg = args[2][15 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x314);
-          reg = x314;
-        }
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][16 * steps + cycle];
@@ -1686,13 +1662,13 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       assert(x523 != Fp::invalid());
       extern_log(ctx, cycle, "INV: %e -> %e", {x474, x475, x476, x477, x520, x521, x522, x523});
     }
-    // zirgen/circuit/recursion/micro.cpp:60
-    auto x524 = x310 - x349;
-    // zirgen/circuit/recursion/micro.cpp:60
+    // zirgen/circuit/recursion/micro.cpp:66
+    auto x524 = x310 - x348;
+    // zirgen/circuit/recursion/micro.cpp:66
     auto x525 = x340 * x524;
     if (x525 != 0) {
       {
-        auto [x526, x527, x528, x529] = extern_womRead(ctx, cycle, "", {x347});
+        auto [x526, x527, x528, x529] = extern_womRead(ctx, cycle, "", {x346});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][6 * steps + cycle];
@@ -1718,11 +1694,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x529;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][5 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x347);
-        reg = x347;
+        assert(reg == Fp::invalid() || reg == x346);
+        reg = x346;
       }
       // zirgen/circuit/recursion/wom.cpp:22
       {
@@ -1758,69 +1734,63 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       auto x530 = args[2][6 * steps + ((cycle - 0) & mask)];
       assert(x530 != Fp::invalid());
       {
-        // zirgen/circuit/recursion/micro.cpp:65
+        // zirgen/circuit/recursion/micro.cpp:71
         auto x531 = inv(x530);
-        // zirgen/circuit/recursion/micro.cpp:65
+        // zirgen/circuit/recursion/micro.cpp:71
         {
           auto& reg = args[2][101 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x531);
           reg = x531;
         }
-        // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[0](recursion::MicroOp)/extra(Reg)(compiler/edsl/edsl.h:129)
-        auto x532 = args[2][101 * steps + ((cycle - 0) & mask)];
-        assert(x532 != Fp::invalid());
-        // zirgen/circuit/recursion/micro.cpp:66
-        auto x533 = x532 * x530;
-        // zirgen/circuit/recursion/micro.cpp:66
-        auto x534 = x310 - x533;
-        // zirgen/circuit/recursion/wom.cpp:97
-        {
-          auto& reg = args[2][15 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x314);
-          reg = x314;
-        }
-        // zirgen/circuit/recursion/wom.cpp:61
-        {
-          auto& reg = args[2][16 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x534);
-          reg = x534;
-        }
-        // zirgen/circuit/recursion/wom.cpp:61
-        {
-          auto& reg = args[2][17 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x311);
-          reg = x311;
-        }
-        // zirgen/circuit/recursion/wom.cpp:61
-        {
-          auto& reg = args[2][18 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x311);
-          reg = x311;
-        }
-        // zirgen/circuit/recursion/wom.cpp:61
-        {
-          auto& reg = args[2][19 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x311);
-          reg = x311;
-        }
-        {
-          // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/addr(Reg)(zirgen/circuit/recursion/wom.cpp:32)
-          auto x535 = args[2][15 * steps + ((cycle - 0) & mask)];
-          assert(x535 != Fp::invalid());
-          // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
-          auto x536 = args[2][16 * steps + ((cycle - 0) & mask)];
-          assert(x536 != Fp::invalid());
-          // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[1](Reg)(zirgen/circuit/recursion/wom.cpp:54)
-          auto x537 = args[2][17 * steps + ((cycle - 0) & mask)];
-          assert(x537 != Fp::invalid());
-          // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[2](Reg)(zirgen/circuit/recursion/wom.cpp:54)
-          auto x538 = args[2][18 * steps + ((cycle - 0) & mask)];
-          assert(x538 != Fp::invalid());
-          // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
-          auto x539 = args[2][19 * steps + ((cycle - 0) & mask)];
-          assert(x539 != Fp::invalid());
-          extern_womWrite(ctx, cycle, "", {x535, x536, x537, x538, x539});
-        }
+      }
+      // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[0](recursion::MicroOp)/extra(Reg)(compiler/edsl/component.h:164)
+      auto x532 = args[2][101 * steps + ((cycle - 0) & mask)];
+      assert(x532 != Fp::invalid());
+      // zirgen/circuit/recursion/micro.cpp:75
+      auto x533 = x532 * x530;
+      // zirgen/circuit/recursion/micro.cpp:75
+      auto x534 = x310 - x533;
+      // zirgen/circuit/recursion/wom.cpp:61
+      {
+        auto& reg = args[2][16 * steps + cycle];
+        assert(reg == Fp::invalid() || reg == x534);
+        reg = x534;
+      }
+      // zirgen/circuit/recursion/wom.cpp:61
+      {
+        auto& reg = args[2][17 * steps + cycle];
+        assert(reg == Fp::invalid() || reg == x311);
+        reg = x311;
+      }
+      // zirgen/circuit/recursion/wom.cpp:61
+      {
+        auto& reg = args[2][18 * steps + cycle];
+        assert(reg == Fp::invalid() || reg == x311);
+        reg = x311;
+      }
+      // zirgen/circuit/recursion/wom.cpp:61
+      {
+        auto& reg = args[2][19 * steps + cycle];
+        assert(reg == Fp::invalid() || reg == x311);
+        reg = x311;
+      }
+      {
+        // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/addr(Reg)(zirgen/circuit/recursion/wom.cpp:32)
+        auto x535 = args[2][15 * steps + ((cycle - 0) & mask)];
+        assert(x535 != Fp::invalid());
+        // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
+        auto x536 = args[2][16 * steps + ((cycle - 0) & mask)];
+        assert(x536 != Fp::invalid());
+        // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[1](Reg)(zirgen/circuit/recursion/wom.cpp:54)
+        auto x537 = args[2][17 * steps + ((cycle - 0) & mask)];
+        assert(x537 != Fp::invalid());
+        // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[2](Reg)(zirgen/circuit/recursion/wom.cpp:54)
+        auto x538 = args[2][18 * steps + ((cycle - 0) & mask)];
+        assert(x538 != Fp::invalid());
+        // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
+        auto x539 = args[2][19 * steps + ((cycle - 0) & mask)];
+        assert(x539 != Fp::invalid());
+        extern_womWrite(ctx, cycle, "", {x535, x536, x537, x538, x539});
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x540 = args[2][16 * steps + ((cycle - 0) & mask)];
@@ -1847,7 +1817,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     }
     if (x341 != 0) {
       {
-        auto [x547, x548, x549, x550] = extern_womRead(ctx, cycle, "", {x347});
+        auto [x547, x548, x549, x550] = extern_womRead(ctx, cycle, "", {x346});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][6 * steps + cycle];
@@ -1873,11 +1843,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x550;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][5 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x347);
-        reg = x347;
+        assert(reg == Fp::invalid() || reg == x346);
+        reg = x346;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x551 = args[2][6 * steps + ((cycle - 0) & mask)];
@@ -1892,7 +1862,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       auto x554 = args[2][9 * steps + ((cycle - 0) & mask)];
       assert(x554 != Fp::invalid());
       {
-        auto [x555, x556, x557, x558] = extern_womRead(ctx, cycle, "", {x349});
+        auto [x555, x556, x557, x558] = extern_womRead(ctx, cycle, "", {x348});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][11 * steps + cycle];
@@ -1918,11 +1888,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x558;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][10 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x349);
-        reg = x349;
+        assert(reg == Fp::invalid() || reg == x348);
+        reg = x348;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x559 = args[2][11 * steps + ((cycle - 0) & mask)];
@@ -1936,20 +1906,14 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x562 = args[2][14 * steps + ((cycle - 0) & mask)];
       assert(x562 != Fp::invalid());
-      // zirgen/circuit/recursion/micro.cpp:81
+      // zirgen/circuit/recursion/micro.cpp:86
       auto x563 = x551 - x559;
-      // zirgen/circuit/recursion/micro.cpp:81
+      // zirgen/circuit/recursion/micro.cpp:86
       auto x564 = x552 - x560;
-      // zirgen/circuit/recursion/micro.cpp:81
+      // zirgen/circuit/recursion/micro.cpp:86
       auto x565 = x553 - x561;
-      // zirgen/circuit/recursion/micro.cpp:81
+      // zirgen/circuit/recursion/micro.cpp:86
       auto x566 = x554 - x562;
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][15 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x314);
-        reg = x314;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][16 * steps + cycle];
@@ -1995,7 +1959,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       extern_log(ctx, cycle, "%u> EQ: %e == %e", {x314, x551, x552, x553, x554, x559, x560, x561, x562});
     }
     if (x342 != 0) {
-      extern_log(ctx, cycle, "%u> READ_IOP_HEADER: %u %u", {x314, x347, x349});
+      extern_log(ctx, cycle, "%u> READ_IOP_HEADER: %u %u", {x314, x346, x348});
       // zirgen/circuit/recursion/wom.cpp:22
       {
         auto& reg = args[2][5 * steps + cycle];
@@ -2056,12 +2020,6 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         assert(reg == Fp::invalid() || reg == x311);
         reg = x311;
       }
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][15 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x314);
-        reg = x314;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][16 * steps + cycle];
@@ -2105,7 +2063,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         extern_womWrite(ctx, cycle, "", {x572, x573, x574, x575, x576});
       }
       {
-        extern_readIOPHeader(ctx, cycle, "", {x347, x349});
+        extern_readIOPHeader(ctx, cycle, "", {x346, x348});
       }
     }
     if (x343 != 0) {
@@ -2170,13 +2128,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         reg = x311;
       }
       {
-        auto [x577, x578, x579, x580] = extern_readIOPBody(ctx, cycle, "", {x347, x349, x348});
-        // zirgen/circuit/recursion/wom.cpp:97
-        {
-          auto& reg = args[2][15 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x314);
-          reg = x314;
-        }
+        auto [x577, x578, x579, x580] = extern_readIOPBody(ctx, cycle, "", {x346, x348, x347});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][16 * steps + cycle];
@@ -2232,12 +2184,12 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x589 = args[2][19 * steps + ((cycle - 0) & mask)];
       assert(x589 != Fp::invalid());
-      extern_log(ctx, cycle, "%u> READ_IOP_BODY: %u %u -> %e", {x314, x347, x349, x586, x587, x588, x589});
+      extern_log(ctx, cycle, "%u> READ_IOP_BODY: %u %u -> %e", {x314, x346, x348, x586, x587, x588, x589});
     }
     if (x344 != 0) {
-      extern_log(ctx, cycle, "%u> MIX_RNG: %u, %u, %u", {x314, x347, x349, x348});
+      extern_log(ctx, cycle, "%u> MIX_RNG: %u, %u, %u", {x314, x346, x348, x347});
       {
-        auto [x590, x591, x592, x593] = extern_womRead(ctx, cycle, "", {x347});
+        auto [x590, x591, x592, x593] = extern_womRead(ctx, cycle, "", {x346});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][6 * steps + cycle];
@@ -2263,14 +2215,14 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x593;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][5 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x347);
-        reg = x347;
+        assert(reg == Fp::invalid() || reg == x346);
+        reg = x346;
       }
       {
-        auto [x594, x595, x596, x597] = extern_womRead(ctx, cycle, "", {x349});
+        auto [x594, x595, x596, x597] = extern_womRead(ctx, cycle, "", {x348});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][11 * steps + cycle];
@@ -2296,11 +2248,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x597;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][10 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x349);
-        reg = x349;
+        assert(reg == Fp::invalid() || reg == x348);
+        reg = x348;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x598 = args[2][6 * steps + ((cycle - 0) & mask)];
@@ -2315,40 +2267,34 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       auto x601 = args[2][12 * steps + ((cycle - 0) & mask)];
       assert(x601 != Fp::invalid());
       extern_log(ctx, cycle, "  in0=[%x %x], in1=[%x %x]", {x598, x599, x600, x601});
-      // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[2](recursion::MicroOp)/extra(Reg)(zirgen/circuit/recursion/micro.cpp:117)
+      // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[2](recursion::MicroOp)/extra(Reg)(zirgen/circuit/recursion/micro.cpp:122)
       auto x602 = args[2][125 * steps + ((cycle - 1) & mask)];
       if (x602 == Fp::invalid()) x602 = 0;
-      // zirgen/circuit/recursion/micro.cpp:117
-      auto x603 = x348 * x602;
+      // zirgen/circuit/recursion/micro.cpp:122
+      auto x603 = x347 * x602;
       extern_log(ctx, cycle, "  prev_val = %u", {x603});
-      // zirgen/circuit/recursion/micro.cpp:119
+      // zirgen/circuit/recursion/micro.cpp:124
       auto x604 = x603 * x298;
-      // zirgen/circuit/recursion/micro.cpp:119
+      // zirgen/circuit/recursion/micro.cpp:124
       auto x605 = x604 + x599;
-      // zirgen/circuit/recursion/micro.cpp:120
+      // zirgen/circuit/recursion/micro.cpp:125
       auto x606 = x605 * x298;
-      // zirgen/circuit/recursion/micro.cpp:120
+      // zirgen/circuit/recursion/micro.cpp:125
       auto x607 = x606 + x598;
-      // zirgen/circuit/recursion/micro.cpp:121
+      // zirgen/circuit/recursion/micro.cpp:126
       auto x608 = x607 * x298;
-      // zirgen/circuit/recursion/micro.cpp:121
+      // zirgen/circuit/recursion/micro.cpp:126
       auto x609 = x608 + x601;
-      // zirgen/circuit/recursion/micro.cpp:122
+      // zirgen/circuit/recursion/micro.cpp:127
       auto x610 = x609 * x298;
-      // zirgen/circuit/recursion/micro.cpp:122
+      // zirgen/circuit/recursion/micro.cpp:127
       auto x611 = x610 + x600;
       extern_log(ctx, cycle, "  val = %u", {x611});
-      // zirgen/circuit/recursion/micro.cpp:124
+      // zirgen/circuit/recursion/micro.cpp:129
       {
         auto& reg = args[2][101 * steps + cycle];
         assert(reg == Fp::invalid() || reg == x611);
         reg = x611;
-      }
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][15 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x314);
-        reg = x314;
       }
       // zirgen/circuit/recursion/wom.cpp:61
       {
@@ -2395,7 +2341,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     }
     if (x345 != 0) {
       {
-        auto [x617, x618, x619, x620] = extern_womRead(ctx, cycle, "", {x347});
+        auto [x617, x618, x619, x620] = extern_womRead(ctx, cycle, "", {x346});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][6 * steps + cycle];
@@ -2421,19 +2367,19 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x620;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][5 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x347);
-        reg = x347;
+        assert(reg == Fp::invalid() || reg == x346);
+        reg = x346;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x621 = args[2][6 * steps + ((cycle - 0) & mask)];
       assert(x621 != Fp::invalid());
-      // zirgen/circuit/recursion/micro.cpp:129
-      auto x622 = x348 * x621;
-      // zirgen/circuit/recursion/micro.cpp:129
-      auto x623 = x349 + x622;
+      // zirgen/circuit/recursion/micro.cpp:134
+      auto x622 = x347 * x621;
+      // zirgen/circuit/recursion/micro.cpp:134
+      auto x623 = x348 + x622;
       {
         auto [x624, x625, x626, x627] = extern_womRead(ctx, cycle, "", {x623});
         // zirgen/circuit/recursion/wom.cpp:61
@@ -2461,7 +2407,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x627;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][10 * steps + cycle];
         assert(reg == Fp::invalid() || reg == x623);
@@ -2479,12 +2425,6 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x631 = args[2][14 * steps + ((cycle - 0) & mask)];
       assert(x631 != Fp::invalid());
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][15 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x314);
-        reg = x314;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][16 * steps + cycle];
@@ -2527,12 +2467,12 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         assert(x636 != Fp::invalid());
         extern_womWrite(ctx, cycle, "", {x632, x633, x634, x635, x636});
       }
-      extern_log(ctx, cycle, "%u> SELECT, idx = %u, start = %u, step = %u, idx = %u, writing %e to %u", {x314, x347, x349, x348, x621, x628, x629, x630, x631, x314});
+      extern_log(ctx, cycle, "%u> SELECT, idx = %u, start = %u, step = %u, idx = %u, writing %e to %u", {x314, x346, x348, x347, x621, x628, x629, x630, x631, x314});
     }
     if (x336 != 0) {
-      extern_log(ctx, cycle, "%u> EXTRACT: %e", {x314, x347, x349, x348, x311});
+      extern_log(ctx, cycle, "%u> EXTRACT: %e", {x314, x346, x348, x347, x311});
       {
-        auto [x637, x638, x639, x640] = extern_womRead(ctx, cycle, "", {x347});
+        auto [x637, x638, x639, x640] = extern_womRead(ctx, cycle, "", {x346});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][6 * steps + cycle];
@@ -2558,11 +2498,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x640;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][5 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x347);
-        reg = x347;
+        assert(reg == Fp::invalid() || reg == x346);
+        reg = x346;
       }
       // zirgen/circuit/recursion/wom.cpp:22
       {
@@ -2594,10 +2534,10 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         assert(reg == Fp::invalid() || reg == x311);
         reg = x311;
       }
-      // zirgen/circuit/recursion/micro.cpp:144
-      auto x641 = x349 * x348;
-      // zirgen/circuit/recursion/micro.cpp:145
-      auto x642 = x310 - x348;
+      // zirgen/circuit/recursion/micro.cpp:149
+      auto x641 = x348 * x347;
+      // zirgen/circuit/recursion/micro.cpp:150
+      auto x642 = x310 - x347;
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x643 = args[2][6 * steps + ((cycle - 0) & mask)];
       assert(x643 != Fp::invalid());
@@ -2610,32 +2550,26 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x646 = args[2][9 * steps + ((cycle - 0) & mask)];
       assert(x646 != Fp::invalid());
-      // zirgen/circuit/recursion/micro.cpp:145
-      auto x647 = x349 * x642;
-      // zirgen/circuit/recursion/micro.cpp:144
+      // zirgen/circuit/recursion/micro.cpp:150
+      auto x647 = x348 * x642;
+      // zirgen/circuit/recursion/micro.cpp:149
       auto x648 = x641 * x646;
-      // zirgen/circuit/recursion/micro.cpp:146
-      auto x649 = x524 * x348;
-      // zirgen/circuit/recursion/micro.cpp:147
+      // zirgen/circuit/recursion/micro.cpp:151
+      auto x649 = x524 * x347;
+      // zirgen/circuit/recursion/micro.cpp:152
       auto x650 = x524 * x642;
-      // zirgen/circuit/recursion/micro.cpp:145
+      // zirgen/circuit/recursion/micro.cpp:150
       auto x651 = x647 * x645;
-      // zirgen/circuit/recursion/micro.cpp:146
+      // zirgen/circuit/recursion/micro.cpp:151
       auto x652 = x649 * x644;
-      // zirgen/circuit/recursion/micro.cpp:147
+      // zirgen/circuit/recursion/micro.cpp:152
       auto x653 = x650 * x643;
-      // zirgen/circuit/recursion/micro.cpp:144
+      // zirgen/circuit/recursion/micro.cpp:149
       auto x654 = x648 + x651;
-      // zirgen/circuit/recursion/micro.cpp:144
+      // zirgen/circuit/recursion/micro.cpp:149
       auto x655 = x654 + x652;
-      // zirgen/circuit/recursion/micro.cpp:144
+      // zirgen/circuit/recursion/micro.cpp:149
       auto x656 = x655 + x653;
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][15 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x314);
-        reg = x314;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][16 * steps + cycle];
@@ -2679,7 +2613,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         extern_womWrite(ctx, cycle, "", {x657, x658, x659, x660, x661});
       }
     }
-    // zirgen/circuit/recursion/micro.cpp:163
+    // zirgen/circuit/recursion/micro.cpp:168
     auto x662 = x314 + x310;
     // top(recursion::Top)/code(recursion::Code)/inst(Mux)/micro_ops(recursion::MicroInsts)/inst[1](recursion::MicroInst)/opcode(Reg)(compiler/edsl/component.h:164)
     auto x663 = args[0][12 * steps + ((cycle - 0) & mask)];
@@ -2824,20 +2758,26 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[1](recursion::MicroOp)/decode(OneHot)/extract(Reg)(compiler/edsl/edsl.h:129)
     auto x694 = args[2][112 * steps + ((cycle - 0) & mask)];
     assert(x694 != Fp::invalid());
-    // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[1](recursion::MicroOp)/decode(OneHot)/constop(Reg)(zirgen/circuit/recursion/micro.cpp:29)
-    auto x695 = args[2][102 * steps + ((cycle - 0) & mask)];
-    assert(x695 != Fp::invalid());
     // top(recursion::Top)/code(recursion::Code)/inst(Mux)/micro_ops(recursion::MicroInsts)/inst[1](recursion::MicroInst)/operand[0](Reg)(zirgen/circuit/recursion/micro.cpp:24)
-    auto x696 = args[0][13 * steps + ((cycle - 0) & mask)];
-    assert(x696 != Fp::invalid());
+    auto x695 = args[0][13 * steps + ((cycle - 0) & mask)];
+    assert(x695 != Fp::invalid());
     // top(recursion::Top)/code(recursion::Code)/inst(Mux)/micro_ops(recursion::MicroInsts)/inst[1](recursion::MicroInst)/operand[2](Reg)(zirgen/circuit/recursion/micro.cpp:26)
-    auto x697 = args[0][15 * steps + ((cycle - 0) & mask)];
-    assert(x697 != Fp::invalid());
+    auto x696 = args[0][15 * steps + ((cycle - 0) & mask)];
+    assert(x696 != Fp::invalid());
     // top(recursion::Top)/code(recursion::Code)/inst(Mux)/micro_ops(recursion::MicroInsts)/inst[1](recursion::MicroInst)/operand[1](Reg)(zirgen/circuit/recursion/micro.cpp:25)
-    auto x698 = args[0][14 * steps + ((cycle - 0) & mask)];
+    auto x697 = args[0][14 * steps + ((cycle - 0) & mask)];
+    assert(x697 != Fp::invalid());
+    // zirgen/circuit/recursion/wom.cpp:112
+    {
+      auto& reg = args[2][30 * steps + cycle];
+      assert(reg == Fp::invalid() || reg == x662);
+      reg = x662;
+    }
+    // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[1](recursion::MicroOp)/decode(OneHot)/constop(Reg)(zirgen/circuit/recursion/micro.cpp:35)
+    auto x698 = args[2][102 * steps + ((cycle - 0) & mask)];
     assert(x698 != Fp::invalid());
-    if (x695 != 0) {
-      extern_log(ctx, cycle, "%u> CONST: %e", {x662, x696, x698, x697, x311});
+    if (x698 != 0) {
+      extern_log(ctx, cycle, "%u> CONST: %e", {x662, x695, x697, x696, x311});
       // zirgen/circuit/recursion/wom.cpp:22
       {
         auto& reg = args[2][20 * steps + cycle];
@@ -2898,29 +2838,23 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         assert(reg == Fp::invalid() || reg == x311);
         reg = x311;
       }
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][30 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x662);
-        reg = x662;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][31 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x696);
-        reg = x696;
+        assert(reg == Fp::invalid() || reg == x695);
+        reg = x695;
       }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][32 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x698);
-        reg = x698;
+        assert(reg == Fp::invalid() || reg == x697);
+        reg = x697;
       }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][33 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x697);
-        reg = x697;
+        assert(reg == Fp::invalid() || reg == x696);
+        reg = x696;
       }
       // zirgen/circuit/recursion/wom.cpp:61
       {
@@ -2949,7 +2883,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     }
     if (x685 != 0) {
       {
-        auto [x704, x705, x706, x707] = extern_womRead(ctx, cycle, "", {x696});
+        auto [x704, x705, x706, x707] = extern_womRead(ctx, cycle, "", {x695});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][21 * steps + cycle];
@@ -2975,11 +2909,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x707;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][20 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x696);
-        reg = x696;
+        assert(reg == Fp::invalid() || reg == x695);
+        reg = x695;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x708 = args[2][21 * steps + ((cycle - 0) & mask)];
@@ -2994,7 +2928,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       auto x711 = args[2][24 * steps + ((cycle - 0) & mask)];
       assert(x711 != Fp::invalid());
       {
-        auto [x712, x713, x714, x715] = extern_womRead(ctx, cycle, "", {x698});
+        auto [x712, x713, x714, x715] = extern_womRead(ctx, cycle, "", {x697});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][26 * steps + cycle];
@@ -3020,11 +2954,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x715;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][25 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x698);
-        reg = x698;
+        assert(reg == Fp::invalid() || reg == x697);
+        reg = x697;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x716 = args[2][26 * steps + ((cycle - 0) & mask)];
@@ -3038,20 +2972,14 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x719 = args[2][29 * steps + ((cycle - 0) & mask)];
       assert(x719 != Fp::invalid());
-      // zirgen/circuit/recursion/micro.cpp:38
+      // zirgen/circuit/recursion/micro.cpp:44
       auto x720 = x708 + x716;
-      // zirgen/circuit/recursion/micro.cpp:38
+      // zirgen/circuit/recursion/micro.cpp:44
       auto x721 = x709 + x717;
-      // zirgen/circuit/recursion/micro.cpp:38
+      // zirgen/circuit/recursion/micro.cpp:44
       auto x722 = x710 + x718;
-      // zirgen/circuit/recursion/micro.cpp:38
+      // zirgen/circuit/recursion/micro.cpp:44
       auto x723 = x711 + x719;
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][30 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x662);
-        reg = x662;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][31 * steps + cycle];
@@ -3110,7 +3038,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     }
     if (x686 != 0) {
       {
-        auto [x733, x734, x735, x736] = extern_womRead(ctx, cycle, "", {x696});
+        auto [x733, x734, x735, x736] = extern_womRead(ctx, cycle, "", {x695});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][21 * steps + cycle];
@@ -3136,11 +3064,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x736;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][20 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x696);
-        reg = x696;
+        assert(reg == Fp::invalid() || reg == x695);
+        reg = x695;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x737 = args[2][21 * steps + ((cycle - 0) & mask)];
@@ -3155,7 +3083,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       auto x740 = args[2][24 * steps + ((cycle - 0) & mask)];
       assert(x740 != Fp::invalid());
       {
-        auto [x741, x742, x743, x744] = extern_womRead(ctx, cycle, "", {x698});
+        auto [x741, x742, x743, x744] = extern_womRead(ctx, cycle, "", {x697});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][26 * steps + cycle];
@@ -3181,11 +3109,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x744;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][25 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x698);
-        reg = x698;
+        assert(reg == Fp::invalid() || reg == x697);
+        reg = x697;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x745 = args[2][26 * steps + ((cycle - 0) & mask)];
@@ -3199,20 +3127,14 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x748 = args[2][29 * steps + ((cycle - 0) & mask)];
       assert(x748 != Fp::invalid());
-      // zirgen/circuit/recursion/micro.cpp:44
+      // zirgen/circuit/recursion/micro.cpp:50
       auto x749 = x737 - x745;
-      // zirgen/circuit/recursion/micro.cpp:44
+      // zirgen/circuit/recursion/micro.cpp:50
       auto x750 = x738 - x746;
-      // zirgen/circuit/recursion/micro.cpp:44
+      // zirgen/circuit/recursion/micro.cpp:50
       auto x751 = x739 - x747;
-      // zirgen/circuit/recursion/micro.cpp:44
+      // zirgen/circuit/recursion/micro.cpp:50
       auto x752 = x740 - x748;
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][30 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x662);
-        reg = x662;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][31 * steps + cycle];
@@ -3271,7 +3193,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     }
     if (x687 != 0) {
       {
-        auto [x762, x763, x764, x765] = extern_womRead(ctx, cycle, "", {x696});
+        auto [x762, x763, x764, x765] = extern_womRead(ctx, cycle, "", {x695});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][21 * steps + cycle];
@@ -3297,11 +3219,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x765;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][20 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x696);
-        reg = x696;
+        assert(reg == Fp::invalid() || reg == x695);
+        reg = x695;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x766 = args[2][21 * steps + ((cycle - 0) & mask)];
@@ -3316,7 +3238,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       auto x769 = args[2][24 * steps + ((cycle - 0) & mask)];
       assert(x769 != Fp::invalid());
       {
-        auto [x770, x771, x772, x773] = extern_womRead(ctx, cycle, "", {x698});
+        auto [x770, x771, x772, x773] = extern_womRead(ctx, cycle, "", {x697});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][26 * steps + cycle];
@@ -3342,11 +3264,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x773;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][25 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x698);
-        reg = x698;
+        assert(reg == Fp::invalid() || reg == x697);
+        reg = x697;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x774 = args[2][26 * steps + ((cycle - 0) & mask)];
@@ -3360,74 +3282,68 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x777 = args[2][29 * steps + ((cycle - 0) & mask)];
       assert(x777 != Fp::invalid());
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x778 = x766 * x774;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x779 = x766 * x775;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x780 = x766 * x776;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x781 = x766 * x777;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x782 = x767 * x777;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x783 = x768 * x777;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x784 = x769 * x777;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x785 = x767 * x774;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x786 = x767 * x775;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x787 = x767 * x776;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x788 = x768 * x774;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x789 = x768 * x775;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x790 = x768 * x776;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x791 = x769 * x774;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x792 = x769 * x775;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x793 = x769 * x776;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x794 = x784 * x299;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x795 = x779 + x785;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x796 = x780 + x786;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x797 = x781 + x787;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x798 = x782 + x790;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x799 = x783 + x793;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x800 = x799 * x299;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x801 = x796 + x788;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x802 = x797 + x789;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x803 = x798 + x792;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x804 = x801 + x794;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x805 = x802 + x791;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x806 = x795 + x800;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x807 = x803 * x299;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x808 = x778 + x807;
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][30 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x662);
-        reg = x662;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][31 * steps + cycle];
@@ -3484,11 +3400,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       assert(x817 != Fp::invalid());
       extern_log(ctx, cycle, "%u> MUL: %e * %e -> %e", {x662, x766, x767, x768, x769, x774, x775, x776, x777, x814, x815, x816, x817});
     }
-    // zirgen/circuit/recursion/micro.cpp:53
-    auto x818 = x688 * x698;
+    // zirgen/circuit/recursion/micro.cpp:59
+    auto x818 = x688 * x697;
     if (x818 != 0) {
       {
-        auto [x819, x820, x821, x822] = extern_womRead(ctx, cycle, "", {x696});
+        auto [x819, x820, x821, x822] = extern_womRead(ctx, cycle, "", {x695});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][21 * steps + cycle];
@@ -3514,11 +3430,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x822;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][20 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x696);
-        reg = x696;
+        assert(reg == Fp::invalid() || reg == x695);
+        reg = x695;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x823 = args[2][21 * steps + ((cycle - 0) & mask)];
@@ -3563,86 +3479,80 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         reg = x311;
       }
       {
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x827 = x825 + x825;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x828 = x826 + x826;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x829 = x823 * x827;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x830 = x823 * x823;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x831 = x824 * x828;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x832 = x825 * x300;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x833 = x826 * x300;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x834 = x826 * x826;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x835 = x824 * x824;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x836 = x825 * x825;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x837 = x834 * x300;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x838 = -x823;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x839 = -x824;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x840 = x829 - x835;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x841 = x831 - x836;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x842 = x840 + x837;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x843 = x842 * x300;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x844 = x843 * x842;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x845 = x841 * x300;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x846 = x830 + x845;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x847 = x846 * x846;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x848 = x847 + x844;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x849 = inv(x848);
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x850 = x846 * x849;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x851 = x842 * x849;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x852 = x823 * x850;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x853 = x824 * x851;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x854 = x838 * x851;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x855 = x839 * x850;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x856 = x825 * x850;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x857 = x826 * x850;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x858 = x832 * x851;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x859 = x833 * x851;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x860 = x853 - x857;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x861 = x855 - x859;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x862 = x852 + x858;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x863 = x854 + x856;
-        // zirgen/circuit/recursion/wom.cpp:97
-        {
-          auto& reg = args[2][30 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x662);
-          reg = x662;
-        }
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][31 * steps + cycle];
@@ -3700,13 +3610,13 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       assert(x872 != Fp::invalid());
       extern_log(ctx, cycle, "INV: %e -> %e", {x823, x824, x825, x826, x869, x870, x871, x872});
     }
-    // zirgen/circuit/recursion/micro.cpp:60
-    auto x873 = x310 - x698;
-    // zirgen/circuit/recursion/micro.cpp:60
+    // zirgen/circuit/recursion/micro.cpp:66
+    auto x873 = x310 - x697;
+    // zirgen/circuit/recursion/micro.cpp:66
     auto x874 = x688 * x873;
     if (x874 != 0) {
       {
-        auto [x875, x876, x877, x878] = extern_womRead(ctx, cycle, "", {x696});
+        auto [x875, x876, x877, x878] = extern_womRead(ctx, cycle, "", {x695});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][21 * steps + cycle];
@@ -3732,11 +3642,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x878;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][20 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x696);
-        reg = x696;
+        assert(reg == Fp::invalid() || reg == x695);
+        reg = x695;
       }
       // zirgen/circuit/recursion/wom.cpp:22
       {
@@ -3772,69 +3682,63 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       auto x879 = args[2][21 * steps + ((cycle - 0) & mask)];
       assert(x879 != Fp::invalid());
       {
-        // zirgen/circuit/recursion/micro.cpp:65
+        // zirgen/circuit/recursion/micro.cpp:71
         auto x880 = inv(x879);
-        // zirgen/circuit/recursion/micro.cpp:65
+        // zirgen/circuit/recursion/micro.cpp:71
         {
           auto& reg = args[2][113 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x880);
           reg = x880;
         }
-        // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[1](recursion::MicroOp)/extra(Reg)(compiler/edsl/edsl.h:129)
-        auto x881 = args[2][113 * steps + ((cycle - 0) & mask)];
-        assert(x881 != Fp::invalid());
-        // zirgen/circuit/recursion/micro.cpp:66
-        auto x882 = x881 * x879;
-        // zirgen/circuit/recursion/micro.cpp:66
-        auto x883 = x310 - x882;
-        // zirgen/circuit/recursion/wom.cpp:97
-        {
-          auto& reg = args[2][30 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x662);
-          reg = x662;
-        }
-        // zirgen/circuit/recursion/wom.cpp:61
-        {
-          auto& reg = args[2][31 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x883);
-          reg = x883;
-        }
-        // zirgen/circuit/recursion/wom.cpp:61
-        {
-          auto& reg = args[2][32 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x311);
-          reg = x311;
-        }
-        // zirgen/circuit/recursion/wom.cpp:61
-        {
-          auto& reg = args[2][33 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x311);
-          reg = x311;
-        }
-        // zirgen/circuit/recursion/wom.cpp:61
-        {
-          auto& reg = args[2][34 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x311);
-          reg = x311;
-        }
-        {
-          // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/addr(Reg)(zirgen/circuit/recursion/wom.cpp:32)
-          auto x884 = args[2][30 * steps + ((cycle - 0) & mask)];
-          assert(x884 != Fp::invalid());
-          // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
-          auto x885 = args[2][31 * steps + ((cycle - 0) & mask)];
-          assert(x885 != Fp::invalid());
-          // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[1](Reg)(zirgen/circuit/recursion/wom.cpp:54)
-          auto x886 = args[2][32 * steps + ((cycle - 0) & mask)];
-          assert(x886 != Fp::invalid());
-          // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[2](Reg)(zirgen/circuit/recursion/wom.cpp:54)
-          auto x887 = args[2][33 * steps + ((cycle - 0) & mask)];
-          assert(x887 != Fp::invalid());
-          // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
-          auto x888 = args[2][34 * steps + ((cycle - 0) & mask)];
-          assert(x888 != Fp::invalid());
-          extern_womWrite(ctx, cycle, "", {x884, x885, x886, x887, x888});
-        }
+      }
+      // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[1](recursion::MicroOp)/extra(Reg)(compiler/edsl/component.h:164)
+      auto x881 = args[2][113 * steps + ((cycle - 0) & mask)];
+      assert(x881 != Fp::invalid());
+      // zirgen/circuit/recursion/micro.cpp:75
+      auto x882 = x881 * x879;
+      // zirgen/circuit/recursion/micro.cpp:75
+      auto x883 = x310 - x882;
+      // zirgen/circuit/recursion/wom.cpp:61
+      {
+        auto& reg = args[2][31 * steps + cycle];
+        assert(reg == Fp::invalid() || reg == x883);
+        reg = x883;
+      }
+      // zirgen/circuit/recursion/wom.cpp:61
+      {
+        auto& reg = args[2][32 * steps + cycle];
+        assert(reg == Fp::invalid() || reg == x311);
+        reg = x311;
+      }
+      // zirgen/circuit/recursion/wom.cpp:61
+      {
+        auto& reg = args[2][33 * steps + cycle];
+        assert(reg == Fp::invalid() || reg == x311);
+        reg = x311;
+      }
+      // zirgen/circuit/recursion/wom.cpp:61
+      {
+        auto& reg = args[2][34 * steps + cycle];
+        assert(reg == Fp::invalid() || reg == x311);
+        reg = x311;
+      }
+      {
+        // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/addr(Reg)(zirgen/circuit/recursion/wom.cpp:32)
+        auto x884 = args[2][30 * steps + ((cycle - 0) & mask)];
+        assert(x884 != Fp::invalid());
+        // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
+        auto x885 = args[2][31 * steps + ((cycle - 0) & mask)];
+        assert(x885 != Fp::invalid());
+        // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[1](Reg)(zirgen/circuit/recursion/wom.cpp:54)
+        auto x886 = args[2][32 * steps + ((cycle - 0) & mask)];
+        assert(x886 != Fp::invalid());
+        // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[2](Reg)(zirgen/circuit/recursion/wom.cpp:54)
+        auto x887 = args[2][33 * steps + ((cycle - 0) & mask)];
+        assert(x887 != Fp::invalid());
+        // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
+        auto x888 = args[2][34 * steps + ((cycle - 0) & mask)];
+        assert(x888 != Fp::invalid());
+        extern_womWrite(ctx, cycle, "", {x884, x885, x886, x887, x888});
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x889 = args[2][31 * steps + ((cycle - 0) & mask)];
@@ -3861,7 +3765,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     }
     if (x689 != 0) {
       {
-        auto [x896, x897, x898, x899] = extern_womRead(ctx, cycle, "", {x696});
+        auto [x896, x897, x898, x899] = extern_womRead(ctx, cycle, "", {x695});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][21 * steps + cycle];
@@ -3887,11 +3791,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x899;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][20 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x696);
-        reg = x696;
+        assert(reg == Fp::invalid() || reg == x695);
+        reg = x695;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x900 = args[2][21 * steps + ((cycle - 0) & mask)];
@@ -3906,7 +3810,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       auto x903 = args[2][24 * steps + ((cycle - 0) & mask)];
       assert(x903 != Fp::invalid());
       {
-        auto [x904, x905, x906, x907] = extern_womRead(ctx, cycle, "", {x698});
+        auto [x904, x905, x906, x907] = extern_womRead(ctx, cycle, "", {x697});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][26 * steps + cycle];
@@ -3932,11 +3836,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x907;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][25 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x698);
-        reg = x698;
+        assert(reg == Fp::invalid() || reg == x697);
+        reg = x697;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x908 = args[2][26 * steps + ((cycle - 0) & mask)];
@@ -3950,20 +3854,14 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x911 = args[2][29 * steps + ((cycle - 0) & mask)];
       assert(x911 != Fp::invalid());
-      // zirgen/circuit/recursion/micro.cpp:81
+      // zirgen/circuit/recursion/micro.cpp:86
       auto x912 = x900 - x908;
-      // zirgen/circuit/recursion/micro.cpp:81
+      // zirgen/circuit/recursion/micro.cpp:86
       auto x913 = x901 - x909;
-      // zirgen/circuit/recursion/micro.cpp:81
+      // zirgen/circuit/recursion/micro.cpp:86
       auto x914 = x902 - x910;
-      // zirgen/circuit/recursion/micro.cpp:81
+      // zirgen/circuit/recursion/micro.cpp:86
       auto x915 = x903 - x911;
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][30 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x662);
-        reg = x662;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][31 * steps + cycle];
@@ -4009,7 +3907,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       extern_log(ctx, cycle, "%u> EQ: %e == %e", {x662, x900, x901, x902, x903, x908, x909, x910, x911});
     }
     if (x690 != 0) {
-      extern_log(ctx, cycle, "%u> READ_IOP_HEADER: %u %u", {x662, x696, x698});
+      extern_log(ctx, cycle, "%u> READ_IOP_HEADER: %u %u", {x662, x695, x697});
       // zirgen/circuit/recursion/wom.cpp:22
       {
         auto& reg = args[2][20 * steps + cycle];
@@ -4070,12 +3968,6 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         assert(reg == Fp::invalid() || reg == x311);
         reg = x311;
       }
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][30 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x662);
-        reg = x662;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][31 * steps + cycle];
@@ -4119,7 +4011,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         extern_womWrite(ctx, cycle, "", {x921, x922, x923, x924, x925});
       }
       {
-        extern_readIOPHeader(ctx, cycle, "", {x696, x698});
+        extern_readIOPHeader(ctx, cycle, "", {x695, x697});
       }
     }
     if (x691 != 0) {
@@ -4184,13 +4076,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         reg = x311;
       }
       {
-        auto [x926, x927, x928, x929] = extern_readIOPBody(ctx, cycle, "", {x696, x698, x697});
-        // zirgen/circuit/recursion/wom.cpp:97
-        {
-          auto& reg = args[2][30 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x662);
-          reg = x662;
-        }
+        auto [x926, x927, x928, x929] = extern_readIOPBody(ctx, cycle, "", {x695, x697, x696});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][31 * steps + cycle];
@@ -4246,12 +4132,12 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x938 = args[2][34 * steps + ((cycle - 0) & mask)];
       assert(x938 != Fp::invalid());
-      extern_log(ctx, cycle, "%u> READ_IOP_BODY: %u %u -> %e", {x662, x696, x698, x935, x936, x937, x938});
+      extern_log(ctx, cycle, "%u> READ_IOP_BODY: %u %u -> %e", {x662, x695, x697, x935, x936, x937, x938});
     }
     if (x692 != 0) {
-      extern_log(ctx, cycle, "%u> MIX_RNG: %u, %u, %u", {x662, x696, x698, x697});
+      extern_log(ctx, cycle, "%u> MIX_RNG: %u, %u, %u", {x662, x695, x697, x696});
       {
-        auto [x939, x940, x941, x942] = extern_womRead(ctx, cycle, "", {x696});
+        auto [x939, x940, x941, x942] = extern_womRead(ctx, cycle, "", {x695});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][21 * steps + cycle];
@@ -4277,14 +4163,14 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x942;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][20 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x696);
-        reg = x696;
+        assert(reg == Fp::invalid() || reg == x695);
+        reg = x695;
       }
       {
-        auto [x943, x944, x945, x946] = extern_womRead(ctx, cycle, "", {x698});
+        auto [x943, x944, x945, x946] = extern_womRead(ctx, cycle, "", {x697});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][26 * steps + cycle];
@@ -4310,11 +4196,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x946;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][25 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x698);
-        reg = x698;
+        assert(reg == Fp::invalid() || reg == x697);
+        reg = x697;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x947 = args[2][21 * steps + ((cycle - 0) & mask)];
@@ -4329,40 +4215,34 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       auto x950 = args[2][27 * steps + ((cycle - 0) & mask)];
       assert(x950 != Fp::invalid());
       extern_log(ctx, cycle, "  in0=[%x %x], in1=[%x %x]", {x947, x948, x949, x950});
-      // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[0](recursion::MicroOp)/extra(Reg)(zirgen/circuit/recursion/micro.cpp:117)
+      // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[0](recursion::MicroOp)/extra(Reg)(zirgen/circuit/recursion/micro.cpp:122)
       auto x951 = args[2][101 * steps + ((cycle - 0) & mask)];
       if (x951 == Fp::invalid()) x951 = 0;
-      // zirgen/circuit/recursion/micro.cpp:117
-      auto x952 = x697 * x951;
+      // zirgen/circuit/recursion/micro.cpp:122
+      auto x952 = x696 * x951;
       extern_log(ctx, cycle, "  prev_val = %u", {x952});
-      // zirgen/circuit/recursion/micro.cpp:119
+      // zirgen/circuit/recursion/micro.cpp:124
       auto x953 = x952 * x298;
-      // zirgen/circuit/recursion/micro.cpp:119
+      // zirgen/circuit/recursion/micro.cpp:124
       auto x954 = x953 + x948;
-      // zirgen/circuit/recursion/micro.cpp:120
+      // zirgen/circuit/recursion/micro.cpp:125
       auto x955 = x954 * x298;
-      // zirgen/circuit/recursion/micro.cpp:120
+      // zirgen/circuit/recursion/micro.cpp:125
       auto x956 = x955 + x947;
-      // zirgen/circuit/recursion/micro.cpp:121
+      // zirgen/circuit/recursion/micro.cpp:126
       auto x957 = x956 * x298;
-      // zirgen/circuit/recursion/micro.cpp:121
+      // zirgen/circuit/recursion/micro.cpp:126
       auto x958 = x957 + x950;
-      // zirgen/circuit/recursion/micro.cpp:122
+      // zirgen/circuit/recursion/micro.cpp:127
       auto x959 = x958 * x298;
-      // zirgen/circuit/recursion/micro.cpp:122
+      // zirgen/circuit/recursion/micro.cpp:127
       auto x960 = x959 + x949;
       extern_log(ctx, cycle, "  val = %u", {x960});
-      // zirgen/circuit/recursion/micro.cpp:124
+      // zirgen/circuit/recursion/micro.cpp:129
       {
         auto& reg = args[2][113 * steps + cycle];
         assert(reg == Fp::invalid() || reg == x960);
         reg = x960;
-      }
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][30 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x662);
-        reg = x662;
       }
       // zirgen/circuit/recursion/wom.cpp:61
       {
@@ -4409,7 +4289,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     }
     if (x693 != 0) {
       {
-        auto [x966, x967, x968, x969] = extern_womRead(ctx, cycle, "", {x696});
+        auto [x966, x967, x968, x969] = extern_womRead(ctx, cycle, "", {x695});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][21 * steps + cycle];
@@ -4435,19 +4315,19 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x969;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][20 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x696);
-        reg = x696;
+        assert(reg == Fp::invalid() || reg == x695);
+        reg = x695;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x970 = args[2][21 * steps + ((cycle - 0) & mask)];
       assert(x970 != Fp::invalid());
-      // zirgen/circuit/recursion/micro.cpp:129
-      auto x971 = x697 * x970;
-      // zirgen/circuit/recursion/micro.cpp:129
-      auto x972 = x698 + x971;
+      // zirgen/circuit/recursion/micro.cpp:134
+      auto x971 = x696 * x970;
+      // zirgen/circuit/recursion/micro.cpp:134
+      auto x972 = x697 + x971;
       {
         auto [x973, x974, x975, x976] = extern_womRead(ctx, cycle, "", {x972});
         // zirgen/circuit/recursion/wom.cpp:61
@@ -4475,7 +4355,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x976;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][25 * steps + cycle];
         assert(reg == Fp::invalid() || reg == x972);
@@ -4493,12 +4373,6 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x980 = args[2][29 * steps + ((cycle - 0) & mask)];
       assert(x980 != Fp::invalid());
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][30 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x662);
-        reg = x662;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][31 * steps + cycle];
@@ -4541,12 +4415,12 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         assert(x985 != Fp::invalid());
         extern_womWrite(ctx, cycle, "", {x981, x982, x983, x984, x985});
       }
-      extern_log(ctx, cycle, "%u> SELECT, idx = %u, start = %u, step = %u, idx = %u, writing %e to %u", {x662, x696, x698, x697, x970, x977, x978, x979, x980, x662});
+      extern_log(ctx, cycle, "%u> SELECT, idx = %u, start = %u, step = %u, idx = %u, writing %e to %u", {x662, x695, x697, x696, x970, x977, x978, x979, x980, x662});
     }
     if (x694 != 0) {
-      extern_log(ctx, cycle, "%u> EXTRACT: %e", {x662, x696, x698, x697, x311});
+      extern_log(ctx, cycle, "%u> EXTRACT: %e", {x662, x695, x697, x696, x311});
       {
-        auto [x986, x987, x988, x989] = extern_womRead(ctx, cycle, "", {x696});
+        auto [x986, x987, x988, x989] = extern_womRead(ctx, cycle, "", {x695});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][21 * steps + cycle];
@@ -4572,11 +4446,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x989;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][20 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x696);
-        reg = x696;
+        assert(reg == Fp::invalid() || reg == x695);
+        reg = x695;
       }
       // zirgen/circuit/recursion/wom.cpp:22
       {
@@ -4608,10 +4482,10 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         assert(reg == Fp::invalid() || reg == x311);
         reg = x311;
       }
-      // zirgen/circuit/recursion/micro.cpp:144
-      auto x990 = x698 * x697;
-      // zirgen/circuit/recursion/micro.cpp:145
-      auto x991 = x310 - x697;
+      // zirgen/circuit/recursion/micro.cpp:149
+      auto x990 = x697 * x696;
+      // zirgen/circuit/recursion/micro.cpp:150
+      auto x991 = x310 - x696;
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x992 = args[2][21 * steps + ((cycle - 0) & mask)];
       assert(x992 != Fp::invalid());
@@ -4624,32 +4498,26 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x995 = args[2][24 * steps + ((cycle - 0) & mask)];
       assert(x995 != Fp::invalid());
-      // zirgen/circuit/recursion/micro.cpp:145
-      auto x996 = x698 * x991;
-      // zirgen/circuit/recursion/micro.cpp:144
+      // zirgen/circuit/recursion/micro.cpp:150
+      auto x996 = x697 * x991;
+      // zirgen/circuit/recursion/micro.cpp:149
       auto x997 = x990 * x995;
-      // zirgen/circuit/recursion/micro.cpp:146
-      auto x998 = x873 * x697;
-      // zirgen/circuit/recursion/micro.cpp:147
+      // zirgen/circuit/recursion/micro.cpp:151
+      auto x998 = x873 * x696;
+      // zirgen/circuit/recursion/micro.cpp:152
       auto x999 = x873 * x991;
-      // zirgen/circuit/recursion/micro.cpp:145
+      // zirgen/circuit/recursion/micro.cpp:150
       auto x1000 = x996 * x994;
-      // zirgen/circuit/recursion/micro.cpp:146
+      // zirgen/circuit/recursion/micro.cpp:151
       auto x1001 = x998 * x993;
-      // zirgen/circuit/recursion/micro.cpp:147
+      // zirgen/circuit/recursion/micro.cpp:152
       auto x1002 = x999 * x992;
-      // zirgen/circuit/recursion/micro.cpp:144
+      // zirgen/circuit/recursion/micro.cpp:149
       auto x1003 = x997 + x1000;
-      // zirgen/circuit/recursion/micro.cpp:144
+      // zirgen/circuit/recursion/micro.cpp:149
       auto x1004 = x1003 + x1001;
-      // zirgen/circuit/recursion/micro.cpp:144
+      // zirgen/circuit/recursion/micro.cpp:149
       auto x1005 = x1004 + x1002;
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][30 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x662);
-        reg = x662;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][31 * steps + cycle];
@@ -4693,7 +4561,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         extern_womWrite(ctx, cycle, "", {x1006, x1007, x1008, x1009, x1010});
       }
     }
-    // zirgen/circuit/recursion/micro.cpp:163
+    // zirgen/circuit/recursion/micro.cpp:168
     auto x1011 = x314 + x309;
     // top(recursion::Top)/code(recursion::Code)/inst(Mux)/micro_ops(recursion::MicroInsts)/inst[2](recursion::MicroInst)/opcode(Reg)(compiler/edsl/component.h:164)
     auto x1012 = args[0][16 * steps + ((cycle - 0) & mask)];
@@ -4838,20 +4706,26 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[2](recursion::MicroOp)/decode(OneHot)/extract(Reg)(compiler/edsl/edsl.h:129)
     auto x1043 = args[2][124 * steps + ((cycle - 0) & mask)];
     assert(x1043 != Fp::invalid());
-    // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[2](recursion::MicroOp)/decode(OneHot)/constop(Reg)(zirgen/circuit/recursion/micro.cpp:29)
-    auto x1044 = args[2][114 * steps + ((cycle - 0) & mask)];
-    assert(x1044 != Fp::invalid());
     // top(recursion::Top)/code(recursion::Code)/inst(Mux)/micro_ops(recursion::MicroInsts)/inst[2](recursion::MicroInst)/operand[0](Reg)(zirgen/circuit/recursion/micro.cpp:24)
-    auto x1045 = args[0][17 * steps + ((cycle - 0) & mask)];
-    assert(x1045 != Fp::invalid());
+    auto x1044 = args[0][17 * steps + ((cycle - 0) & mask)];
+    assert(x1044 != Fp::invalid());
     // top(recursion::Top)/code(recursion::Code)/inst(Mux)/micro_ops(recursion::MicroInsts)/inst[2](recursion::MicroInst)/operand[2](Reg)(zirgen/circuit/recursion/micro.cpp:26)
-    auto x1046 = args[0][19 * steps + ((cycle - 0) & mask)];
-    assert(x1046 != Fp::invalid());
+    auto x1045 = args[0][19 * steps + ((cycle - 0) & mask)];
+    assert(x1045 != Fp::invalid());
     // top(recursion::Top)/code(recursion::Code)/inst(Mux)/micro_ops(recursion::MicroInsts)/inst[2](recursion::MicroInst)/operand[1](Reg)(zirgen/circuit/recursion/micro.cpp:25)
-    auto x1047 = args[0][18 * steps + ((cycle - 0) & mask)];
+    auto x1046 = args[0][18 * steps + ((cycle - 0) & mask)];
+    assert(x1046 != Fp::invalid());
+    // zirgen/circuit/recursion/wom.cpp:112
+    {
+      auto& reg = args[2][45 * steps + cycle];
+      assert(reg == Fp::invalid() || reg == x1011);
+      reg = x1011;
+    }
+    // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[2](recursion::MicroOp)/decode(OneHot)/constop(Reg)(zirgen/circuit/recursion/micro.cpp:35)
+    auto x1047 = args[2][114 * steps + ((cycle - 0) & mask)];
     assert(x1047 != Fp::invalid());
-    if (x1044 != 0) {
-      extern_log(ctx, cycle, "%u> CONST: %e", {x1011, x1045, x1047, x1046, x311});
+    if (x1047 != 0) {
+      extern_log(ctx, cycle, "%u> CONST: %e", {x1011, x1044, x1046, x1045, x311});
       // zirgen/circuit/recursion/wom.cpp:22
       {
         auto& reg = args[2][35 * steps + cycle];
@@ -4912,29 +4786,23 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         assert(reg == Fp::invalid() || reg == x311);
         reg = x311;
       }
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][45 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1011);
-        reg = x1011;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][46 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1045);
-        reg = x1045;
+        assert(reg == Fp::invalid() || reg == x1044);
+        reg = x1044;
       }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][47 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1047);
-        reg = x1047;
+        assert(reg == Fp::invalid() || reg == x1046);
+        reg = x1046;
       }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][48 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1046);
-        reg = x1046;
+        assert(reg == Fp::invalid() || reg == x1045);
+        reg = x1045;
       }
       // zirgen/circuit/recursion/wom.cpp:61
       {
@@ -4963,7 +4831,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     }
     if (x1034 != 0) {
       {
-        auto [x1053, x1054, x1055, x1056] = extern_womRead(ctx, cycle, "", {x1045});
+        auto [x1053, x1054, x1055, x1056] = extern_womRead(ctx, cycle, "", {x1044});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][36 * steps + cycle];
@@ -4989,11 +4857,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1056;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][35 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1045);
-        reg = x1045;
+        assert(reg == Fp::invalid() || reg == x1044);
+        reg = x1044;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1057 = args[2][36 * steps + ((cycle - 0) & mask)];
@@ -5008,7 +4876,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       auto x1060 = args[2][39 * steps + ((cycle - 0) & mask)];
       assert(x1060 != Fp::invalid());
       {
-        auto [x1061, x1062, x1063, x1064] = extern_womRead(ctx, cycle, "", {x1047});
+        auto [x1061, x1062, x1063, x1064] = extern_womRead(ctx, cycle, "", {x1046});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][41 * steps + cycle];
@@ -5034,11 +4902,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1064;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][40 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1047);
-        reg = x1047;
+        assert(reg == Fp::invalid() || reg == x1046);
+        reg = x1046;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1065 = args[2][41 * steps + ((cycle - 0) & mask)];
@@ -5052,20 +4920,14 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1068 = args[2][44 * steps + ((cycle - 0) & mask)];
       assert(x1068 != Fp::invalid());
-      // zirgen/circuit/recursion/micro.cpp:38
+      // zirgen/circuit/recursion/micro.cpp:44
       auto x1069 = x1057 + x1065;
-      // zirgen/circuit/recursion/micro.cpp:38
+      // zirgen/circuit/recursion/micro.cpp:44
       auto x1070 = x1058 + x1066;
-      // zirgen/circuit/recursion/micro.cpp:38
+      // zirgen/circuit/recursion/micro.cpp:44
       auto x1071 = x1059 + x1067;
-      // zirgen/circuit/recursion/micro.cpp:38
+      // zirgen/circuit/recursion/micro.cpp:44
       auto x1072 = x1060 + x1068;
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][45 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1011);
-        reg = x1011;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][46 * steps + cycle];
@@ -5124,7 +4986,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     }
     if (x1035 != 0) {
       {
-        auto [x1082, x1083, x1084, x1085] = extern_womRead(ctx, cycle, "", {x1045});
+        auto [x1082, x1083, x1084, x1085] = extern_womRead(ctx, cycle, "", {x1044});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][36 * steps + cycle];
@@ -5150,11 +5012,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1085;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][35 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1045);
-        reg = x1045;
+        assert(reg == Fp::invalid() || reg == x1044);
+        reg = x1044;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1086 = args[2][36 * steps + ((cycle - 0) & mask)];
@@ -5169,7 +5031,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       auto x1089 = args[2][39 * steps + ((cycle - 0) & mask)];
       assert(x1089 != Fp::invalid());
       {
-        auto [x1090, x1091, x1092, x1093] = extern_womRead(ctx, cycle, "", {x1047});
+        auto [x1090, x1091, x1092, x1093] = extern_womRead(ctx, cycle, "", {x1046});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][41 * steps + cycle];
@@ -5195,11 +5057,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1093;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][40 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1047);
-        reg = x1047;
+        assert(reg == Fp::invalid() || reg == x1046);
+        reg = x1046;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1094 = args[2][41 * steps + ((cycle - 0) & mask)];
@@ -5213,20 +5075,14 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1097 = args[2][44 * steps + ((cycle - 0) & mask)];
       assert(x1097 != Fp::invalid());
-      // zirgen/circuit/recursion/micro.cpp:44
+      // zirgen/circuit/recursion/micro.cpp:50
       auto x1098 = x1086 - x1094;
-      // zirgen/circuit/recursion/micro.cpp:44
+      // zirgen/circuit/recursion/micro.cpp:50
       auto x1099 = x1087 - x1095;
-      // zirgen/circuit/recursion/micro.cpp:44
+      // zirgen/circuit/recursion/micro.cpp:50
       auto x1100 = x1088 - x1096;
-      // zirgen/circuit/recursion/micro.cpp:44
+      // zirgen/circuit/recursion/micro.cpp:50
       auto x1101 = x1089 - x1097;
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][45 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1011);
-        reg = x1011;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][46 * steps + cycle];
@@ -5285,7 +5141,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     }
     if (x1036 != 0) {
       {
-        auto [x1111, x1112, x1113, x1114] = extern_womRead(ctx, cycle, "", {x1045});
+        auto [x1111, x1112, x1113, x1114] = extern_womRead(ctx, cycle, "", {x1044});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][36 * steps + cycle];
@@ -5311,11 +5167,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1114;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][35 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1045);
-        reg = x1045;
+        assert(reg == Fp::invalid() || reg == x1044);
+        reg = x1044;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1115 = args[2][36 * steps + ((cycle - 0) & mask)];
@@ -5330,7 +5186,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       auto x1118 = args[2][39 * steps + ((cycle - 0) & mask)];
       assert(x1118 != Fp::invalid());
       {
-        auto [x1119, x1120, x1121, x1122] = extern_womRead(ctx, cycle, "", {x1047});
+        auto [x1119, x1120, x1121, x1122] = extern_womRead(ctx, cycle, "", {x1046});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][41 * steps + cycle];
@@ -5356,11 +5212,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1122;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][40 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1047);
-        reg = x1047;
+        assert(reg == Fp::invalid() || reg == x1046);
+        reg = x1046;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1123 = args[2][41 * steps + ((cycle - 0) & mask)];
@@ -5374,74 +5230,68 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1126 = args[2][44 * steps + ((cycle - 0) & mask)];
       assert(x1126 != Fp::invalid());
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1127 = x1115 * x1123;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1128 = x1115 * x1124;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1129 = x1115 * x1125;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1130 = x1115 * x1126;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1131 = x1116 * x1126;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1132 = x1117 * x1126;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1133 = x1118 * x1126;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1134 = x1116 * x1123;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1135 = x1116 * x1124;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1136 = x1116 * x1125;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1137 = x1117 * x1123;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1138 = x1117 * x1124;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1139 = x1117 * x1125;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1140 = x1118 * x1123;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1141 = x1118 * x1124;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1142 = x1118 * x1125;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1143 = x1133 * x299;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1144 = x1128 + x1134;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1145 = x1129 + x1135;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1146 = x1130 + x1136;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1147 = x1131 + x1139;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1148 = x1132 + x1142;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1149 = x1148 * x299;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1150 = x1145 + x1137;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1151 = x1146 + x1138;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1152 = x1147 + x1141;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1153 = x1150 + x1143;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1154 = x1151 + x1140;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1155 = x1144 + x1149;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1156 = x1152 * x299;
-      // zirgen/circuit/recursion/micro.cpp:50
+      // zirgen/circuit/recursion/micro.cpp:56
       auto x1157 = x1127 + x1156;
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][45 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1011);
-        reg = x1011;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][46 * steps + cycle];
@@ -5498,11 +5348,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       assert(x1166 != Fp::invalid());
       extern_log(ctx, cycle, "%u> MUL: %e * %e -> %e", {x1011, x1115, x1116, x1117, x1118, x1123, x1124, x1125, x1126, x1163, x1164, x1165, x1166});
     }
-    // zirgen/circuit/recursion/micro.cpp:53
-    auto x1167 = x1037 * x1047;
+    // zirgen/circuit/recursion/micro.cpp:59
+    auto x1167 = x1037 * x1046;
     if (x1167 != 0) {
       {
-        auto [x1168, x1169, x1170, x1171] = extern_womRead(ctx, cycle, "", {x1045});
+        auto [x1168, x1169, x1170, x1171] = extern_womRead(ctx, cycle, "", {x1044});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][36 * steps + cycle];
@@ -5528,11 +5378,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1171;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][35 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1045);
-        reg = x1045;
+        assert(reg == Fp::invalid() || reg == x1044);
+        reg = x1044;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1172 = args[2][36 * steps + ((cycle - 0) & mask)];
@@ -5577,86 +5427,80 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         reg = x311;
       }
       {
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1176 = x1174 + x1174;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1177 = x1175 + x1175;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1178 = x1172 * x1176;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1179 = x1172 * x1172;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1180 = x1173 * x1177;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1181 = x1174 * x300;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1182 = x1175 * x300;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1183 = x1175 * x1175;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1184 = x1173 * x1173;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1185 = x1174 * x1174;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1186 = x1183 * x300;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1187 = -x1172;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1188 = -x1173;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1189 = x1178 - x1184;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1190 = x1180 - x1185;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1191 = x1189 + x1186;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1192 = x1191 * x300;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1193 = x1192 * x1191;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1194 = x1190 * x300;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1195 = x1179 + x1194;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1196 = x1195 * x1195;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1197 = x1196 + x1193;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1198 = inv(x1197);
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1199 = x1195 * x1198;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1200 = x1191 * x1198;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1201 = x1172 * x1199;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1202 = x1173 * x1200;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1203 = x1187 * x1200;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1204 = x1188 * x1199;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1205 = x1174 * x1199;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1206 = x1175 * x1199;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1207 = x1181 * x1200;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1208 = x1182 * x1200;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1209 = x1202 - x1206;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1210 = x1204 - x1208;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1211 = x1201 + x1207;
-        // zirgen/circuit/recursion/micro.cpp:56
+        // zirgen/circuit/recursion/micro.cpp:62
         auto x1212 = x1203 + x1205;
-        // zirgen/circuit/recursion/wom.cpp:97
-        {
-          auto& reg = args[2][45 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x1011);
-          reg = x1011;
-        }
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][46 * steps + cycle];
@@ -5714,13 +5558,13 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       assert(x1221 != Fp::invalid());
       extern_log(ctx, cycle, "INV: %e -> %e", {x1172, x1173, x1174, x1175, x1218, x1219, x1220, x1221});
     }
-    // zirgen/circuit/recursion/micro.cpp:60
-    auto x1222 = x310 - x1047;
-    // zirgen/circuit/recursion/micro.cpp:60
+    // zirgen/circuit/recursion/micro.cpp:66
+    auto x1222 = x310 - x1046;
+    // zirgen/circuit/recursion/micro.cpp:66
     auto x1223 = x1037 * x1222;
     if (x1223 != 0) {
       {
-        auto [x1224, x1225, x1226, x1227] = extern_womRead(ctx, cycle, "", {x1045});
+        auto [x1224, x1225, x1226, x1227] = extern_womRead(ctx, cycle, "", {x1044});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][36 * steps + cycle];
@@ -5746,11 +5590,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1227;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][35 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1045);
-        reg = x1045;
+        assert(reg == Fp::invalid() || reg == x1044);
+        reg = x1044;
       }
       // zirgen/circuit/recursion/wom.cpp:22
       {
@@ -5786,69 +5630,63 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       auto x1228 = args[2][36 * steps + ((cycle - 0) & mask)];
       assert(x1228 != Fp::invalid());
       {
-        // zirgen/circuit/recursion/micro.cpp:65
+        // zirgen/circuit/recursion/micro.cpp:71
         auto x1229 = inv(x1228);
-        // zirgen/circuit/recursion/micro.cpp:65
+        // zirgen/circuit/recursion/micro.cpp:71
         {
           auto& reg = args[2][125 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x1229);
           reg = x1229;
         }
-        // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[2](recursion::MicroOp)/extra(Reg)(compiler/edsl/edsl.h:129)
-        auto x1230 = args[2][125 * steps + ((cycle - 0) & mask)];
-        assert(x1230 != Fp::invalid());
-        // zirgen/circuit/recursion/micro.cpp:66
-        auto x1231 = x1230 * x1228;
-        // zirgen/circuit/recursion/micro.cpp:66
-        auto x1232 = x310 - x1231;
-        // zirgen/circuit/recursion/wom.cpp:97
-        {
-          auto& reg = args[2][45 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x1011);
-          reg = x1011;
-        }
-        // zirgen/circuit/recursion/wom.cpp:61
-        {
-          auto& reg = args[2][46 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x1232);
-          reg = x1232;
-        }
-        // zirgen/circuit/recursion/wom.cpp:61
-        {
-          auto& reg = args[2][47 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x311);
-          reg = x311;
-        }
-        // zirgen/circuit/recursion/wom.cpp:61
-        {
-          auto& reg = args[2][48 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x311);
-          reg = x311;
-        }
-        // zirgen/circuit/recursion/wom.cpp:61
-        {
-          auto& reg = args[2][49 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x311);
-          reg = x311;
-        }
-        {
-          // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/addr(Reg)(zirgen/circuit/recursion/wom.cpp:32)
-          auto x1233 = args[2][45 * steps + ((cycle - 0) & mask)];
-          assert(x1233 != Fp::invalid());
-          // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
-          auto x1234 = args[2][46 * steps + ((cycle - 0) & mask)];
-          assert(x1234 != Fp::invalid());
-          // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[1](Reg)(zirgen/circuit/recursion/wom.cpp:54)
-          auto x1235 = args[2][47 * steps + ((cycle - 0) & mask)];
-          assert(x1235 != Fp::invalid());
-          // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[2](Reg)(zirgen/circuit/recursion/wom.cpp:54)
-          auto x1236 = args[2][48 * steps + ((cycle - 0) & mask)];
-          assert(x1236 != Fp::invalid());
-          // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
-          auto x1237 = args[2][49 * steps + ((cycle - 0) & mask)];
-          assert(x1237 != Fp::invalid());
-          extern_womWrite(ctx, cycle, "", {x1233, x1234, x1235, x1236, x1237});
-        }
+      }
+      // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[2](recursion::MicroOp)/extra(Reg)(compiler/edsl/component.h:164)
+      auto x1230 = args[2][125 * steps + ((cycle - 0) & mask)];
+      assert(x1230 != Fp::invalid());
+      // zirgen/circuit/recursion/micro.cpp:75
+      auto x1231 = x1230 * x1228;
+      // zirgen/circuit/recursion/micro.cpp:75
+      auto x1232 = x310 - x1231;
+      // zirgen/circuit/recursion/wom.cpp:61
+      {
+        auto& reg = args[2][46 * steps + cycle];
+        assert(reg == Fp::invalid() || reg == x1232);
+        reg = x1232;
+      }
+      // zirgen/circuit/recursion/wom.cpp:61
+      {
+        auto& reg = args[2][47 * steps + cycle];
+        assert(reg == Fp::invalid() || reg == x311);
+        reg = x311;
+      }
+      // zirgen/circuit/recursion/wom.cpp:61
+      {
+        auto& reg = args[2][48 * steps + cycle];
+        assert(reg == Fp::invalid() || reg == x311);
+        reg = x311;
+      }
+      // zirgen/circuit/recursion/wom.cpp:61
+      {
+        auto& reg = args[2][49 * steps + cycle];
+        assert(reg == Fp::invalid() || reg == x311);
+        reg = x311;
+      }
+      {
+        // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/addr(Reg)(zirgen/circuit/recursion/wom.cpp:32)
+        auto x1233 = args[2][45 * steps + ((cycle - 0) & mask)];
+        assert(x1233 != Fp::invalid());
+        // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
+        auto x1234 = args[2][46 * steps + ((cycle - 0) & mask)];
+        assert(x1234 != Fp::invalid());
+        // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[1](Reg)(zirgen/circuit/recursion/wom.cpp:54)
+        auto x1235 = args[2][47 * steps + ((cycle - 0) & mask)];
+        assert(x1235 != Fp::invalid());
+        // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[2](Reg)(zirgen/circuit/recursion/wom.cpp:54)
+        auto x1236 = args[2][48 * steps + ((cycle - 0) & mask)];
+        assert(x1236 != Fp::invalid());
+        // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
+        auto x1237 = args[2][49 * steps + ((cycle - 0) & mask)];
+        assert(x1237 != Fp::invalid());
+        extern_womWrite(ctx, cycle, "", {x1233, x1234, x1235, x1236, x1237});
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1238 = args[2][46 * steps + ((cycle - 0) & mask)];
@@ -5875,7 +5713,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     }
     if (x1038 != 0) {
       {
-        auto [x1245, x1246, x1247, x1248] = extern_womRead(ctx, cycle, "", {x1045});
+        auto [x1245, x1246, x1247, x1248] = extern_womRead(ctx, cycle, "", {x1044});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][36 * steps + cycle];
@@ -5901,11 +5739,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1248;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][35 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1045);
-        reg = x1045;
+        assert(reg == Fp::invalid() || reg == x1044);
+        reg = x1044;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1249 = args[2][36 * steps + ((cycle - 0) & mask)];
@@ -5920,7 +5758,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       auto x1252 = args[2][39 * steps + ((cycle - 0) & mask)];
       assert(x1252 != Fp::invalid());
       {
-        auto [x1253, x1254, x1255, x1256] = extern_womRead(ctx, cycle, "", {x1047});
+        auto [x1253, x1254, x1255, x1256] = extern_womRead(ctx, cycle, "", {x1046});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][41 * steps + cycle];
@@ -5946,11 +5784,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1256;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][40 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1047);
-        reg = x1047;
+        assert(reg == Fp::invalid() || reg == x1046);
+        reg = x1046;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1257 = args[2][41 * steps + ((cycle - 0) & mask)];
@@ -5964,20 +5802,14 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1260 = args[2][44 * steps + ((cycle - 0) & mask)];
       assert(x1260 != Fp::invalid());
-      // zirgen/circuit/recursion/micro.cpp:81
+      // zirgen/circuit/recursion/micro.cpp:86
       auto x1261 = x1249 - x1257;
-      // zirgen/circuit/recursion/micro.cpp:81
+      // zirgen/circuit/recursion/micro.cpp:86
       auto x1262 = x1250 - x1258;
-      // zirgen/circuit/recursion/micro.cpp:81
+      // zirgen/circuit/recursion/micro.cpp:86
       auto x1263 = x1251 - x1259;
-      // zirgen/circuit/recursion/micro.cpp:81
+      // zirgen/circuit/recursion/micro.cpp:86
       auto x1264 = x1252 - x1260;
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][45 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1011);
-        reg = x1011;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][46 * steps + cycle];
@@ -6023,7 +5855,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       extern_log(ctx, cycle, "%u> EQ: %e == %e", {x1011, x1249, x1250, x1251, x1252, x1257, x1258, x1259, x1260});
     }
     if (x1039 != 0) {
-      extern_log(ctx, cycle, "%u> READ_IOP_HEADER: %u %u", {x1011, x1045, x1047});
+      extern_log(ctx, cycle, "%u> READ_IOP_HEADER: %u %u", {x1011, x1044, x1046});
       // zirgen/circuit/recursion/wom.cpp:22
       {
         auto& reg = args[2][35 * steps + cycle];
@@ -6084,12 +5916,6 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         assert(reg == Fp::invalid() || reg == x311);
         reg = x311;
       }
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][45 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1011);
-        reg = x1011;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][46 * steps + cycle];
@@ -6133,7 +5959,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         extern_womWrite(ctx, cycle, "", {x1270, x1271, x1272, x1273, x1274});
       }
       {
-        extern_readIOPHeader(ctx, cycle, "", {x1045, x1047});
+        extern_readIOPHeader(ctx, cycle, "", {x1044, x1046});
       }
     }
     if (x1040 != 0) {
@@ -6198,13 +6024,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         reg = x311;
       }
       {
-        auto [x1275, x1276, x1277, x1278] = extern_readIOPBody(ctx, cycle, "", {x1045, x1047, x1046});
-        // zirgen/circuit/recursion/wom.cpp:97
-        {
-          auto& reg = args[2][45 * steps + cycle];
-          assert(reg == Fp::invalid() || reg == x1011);
-          reg = x1011;
-        }
+        auto [x1275, x1276, x1277, x1278] = extern_readIOPBody(ctx, cycle, "", {x1044, x1046, x1045});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][46 * steps + cycle];
@@ -6260,12 +6080,12 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1287 = args[2][49 * steps + ((cycle - 0) & mask)];
       assert(x1287 != Fp::invalid());
-      extern_log(ctx, cycle, "%u> READ_IOP_BODY: %u %u -> %e", {x1011, x1045, x1047, x1284, x1285, x1286, x1287});
+      extern_log(ctx, cycle, "%u> READ_IOP_BODY: %u %u -> %e", {x1011, x1044, x1046, x1284, x1285, x1286, x1287});
     }
     if (x1041 != 0) {
-      extern_log(ctx, cycle, "%u> MIX_RNG: %u, %u, %u", {x1011, x1045, x1047, x1046});
+      extern_log(ctx, cycle, "%u> MIX_RNG: %u, %u, %u", {x1011, x1044, x1046, x1045});
       {
-        auto [x1288, x1289, x1290, x1291] = extern_womRead(ctx, cycle, "", {x1045});
+        auto [x1288, x1289, x1290, x1291] = extern_womRead(ctx, cycle, "", {x1044});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][36 * steps + cycle];
@@ -6291,14 +6111,14 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1291;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][35 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1045);
-        reg = x1045;
+        assert(reg == Fp::invalid() || reg == x1044);
+        reg = x1044;
       }
       {
-        auto [x1292, x1293, x1294, x1295] = extern_womRead(ctx, cycle, "", {x1047});
+        auto [x1292, x1293, x1294, x1295] = extern_womRead(ctx, cycle, "", {x1046});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][41 * steps + cycle];
@@ -6324,11 +6144,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1295;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][40 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1047);
-        reg = x1047;
+        assert(reg == Fp::invalid() || reg == x1046);
+        reg = x1046;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1296 = args[2][36 * steps + ((cycle - 0) & mask)];
@@ -6343,40 +6163,34 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       auto x1299 = args[2][42 * steps + ((cycle - 0) & mask)];
       assert(x1299 != Fp::invalid());
       extern_log(ctx, cycle, "  in0=[%x %x], in1=[%x %x]", {x1296, x1297, x1298, x1299});
-      // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[1](recursion::MicroOp)/extra(Reg)(zirgen/circuit/recursion/micro.cpp:117)
+      // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/op[1](recursion::MicroOp)/extra(Reg)(zirgen/circuit/recursion/micro.cpp:122)
       auto x1300 = args[2][113 * steps + ((cycle - 0) & mask)];
       if (x1300 == Fp::invalid()) x1300 = 0;
-      // zirgen/circuit/recursion/micro.cpp:117
-      auto x1301 = x1046 * x1300;
+      // zirgen/circuit/recursion/micro.cpp:122
+      auto x1301 = x1045 * x1300;
       extern_log(ctx, cycle, "  prev_val = %u", {x1301});
-      // zirgen/circuit/recursion/micro.cpp:119
+      // zirgen/circuit/recursion/micro.cpp:124
       auto x1302 = x1301 * x298;
-      // zirgen/circuit/recursion/micro.cpp:119
+      // zirgen/circuit/recursion/micro.cpp:124
       auto x1303 = x1302 + x1297;
-      // zirgen/circuit/recursion/micro.cpp:120
+      // zirgen/circuit/recursion/micro.cpp:125
       auto x1304 = x1303 * x298;
-      // zirgen/circuit/recursion/micro.cpp:120
+      // zirgen/circuit/recursion/micro.cpp:125
       auto x1305 = x1304 + x1296;
-      // zirgen/circuit/recursion/micro.cpp:121
+      // zirgen/circuit/recursion/micro.cpp:126
       auto x1306 = x1305 * x298;
-      // zirgen/circuit/recursion/micro.cpp:121
+      // zirgen/circuit/recursion/micro.cpp:126
       auto x1307 = x1306 + x1299;
-      // zirgen/circuit/recursion/micro.cpp:122
+      // zirgen/circuit/recursion/micro.cpp:127
       auto x1308 = x1307 * x298;
-      // zirgen/circuit/recursion/micro.cpp:122
+      // zirgen/circuit/recursion/micro.cpp:127
       auto x1309 = x1308 + x1298;
       extern_log(ctx, cycle, "  val = %u", {x1309});
-      // zirgen/circuit/recursion/micro.cpp:124
+      // zirgen/circuit/recursion/micro.cpp:129
       {
         auto& reg = args[2][125 * steps + cycle];
         assert(reg == Fp::invalid() || reg == x1309);
         reg = x1309;
-      }
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][45 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1011);
-        reg = x1011;
       }
       // zirgen/circuit/recursion/wom.cpp:61
       {
@@ -6423,7 +6237,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     }
     if (x1042 != 0) {
       {
-        auto [x1315, x1316, x1317, x1318] = extern_womRead(ctx, cycle, "", {x1045});
+        auto [x1315, x1316, x1317, x1318] = extern_womRead(ctx, cycle, "", {x1044});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][36 * steps + cycle];
@@ -6449,19 +6263,19 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1318;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][35 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1045);
-        reg = x1045;
+        assert(reg == Fp::invalid() || reg == x1044);
+        reg = x1044;
       }
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1319 = args[2][36 * steps + ((cycle - 0) & mask)];
       assert(x1319 != Fp::invalid());
-      // zirgen/circuit/recursion/micro.cpp:129
-      auto x1320 = x1046 * x1319;
-      // zirgen/circuit/recursion/micro.cpp:129
-      auto x1321 = x1047 + x1320;
+      // zirgen/circuit/recursion/micro.cpp:134
+      auto x1320 = x1045 * x1319;
+      // zirgen/circuit/recursion/micro.cpp:134
+      auto x1321 = x1046 + x1320;
       {
         auto [x1322, x1323, x1324, x1325] = extern_womRead(ctx, cycle, "", {x1321});
         // zirgen/circuit/recursion/wom.cpp:61
@@ -6489,7 +6303,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1325;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][40 * steps + cycle];
         assert(reg == Fp::invalid() || reg == x1321);
@@ -6507,12 +6321,6 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1329 = args[2][44 * steps + ((cycle - 0) & mask)];
       assert(x1329 != Fp::invalid());
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][45 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1011);
-        reg = x1011;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][46 * steps + cycle];
@@ -6555,12 +6363,12 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         assert(x1334 != Fp::invalid());
         extern_womWrite(ctx, cycle, "", {x1330, x1331, x1332, x1333, x1334});
       }
-      extern_log(ctx, cycle, "%u> SELECT, idx = %u, start = %u, step = %u, idx = %u, writing %e to %u", {x1011, x1045, x1047, x1046, x1319, x1326, x1327, x1328, x1329, x1011});
+      extern_log(ctx, cycle, "%u> SELECT, idx = %u, start = %u, step = %u, idx = %u, writing %e to %u", {x1011, x1044, x1046, x1045, x1319, x1326, x1327, x1328, x1329, x1011});
     }
     if (x1043 != 0) {
-      extern_log(ctx, cycle, "%u> EXTRACT: %e", {x1011, x1045, x1047, x1046, x311});
+      extern_log(ctx, cycle, "%u> EXTRACT: %e", {x1011, x1044, x1046, x1045, x311});
       {
-        auto [x1335, x1336, x1337, x1338] = extern_womRead(ctx, cycle, "", {x1045});
+        auto [x1335, x1336, x1337, x1338] = extern_womRead(ctx, cycle, "", {x1044});
         // zirgen/circuit/recursion/wom.cpp:61
         {
           auto& reg = args[2][36 * steps + cycle];
@@ -6586,11 +6394,11 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1338;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][35 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1045);
-        reg = x1045;
+        assert(reg == Fp::invalid() || reg == x1044);
+        reg = x1044;
       }
       // zirgen/circuit/recursion/wom.cpp:22
       {
@@ -6622,10 +6430,10 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         assert(reg == Fp::invalid() || reg == x311);
         reg = x311;
       }
-      // zirgen/circuit/recursion/micro.cpp:144
-      auto x1339 = x1047 * x1046;
-      // zirgen/circuit/recursion/micro.cpp:145
-      auto x1340 = x310 - x1046;
+      // zirgen/circuit/recursion/micro.cpp:149
+      auto x1339 = x1046 * x1045;
+      // zirgen/circuit/recursion/micro.cpp:150
+      auto x1340 = x310 - x1045;
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[0](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1341 = args[2][36 * steps + ((cycle - 0) & mask)];
       assert(x1341 != Fp::invalid());
@@ -6638,32 +6446,26 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/mux(Mux)/micro_ops(recursion::MicroOps)/wom_body(recursion::WomBody)/plonk_body(PlonkBody)/recursion::impl::WomPlonkElement/data[3](Reg)(zirgen/circuit/recursion/wom.cpp:54)
       auto x1344 = args[2][39 * steps + ((cycle - 0) & mask)];
       assert(x1344 != Fp::invalid());
-      // zirgen/circuit/recursion/micro.cpp:145
-      auto x1345 = x1047 * x1340;
-      // zirgen/circuit/recursion/micro.cpp:144
+      // zirgen/circuit/recursion/micro.cpp:150
+      auto x1345 = x1046 * x1340;
+      // zirgen/circuit/recursion/micro.cpp:149
       auto x1346 = x1339 * x1344;
-      // zirgen/circuit/recursion/micro.cpp:146
-      auto x1347 = x1222 * x1046;
-      // zirgen/circuit/recursion/micro.cpp:147
+      // zirgen/circuit/recursion/micro.cpp:151
+      auto x1347 = x1222 * x1045;
+      // zirgen/circuit/recursion/micro.cpp:152
       auto x1348 = x1222 * x1340;
-      // zirgen/circuit/recursion/micro.cpp:145
+      // zirgen/circuit/recursion/micro.cpp:150
       auto x1349 = x1345 * x1343;
-      // zirgen/circuit/recursion/micro.cpp:146
+      // zirgen/circuit/recursion/micro.cpp:151
       auto x1350 = x1347 * x1342;
-      // zirgen/circuit/recursion/micro.cpp:147
+      // zirgen/circuit/recursion/micro.cpp:152
       auto x1351 = x1348 * x1341;
-      // zirgen/circuit/recursion/micro.cpp:144
+      // zirgen/circuit/recursion/micro.cpp:149
       auto x1352 = x1346 + x1349;
-      // zirgen/circuit/recursion/micro.cpp:144
+      // zirgen/circuit/recursion/micro.cpp:149
       auto x1353 = x1352 + x1350;
-      // zirgen/circuit/recursion/micro.cpp:144
+      // zirgen/circuit/recursion/micro.cpp:149
       auto x1354 = x1353 + x1351;
-      // zirgen/circuit/recursion/wom.cpp:97
-      {
-        auto& reg = args[2][45 * steps + cycle];
-        assert(reg == Fp::invalid() || reg == x1011);
-        reg = x1011;
-      }
       // zirgen/circuit/recursion/wom.cpp:61
       {
         auto& reg = args[2][46 * steps + cycle];
@@ -6791,7 +6593,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1369;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][11 * steps + cycle];
         assert(reg == Fp::invalid() || reg == x1365);
@@ -6827,7 +6629,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1374;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][16 * steps + cycle];
         assert(reg == Fp::invalid() || reg == x1370);
@@ -8131,7 +7933,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           }
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:97
+      // zirgen/circuit/recursion/wom.cpp:112
       {
         auto& reg = args[2][21 * steps + cycle];
         assert(reg == Fp::invalid() || reg == x1361);
@@ -8243,7 +8045,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1745;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][11 * steps + cycle];
         assert(reg == Fp::invalid() || reg == x1739);
@@ -8276,7 +8078,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x1749;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][16 * steps + cycle];
         assert(reg == Fp::invalid() || reg == x1740);
@@ -9372,7 +9174,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         auto x2034 = x2033 * x298;
         // zirgen/circuit/recursion/bits.cpp:58
         auto x2035 = x2034 + x1893;
-        // zirgen/circuit/recursion/wom.cpp:97
+        // zirgen/circuit/recursion/wom.cpp:112
         {
           auto& reg = args[2][21 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x1361);
@@ -9449,7 +9251,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         auto x2050 = x2048 - x2047;
         // zirgen/circuit/recursion/bits.cpp:66
         auto x2051 = x2049 - x2046;
-        // zirgen/circuit/recursion/wom.cpp:97
+        // zirgen/circuit/recursion/wom.cpp:112
         {
           auto& reg = args[2][21 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x1361);
@@ -9546,7 +9348,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x2066;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][11 * steps + cycle];
         assert(reg == Fp::invalid() || reg == x2062);
@@ -9582,7 +9384,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x2071;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][16 * steps + cycle];
         assert(reg == Fp::invalid() || reg == x2067);
@@ -13869,7 +13671,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/code(recursion::Code)/inst(Mux)/macro_ops(recursion::MacroInst)/operand[0](Reg)(compiler/edsl/component.h:164)
       auto x3411 = args[0][18 * steps + ((cycle - 0) & mask)];
       assert(x3411 != Fp::invalid());
-      // zirgen/circuit/recursion/wom.cpp:97
+      // zirgen/circuit/recursion/wom.cpp:112
       {
         auto& reg = args[2][11 * steps + cycle];
         assert(reg == Fp::invalid() || reg == x3411);
@@ -13928,7 +13730,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
       // top(recursion::Top)/code(recursion::Code)/inst(Mux)/macro_ops(recursion::MacroInst)/operand[1](Reg)(compiler/edsl/component.h:164)
       auto x3421 = args[0][19 * steps + ((cycle - 0) & mask)];
       assert(x3421 != Fp::invalid());
-      // zirgen/circuit/recursion/wom.cpp:97
+      // zirgen/circuit/recursion/wom.cpp:112
       {
         auto& reg = args[2][16 * steps + cycle];
         assert(reg == Fp::invalid() || reg == x3421);
@@ -14011,7 +13813,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x3432;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][11 * steps + cycle];
         assert(reg == Fp::invalid() || reg == x3428);
@@ -14047,7 +13849,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x3437;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][16 * steps + cycle];
         assert(reg == Fp::invalid() || reg == x3433);
@@ -20059,7 +19861,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
           reg = x5769;
         }
       }
-      // zirgen/circuit/recursion/wom.cpp:92
+      // zirgen/circuit/recursion/wom.cpp:101
       {
         auto& reg = args[2][16 * steps + cycle];
         assert(reg == Fp::invalid() || reg == x5765);
@@ -27109,7 +26911,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
             reg = x8683;
           }
         }
-        // zirgen/circuit/recursion/wom.cpp:92
+        // zirgen/circuit/recursion/wom.cpp:101
         {
           auto& reg = args[2][15 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x8679);
@@ -27162,7 +26964,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
             reg = x8692;
           }
         }
-        // zirgen/circuit/recursion/wom.cpp:92
+        // zirgen/circuit/recursion/wom.cpp:101
         {
           auto& reg = args[2][20 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x8688);
@@ -27215,7 +27017,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
             reg = x8701;
           }
         }
-        // zirgen/circuit/recursion/wom.cpp:92
+        // zirgen/circuit/recursion/wom.cpp:101
         {
           auto& reg = args[2][25 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x8697);
@@ -27268,7 +27070,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
             reg = x8710;
           }
         }
-        // zirgen/circuit/recursion/wom.cpp:92
+        // zirgen/circuit/recursion/wom.cpp:101
         {
           auto& reg = args[2][30 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x8706);
@@ -27324,7 +27126,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
             reg = x8719;
           }
         }
-        // zirgen/circuit/recursion/wom.cpp:92
+        // zirgen/circuit/recursion/wom.cpp:101
         {
           auto& reg = args[2][15 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x8715);
@@ -27377,7 +27179,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
             reg = x8728;
           }
         }
-        // zirgen/circuit/recursion/wom.cpp:92
+        // zirgen/circuit/recursion/wom.cpp:101
         {
           auto& reg = args[2][20 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x8724);
@@ -27430,7 +27232,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
             reg = x8737;
           }
         }
-        // zirgen/circuit/recursion/wom.cpp:92
+        // zirgen/circuit/recursion/wom.cpp:101
         {
           auto& reg = args[2][25 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x8733);
@@ -27483,7 +27285,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
             reg = x8746;
           }
         }
-        // zirgen/circuit/recursion/wom.cpp:92
+        // zirgen/circuit/recursion/wom.cpp:101
         {
           auto& reg = args[2][30 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x8742);
@@ -27539,7 +27341,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
             reg = x8755;
           }
         }
-        // zirgen/circuit/recursion/wom.cpp:92
+        // zirgen/circuit/recursion/wom.cpp:101
         {
           auto& reg = args[2][15 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x8751);
@@ -27592,7 +27394,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
             reg = x8764;
           }
         }
-        // zirgen/circuit/recursion/wom.cpp:92
+        // zirgen/circuit/recursion/wom.cpp:101
         {
           auto& reg = args[2][20 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x8760);
@@ -27645,7 +27447,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
             reg = x8773;
           }
         }
-        // zirgen/circuit/recursion/wom.cpp:92
+        // zirgen/circuit/recursion/wom.cpp:101
         {
           auto& reg = args[2][25 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x8769);
@@ -27698,7 +27500,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
             reg = x8782;
           }
         }
-        // zirgen/circuit/recursion/wom.cpp:92
+        // zirgen/circuit/recursion/wom.cpp:101
         {
           auto& reg = args[2][30 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x8778);
@@ -27754,7 +27556,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
             reg = x8791;
           }
         }
-        // zirgen/circuit/recursion/wom.cpp:92
+        // zirgen/circuit/recursion/wom.cpp:101
         {
           auto& reg = args[2][15 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x8787);
@@ -27807,7 +27609,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
             reg = x8800;
           }
         }
-        // zirgen/circuit/recursion/wom.cpp:92
+        // zirgen/circuit/recursion/wom.cpp:101
         {
           auto& reg = args[2][20 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x8796);
@@ -27860,7 +27662,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
             reg = x8809;
           }
         }
-        // zirgen/circuit/recursion/wom.cpp:92
+        // zirgen/circuit/recursion/wom.cpp:101
         {
           auto& reg = args[2][25 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x8805);
@@ -27913,7 +27715,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
             reg = x8818;
           }
         }
-        // zirgen/circuit/recursion/wom.cpp:92
+        // zirgen/circuit/recursion/wom.cpp:101
         {
           auto& reg = args[2][30 * steps + cycle];
           assert(reg == Fp::invalid() || reg == x8814);
@@ -27983,7 +27785,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         reg = x8832;
       }
     }
-    // zirgen/circuit/recursion/wom.cpp:92
+    // zirgen/circuit/recursion/wom.cpp:101
     {
       auto& reg = args[2][5 * steps + cycle];
       assert(reg == Fp::invalid() || reg == x8825);
@@ -28024,7 +27826,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         reg = x8839;
       }
     }
-    // zirgen/circuit/recursion/wom.cpp:92
+    // zirgen/circuit/recursion/wom.cpp:101
     {
       auto& reg = args[2][10 * steps + cycle];
       assert(reg == Fp::invalid() || reg == x8834);
@@ -28065,7 +27867,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         reg = x8846;
       }
     }
-    // zirgen/circuit/recursion/wom.cpp:92
+    // zirgen/circuit/recursion/wom.cpp:101
     {
       auto& reg = args[2][15 * steps + cycle];
       assert(reg == Fp::invalid() || reg == x8841);
@@ -28106,7 +27908,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         reg = x8853;
       }
     }
-    // zirgen/circuit/recursion/wom.cpp:92
+    // zirgen/circuit/recursion/wom.cpp:101
     {
       auto& reg = args[2][20 * steps + cycle];
       assert(reg == Fp::invalid() || reg == x8848);
@@ -28147,7 +27949,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         reg = x8860;
       }
     }
-    // zirgen/circuit/recursion/wom.cpp:92
+    // zirgen/circuit/recursion/wom.cpp:101
     {
       auto& reg = args[2][25 * steps + cycle];
       assert(reg == Fp::invalid() || reg == x8855);
@@ -28188,7 +27990,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         reg = x8867;
       }
     }
-    // zirgen/circuit/recursion/wom.cpp:92
+    // zirgen/circuit/recursion/wom.cpp:101
     {
       auto& reg = args[2][30 * steps + cycle];
       assert(reg == Fp::invalid() || reg == x8862);
@@ -28229,7 +28031,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         reg = x8874;
       }
     }
-    // zirgen/circuit/recursion/wom.cpp:92
+    // zirgen/circuit/recursion/wom.cpp:101
     {
       auto& reg = args[2][35 * steps + cycle];
       assert(reg == Fp::invalid() || reg == x8869);
@@ -28270,7 +28072,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         reg = x8881;
       }
     }
-    // zirgen/circuit/recursion/wom.cpp:92
+    // zirgen/circuit/recursion/wom.cpp:101
     {
       auto& reg = args[2][40 * steps + cycle];
       assert(reg == Fp::invalid() || reg == x8876);
@@ -35484,7 +35286,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     auto x11804 = x11796 + x11786;
     // zirgen/circuit/recursion/poseidon2.cpp:368
     auto x11805 = x11797 * x11788;
-    // zirgen/circuit/recursion/wom.cpp:97
+    // zirgen/circuit/recursion/wom.cpp:112
     {
       auto& reg = args[2][5 * steps + cycle];
       assert(reg == Fp::invalid() || reg == x11737);
@@ -35536,7 +35338,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     auto x11811 = x11798 * x11788;
     // zirgen/circuit/recursion/poseidon2.cpp:368
     auto x11812 = x11737 + x310;
-    // zirgen/circuit/recursion/wom.cpp:97
+    // zirgen/circuit/recursion/wom.cpp:112
     {
       auto& reg = args[2][10 * steps + cycle];
       assert(reg == Fp::invalid() || reg == x11812);
@@ -35588,7 +35390,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     auto x11818 = x11799 * x11788;
     // zirgen/circuit/recursion/poseidon2.cpp:368
     auto x11819 = x11737 + x309;
-    // zirgen/circuit/recursion/wom.cpp:97
+    // zirgen/circuit/recursion/wom.cpp:112
     {
       auto& reg = args[2][15 * steps + cycle];
       assert(reg == Fp::invalid() || reg == x11819);
@@ -35640,7 +35442,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     auto x11825 = x11800 * x11788;
     // zirgen/circuit/recursion/poseidon2.cpp:368
     auto x11826 = x11737 + x308;
-    // zirgen/circuit/recursion/wom.cpp:97
+    // zirgen/circuit/recursion/wom.cpp:112
     {
       auto& reg = args[2][20 * steps + cycle];
       assert(reg == Fp::invalid() || reg == x11826);
@@ -35692,7 +35494,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     auto x11832 = x11801 * x11788;
     // zirgen/circuit/recursion/poseidon2.cpp:368
     auto x11833 = x11737 + x307;
-    // zirgen/circuit/recursion/wom.cpp:97
+    // zirgen/circuit/recursion/wom.cpp:112
     {
       auto& reg = args[2][25 * steps + cycle];
       assert(reg == Fp::invalid() || reg == x11833);
@@ -35744,7 +35546,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     auto x11839 = x11802 * x11788;
     // zirgen/circuit/recursion/poseidon2.cpp:368
     auto x11840 = x11737 + x306;
-    // zirgen/circuit/recursion/wom.cpp:97
+    // zirgen/circuit/recursion/wom.cpp:112
     {
       auto& reg = args[2][30 * steps + cycle];
       assert(reg == Fp::invalid() || reg == x11840);
@@ -35796,7 +35598,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     auto x11846 = x11803 * x11788;
     // zirgen/circuit/recursion/poseidon2.cpp:368
     auto x11847 = x11737 + x305;
-    // zirgen/circuit/recursion/wom.cpp:97
+    // zirgen/circuit/recursion/wom.cpp:112
     {
       auto& reg = args[2][35 * steps + cycle];
       assert(reg == Fp::invalid() || reg == x11847);
@@ -35848,7 +35650,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     auto x11853 = x11804 * x11788;
     // zirgen/circuit/recursion/poseidon2.cpp:368
     auto x11854 = x11737 + x304;
-    // zirgen/circuit/recursion/wom.cpp:97
+    // zirgen/circuit/recursion/wom.cpp:112
     {
       auto& reg = args[2][40 * steps + cycle];
       assert(reg == Fp::invalid() || reg == x11854);
@@ -36083,7 +35885,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
         reg = x11868;
       }
     }
-    // zirgen/circuit/recursion/wom.cpp:92
+    // zirgen/circuit/recursion/wom.cpp:101
     {
       auto& reg = args[2][5 * steps + cycle];
       assert(reg == Fp::invalid() || reg == x11864);
@@ -38204,7 +38006,7 @@ Fp step_exec(void* ctx, size_t steps, size_t cycle, Fp** args) {
     // zirgen/circuit/recursion/checked_bytes.cpp:106
     auto x12661 = x12645 + x12655;
     extern_log(ctx, cycle, "CHECKED_BYTES_EVAL: evalPt(%u), keepCoeffs(%u), keepUpperState(%u), prepFull(%u)", {x11864, x12389, x12649, x12650});
-    // zirgen/circuit/recursion/wom.cpp:97
+    // zirgen/circuit/recursion/wom.cpp:112
     {
       auto& reg = args[2][10 * steps + cycle];
       assert(reg == Fp::invalid() || reg == x11863);

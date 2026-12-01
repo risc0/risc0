@@ -15,7 +15,7 @@
 #include "cuda_util.h"
 #include "supra/fp.h"
 
-extern __constant__ FpExt poly_mix[158];
+extern __constant__ FpExt poly_mix[160];
 
 namespace risc0::circuit::recursion::cuda {
 

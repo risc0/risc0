@@ -21,10 +21,10 @@ pub const MIN_LIFT_PO2: usize = 14;
 /// Control IDs allowed in the default set of recursion programs. Includes control IDs for the base
 /// set of recursion programs, and each power-of-two of the rv32im circuit, using Poseidon2.
 pub const ALLOWED_CONTROL_IDS: &[Digest] = &[
-    digest!("a681c3606ce2056a11db411f92591859d4813317383d4f1fa166e91bc8fe5648"), // recursion identity.zkr
-    digest!("be90046f2f27635c10f4b440c21cec1ab9be7c0ceedbcb771be8e62a47b6ef4a"), // recursion join.zkr
-    digest!("7b3c9443ee71c5319e3a85667da1d34584bf7a5de3a71e409c87681d37f0b670"), // recursion join_povw.zkr
-    digest!("38e835163b7a1d2980ba686e13021c16adffa71af7533f46edfc7a634d78c21a"), // recursion join_unwrap_povw.zkr
+    digest!("90e75f00ceb8091492e1a82499d01d01f6ab520f318beb31bccde23311ca5b03"), // recursion identity.zkr
+    digest!("0806a4232e95bb395fab8472fde2293dac64a1347eeb1a74e3a70972e74d6a31"), // recursion join.zkr
+    digest!("19b3fe5bc3146b4cd302c31904604f3f9c44060341386f15ef1398759f90696c"), // recursion join_povw.zkr
+    digest!("9f1ae84d7d442f604610a3076e9fb82f66c24d752fbb124ed0c1f54c11639e16"), // recursion join_unwrap_povw.zkr
     digest!("ab77cf64d9f5207614aeb219bc3e3831efb5f6167d0e442496b0ca76c23a8f22"), // recursion lift_rv32im_v2_14.zkr
     digest!("d011cf68001814704b31486b3e4dca6dd3fb6733dfd6f4509254c02802a9fc08"), // recursion lift_rv32im_v2_15.zkr
     digest!("edec36426fcf091a0c099b52515e3f06da71cf3054d55f20b40fb756cd8f0023"), // recursion lift_rv32im_v2_16.zkr
@@ -43,38 +43,38 @@ pub const ALLOWED_CONTROL_IDS: &[Digest] = &[
     digest!("35a5c96f452bd64d3c4b9c565bc9ce43dce8121211b77c63a5ce793ae6a23e4d"), // recursion lift_rv32im_v2_povw_20.zkr
     digest!("6dd5783a7a45483e4e6f473234b7940f859795745e31f9745ebcff30ad5d3d6d"), // recursion lift_rv32im_v2_povw_21.zkr
     digest!("4acbae6c99967f25cd967b58d13b5a61f39b623654e810668a27a871846b370b"), // recursion lift_rv32im_v2_povw_22.zkr
-    digest!("f8d1a9137a554402c2d05f3508c41642dde583520e481319042a4655695f8a51"), // recursion resolve.zkr
-    digest!("bace71573d8ede518baea63d8abcc20e75e35067f01daa45b675260464f38506"), // recursion resolve_povw.zkr
-    digest!("2e4c4b5553ce1f454c03734c72a5f7180361cc17b49ab426c2c3a005b8dad709"), // recursion resolve_unwrap_povw.zkr
-    digest!("dd82c51235f2d871e1c95174ab99b96124fc8621d6e4666e58a4676385d1674e"), // recursion union.zkr
-    digest!("42bd680f1fd01b54cd9b12030c2b393a195fbb03b06b8b09c73ed84f663f4043"), // recursion unwrap_povw.zkr
+    digest!("24ea4b52ea4ece68d6d50613fb94ae054a277b5e71201f40741db116e0b6f328"), // recursion resolve.zkr
+    digest!("be5adc05b9fb3369b2484a3e7888f91dd227613f00d33473288da4347172d541"), // recursion resolve_povw.zkr
+    digest!("0307cc2174647c132730db77a24e3122111c7b58df077f45d4a61a2730eb3052"), // recursion resolve_unwrap_povw.zkr
+    digest!("54f8815405fcd828b25a670d3102262cc1acb25d0752ef1d61039d395905cb1a"), // recursion union.zkr
+    digest!("82df076267b3da16c372cf49d9df7151d8f9eb62a4d6a2285f7c2a6dca20b41d"), // recursion unwrap_povw.zkr
 ];
 
 /// Root of the Merkle tree constructed from [ALLOWED_CONTROL_IDS], using Poseidon2.
 pub const ALLOWED_CONTROL_ROOT: Digest =
-    digest!("f3c18211b444616ed87c9b2507084862811e7c3b17d1b621f98c43020bb27505");
+    digest!("361e9e5b78c94f38bce5bb51b4c8c0464ade2e6b1a57500bb857a33443d0d775");
 
 /// Control ID for the identity recursion programs (ZKR), using Poseidon over the BN254 scalar field.
 pub const BN254_IDENTITY_CONTROL_ID: Digest =
-    digest!("de81d091ba14062acb5023b3b36deee95624e3fd47475cb7ff64aed5f9eac20a");
+    digest!("1b90cf3d85c89ffd1c5f66fa9749337ac1993615888ba7f92b0cb59a01369706");
 
 /// Control IDs for included recursion programs (ZKRs), using Poseidon2 over BabyBear.
 pub const POSEIDON2_CONTROL_IDS: [(&str, Digest); 32] = [
     (
         "identity.zkr",
-        digest!("a681c3606ce2056a11db411f92591859d4813317383d4f1fa166e91bc8fe5648"),
+        digest!("90e75f00ceb8091492e1a82499d01d01f6ab520f318beb31bccde23311ca5b03"),
     ),
     (
         "join.zkr",
-        digest!("be90046f2f27635c10f4b440c21cec1ab9be7c0ceedbcb771be8e62a47b6ef4a"),
+        digest!("0806a4232e95bb395fab8472fde2293dac64a1347eeb1a74e3a70972e74d6a31"),
     ),
     (
         "join_povw.zkr",
-        digest!("7b3c9443ee71c5319e3a85667da1d34584bf7a5de3a71e409c87681d37f0b670"),
+        digest!("19b3fe5bc3146b4cd302c31904604f3f9c44060341386f15ef1398759f90696c"),
     ),
     (
         "join_unwrap_povw.zkr",
-        digest!("38e835163b7a1d2980ba686e13021c16adffa71af7533f46edfc7a634d78c21a"),
+        digest!("9f1ae84d7d442f604610a3076e9fb82f66c24d752fbb124ed0c1f54c11639e16"),
     ),
     (
         "lift_rv32im_v2_14.zkr",
@@ -166,15 +166,15 @@ pub const POSEIDON2_CONTROL_IDS: [(&str, Digest); 32] = [
     ),
     (
         "resolve.zkr",
-        digest!("f8d1a9137a554402c2d05f3508c41642dde583520e481319042a4655695f8a51"),
+        digest!("24ea4b52ea4ece68d6d50613fb94ae054a277b5e71201f40741db116e0b6f328"),
     ),
     (
         "resolve_povw.zkr",
-        digest!("bace71573d8ede518baea63d8abcc20e75e35067f01daa45b675260464f38506"),
+        digest!("be5adc05b9fb3369b2484a3e7888f91dd227613f00d33473288da4347172d541"),
     ),
     (
         "resolve_unwrap_povw.zkr",
-        digest!("2e4c4b5553ce1f454c03734c72a5f7180361cc17b49ab426c2c3a005b8dad709"),
+        digest!("0307cc2174647c132730db77a24e3122111c7b58df077f45d4a61a2730eb3052"),
     ),
     (
         "test_recursion_circuit.zkr",
@@ -182,11 +182,11 @@ pub const POSEIDON2_CONTROL_IDS: [(&str, Digest); 32] = [
     ),
     (
         "union.zkr",
-        digest!("dd82c51235f2d871e1c95174ab99b96124fc8621d6e4666e58a4676385d1674e"),
+        digest!("54f8815405fcd828b25a670d3102262cc1acb25d0752ef1d61039d395905cb1a"),
     ),
     (
         "unwrap_povw.zkr",
-        digest!("42bd680f1fd01b54cd9b12030c2b393a195fbb03b06b8b09c73ed84f663f4043"),
+        digest!("82df076267b3da16c372cf49d9df7151d8f9eb62a4d6a2285f7c2a6dca20b41d"),
     ),
 ];
 
@@ -194,19 +194,19 @@ pub const POSEIDON2_CONTROL_IDS: [(&str, Digest); 32] = [
 pub const SHA256_CONTROL_IDS: [(&str, Digest); 32] = [
     (
         "identity.zkr",
-        digest!("ed79a47144cc26a5a0c7b6fda9992471643a5aa14f04ded304b3456b7f282a0f"),
+        digest!("c6ef2dc0881a34ec827e7fe37739cbd2bd0dd7da21a7f069a6cc0b36b61d55dd"),
     ),
     (
         "join.zkr",
-        digest!("34440f0ed57b6d90d3a25d3528eb424fb655319c91df364687234880b4c773b7"),
+        digest!("dc7dfe73adb31e3683ce382d8bda233cf81ad98f7ffc0506b01214370e57311a"),
     ),
     (
         "join_povw.zkr",
-        digest!("3c74870ec4352fbe085debb68c5fff40a42d8cb5c4b63bc59e09835d0a2b60a9"),
+        digest!("d7f44b614ecdc1c81f45f660016aa71062f5f16b13755a61d2b209b59bf25dd9"),
     ),
     (
         "join_unwrap_povw.zkr",
-        digest!("7e147c2daac687fd1725897347baced9efb1b44602cccd7c7d5bcfe9b089dfba"),
+        digest!("eb110a095d98fcfd11711f60c8eb41390d635ba2f4c4807271e1b0e5e42dec21"),
     ),
     (
         "lift_rv32im_v2_14.zkr",
@@ -298,15 +298,15 @@ pub const SHA256_CONTROL_IDS: [(&str, Digest); 32] = [
     ),
     (
         "resolve.zkr",
-        digest!("9789b9b7cf8bbcb01f80c172b1c80c5f71d8250a11403c1e6d697c24be76fa89"),
+        digest!("a78e48382e94a7e420ef0d95cad5f131205e243686198a4eacf4291085ffc746"),
     ),
     (
         "resolve_povw.zkr",
-        digest!("d7eaa0de32bdedc32aa305c96511ff0a29a34e2ca7d8bd82837d99ca65aa188c"),
+        digest!("d8a724e6b9afad9b56951cd0a4abde123b7ab535dbd8435f54518532ac61da70"),
     ),
     (
         "resolve_unwrap_povw.zkr",
-        digest!("8480835d6d92db608d34a1e5974a1e171ae4b89a745cdd2134251c9eb4bf0364"),
+        digest!("7917b5bd0c00a5f96d701f03c45b7333d6becce72e0551a67e5a7549d12f81fa"),
     ),
     (
         "test_recursion_circuit.zkr",
@@ -314,10 +314,10 @@ pub const SHA256_CONTROL_IDS: [(&str, Digest); 32] = [
     ),
     (
         "union.zkr",
-        digest!("b1f99b50bd2ec62dc297d400e36ae0641bce3e161d97261887b0d87e5c2015f3"),
+        digest!("7656d0b28c347de99e2b2a491210f6f17ae15d466eb1fa91b03875c3cc61a44a"),
     ),
     (
         "unwrap_povw.zkr",
-        digest!("d57e411156fe24e5fc500d6a327107d52f3f6b935c26e454366037214a85836b"),
+        digest!("178dc809a6b654d4f7e04f7b5a5f12d32a05b8241e3405f7a952c70e1302855d"),
     ),
 ];
