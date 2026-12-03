@@ -228,14 +228,6 @@ export default async function createConfigAsync() {
             {
               items: [
                 {
-                  label: "Bug Bounties",
-                  href: "https://hackenproof.com/company/risc-zero/programs",
-                },
-              ],
-            },
-            {
-              items: [
-                {
                   label: "GitHub",
                   href: "https://github.com/risc0",
                 },
