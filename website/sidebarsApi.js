@@ -217,11 +217,6 @@ export default {
           href: "https://github.com/risc0/risc0/security/advisories",
         },
         {
-          type: "link",
-          label: "Bug Bounty",
-          href: "https://hackenproof.com/programs/risc-zero-zkvm",
-        },
-        {
           type: "doc",
           label: "Cryptographic Security Model",
           id: "security-model",

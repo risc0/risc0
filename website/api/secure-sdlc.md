@@ -71,10 +71,9 @@ This phase validates if the objectives of the security plan have been met. This 
 
 - Findings from phase 4 have been addressed.
 - Any necessary changes to the formal threat model have been made.
-- Operational security processes are in place (e.g. IR and [Bug bounty]).
+- Operational security processes are in place (e.g. incident response).
 
 [BSIMM 14]: https://www.synopsys.com/software-integrity/software-security-services/bsimm-maturity-model.html
-[Bug bounty]: https://hackenproof.com/programs/risc-zero-zkvm
 [External deep dive audits]: https://github.com/risc0/rz-security/tree/main/audits
 [ISO 27002:2022]: https://www.iso.org/standard/75652.html
 [NIST SSDF]: https://csrc.nist.gov/Projects/ssdf
