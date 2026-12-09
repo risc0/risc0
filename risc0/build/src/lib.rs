@@ -327,10 +327,11 @@ fn guest_methods<G: GuestBuilder>(
         .iter()
         .filter(|target| target.is_bin())
         .filter(|target| {
-            target
-                .required_features
-                .iter()
-                .all(|required_feature| guest_info.options.features.contains(required_feature))
+            target.required_features.iter().all(|required_feature| {
+                guest_info.options.features.contains(required_feature)
+                    || (guest_info.options.all_features
+                        && pkg.features.contains_key(required_feature))
+            })
         })
         .map(|target| {
             G::build(
@@ -438,6 +439,26 @@ pub(crate) fn cargo_command_internal(subcmd: &str, guest_info: &GuestInfo) -> Co
         .env("CARGO_ENCODED_RUSTFLAGS", encoded_rust_flags)
         .args(args);
     cmd
+}
+
+pub(crate) fn cargo_feature_args(options: &GuestOptions) -> Vec<String> {
+    let mut args = Vec::new();
+
+    if options.all_features {
+        args.push("--all-features".to_string());
+    }
+
+    if !options.default_features {
+        args.push("--no-default-features".to_string());
+    }
+
+    let features_str = options.features.join(",");
+    if !features_str.is_empty() {
+        args.push("--features".to_string());
+        args.push(features_str);
+    }
+
+    args
 }
 
 fn get_rust_toolchain_version() -> semver::Version {
@@ -622,11 +643,7 @@ fn build_guest_package(pkg: &Package, target_dir: impl AsRef<Path>, guest_info: 
     fs::create_dir_all(target_dir).unwrap();
 
     let mut cmd = cargo_command_internal("build", guest_info);
-
-    let features_str = guest_info.options.features.join(",");
-    if !features_str.is_empty() {
-        cmd.args(["--features", &features_str]);
-    }
+    cmd.args(cargo_feature_args(&guest_info.options));
 
     cmd.args([
         "--manifest-path",
@@ -919,5 +936,68 @@ mod tests {
         ]
         .join("\x1f");
         assert!(encoded.contains(&expected));
+    }
+
+    #[test]
+    fn cargo_feature_args_disable_default_features() {
+        let options = GuestOptionsBuilder::default()
+            .default_features(false)
+            .features(vec!["foo".to_string(), "bar".to_string()])
+            .build()
+            .unwrap();
+
+        assert_eq!(
+            cargo_feature_args(&options),
+            vec!["--no-default-features", "--features", "foo,bar"]
+        );
+    }
+
+    #[test]
+    fn guest_options_default_enables_default_features() {
+        assert!(GuestOptions::default().default_features);
+    }
+
+    #[test]
+    fn cargo_feature_args_enable_all_features() {
+        let options = GuestOptionsBuilder::default()
+            .all_features(true)
+            .build()
+            .unwrap();
+
+        assert_eq!(cargo_feature_args(&options), vec!["--all-features"]);
+    }
+
+    #[test]
+    fn guest_methods_select_feature_gated_binary_with_all_features() {
+        let dir = tempfile::tempdir().unwrap();
+        fs::write(
+            dir.path().join("Cargo.toml"),
+            r#"
+[package]
+name = "test-guest"
+version = "0.1.0"
+
+[features]
+extra = []
+
+[[bin]]
+name = "feature-gated"
+path = "main.rs"
+required-features = ["extra"]
+"#,
+        )
+        .unwrap();
+        fs::write(dir.path().join("main.rs"), "fn main() {}").unwrap();
+        let pkg = get_package(dir.path());
+        let mut guest_info = GuestInfo::default();
+
+        assert!(
+            guest_methods::<MinGuestListEntry>(&pkg, dir.path(), &guest_info, "release").is_empty()
+        );
+
+        guest_info.options.all_features = true;
+        let methods = guest_methods::<MinGuestListEntry>(&pkg, dir.path(), &guest_info, "release");
+        assert_eq!(methods.len(), 1);
+        assert_eq!(methods[0].name, "feature-gated");
     }
 }
