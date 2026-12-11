@@ -361,6 +361,28 @@ const fn mul(lhs: u32, rhs: u32) -> u32 {
     }
 }
 
+/// Montgomery reduction of a sum of two products of canonical elements,
+/// `o64 = a * b + c * d` with `a, b, c, d < P`.
+///
+/// This lets the extension field multiply share one reduction between two
+/// products. Since `P < 2^31`:
+/// - `o64 <= 2 * (P - 1)^2` and `red * P <= (2^32 - 1) * P`, so
+///   `o64 + red * P <= 16753390616099946495 < 2^64` (no overflow);
+/// - `(o64 + red * P) >> 32 <= 3900702720 < 2 * P`, so one conditional
+///   subtraction gives a canonical result in `[0, P)`.
+#[inline(always)]
+const fn mul_red2(mut o64: u64) -> u32 {
+    let low: u32 = 0u32.wrapping_sub(o64 as u32);
+    let red = M.wrapping_mul(low);
+    o64 += (red as u64).wrapping_mul(P_U64);
+    let ret = (o64 >> 32) as u32;
+    if ret >= P {
+        ret - P
+    } else {
+        ret
+    }
+}
+
 /// Encode to Montgomery form from direct form.
 const fn encode(a: u32) -> u32 {
     mul(R2, a)
@@ -451,7 +473,7 @@ impl field::Elem for ExtElem {
                 tot *= x;
             }
             n /= 2;
-            x *= x;
+            x = x.square();
         }
         tot
     }
@@ -578,6 +600,29 @@ const fn const_ensure_valid(x: Elem) -> Elem {
 }
 
 impl ExtElem {
+    /// Square an [ExtElem]: 8 Montgomery reductions instead of 19 for `x * x`.
+    #[inline(always)]
+    fn square(self) -> Self {
+        let a = self.ensure_valid().0.map(|x| x.ensure_valid().0 as u64);
+        let t0 = add(a[0] as u32, a[0] as u32) as u64;
+        let t1 = add(a[1] as u32, a[1] as u32) as u64;
+        let t2 = add(a[2] as u32, a[2] as u32) as u64;
+        let na2 = mul(NBETA.0, a[2] as u32) as u64;
+        let na3 = mul(NBETA.0, a[3] as u32) as u64;
+        Self([
+            Elem(add(
+                mul_red2(a[0] * a[0] + a[2] * na2),
+                mul(t1 as u32, na3 as u32),
+            )),
+            Elem(mul_red2(t0 * a[1] + t2 * na3)),
+            Elem(add(
+                mul_red2(a[1] * a[1] + a[3] * na3),
+                mul(t0 as u32, a[2] as u32),
+            )),
+            Elem(mul_red2(t0 * a[3] + t1 * a[2])),
+        ])
+    }
+
     /// Explicitly construct an ExtElem from parts.
     pub const fn new(x0: Elem, x1: Elem, x2: Elem, x3: Elem) -> Self {
         Self([
@@ -756,14 +801,30 @@ impl ops::Mul<ExtElem> for Elem {
 impl ops::MulAssign for ExtElem {
     #[inline(always)]
     fn mul_assign(&mut self, rhs: Self) {
-        // Rename the element arrays to something small for readability.
-        let a = &self.0;
-        let b = &rhs.0;
+        // Products are summed in pairs before a single Montgomery reduction
+        // (see `mul_red2`): 11 reductions instead of 19.
+        let a = self.ensure_valid().0.map(|x| x.ensure_valid().0 as u64);
+        let b = rhs.ensure_valid().0.map(|x| x.ensure_valid().0 as u64);
+        let nb1 = mul(NBETA.0, b[1] as u32) as u64;
+        let nb2 = mul(NBETA.0, b[2] as u32) as u64;
+        let nb3 = mul(NBETA.0, b[3] as u32) as u64;
         self.0 = [
-            a[0] * b[0] + NBETA * (a[1] * b[3] + a[2] * b[2] + a[3] * b[1]),
-            a[0] * b[1] + a[1] * b[0] + NBETA * (a[2] * b[3] + a[3] * b[2]),
-            a[0] * b[2] + a[1] * b[1] + a[2] * b[0] + NBETA * (a[3] * b[3]),
-            a[0] * b[3] + a[1] * b[2] + a[2] * b[1] + a[3] * b[0],
+            Elem(add(
+                mul_red2(a[0] * b[0] + a[1] * nb3),
+                mul_red2(a[2] * nb2 + a[3] * nb1),
+            )),
+            Elem(add(
+                mul_red2(a[0] * b[1] + a[1] * b[0]),
+                mul_red2(a[2] * nb3 + a[3] * nb2),
+            )),
+            Elem(add(
+                mul_red2(a[0] * b[2] + a[1] * b[1]),
+                mul_red2(a[2] * b[0] + a[3] * nb3),
+            )),
+            Elem(add(
+                mul_red2(a[0] * b[3] + a[1] * b[2]),
+                mul_red2(a[2] * b[1] + a[3] * b[0]),
+            )),
         ];
     }
 }
@@ -821,6 +882,40 @@ mod tests {
     #[test]
     pub fn ext_field_ops() {
         field::tests::test_ext_field_ops::<ExtElem>();
+    }
+
+    /// The paired-reduction multiply and square must match the schoolbook
+    /// formula with one reduction per product, including when every raw
+    /// limb is `P - 1` (the largest sums `mul_red2` can see).
+    #[test]
+    pub fn ext_mul_square_match_schoolbook() {
+        fn schoolbook(a: ExtElem, b: ExtElem) -> ExtElem {
+            let (a, b) = (a.0, b.0);
+            let nbeta = -Elem::new(11);
+            ExtElem([
+                a[0] * b[0] + nbeta * (a[1] * b[3] + a[2] * b[2] + a[3] * b[1]),
+                a[0] * b[1] + a[1] * b[0] + nbeta * (a[2] * b[3] + a[3] * b[2]),
+                a[0] * b[2] + a[1] * b[1] + a[2] * b[0] + nbeta * (a[3] * b[3]),
+                a[0] * b[3] + a[1] * b[2] + a[2] * b[1] + a[3] * b[0],
+            ])
+        }
+        let raw = [0, 1, 2, P - 2, P - 1];
+        let mut cases: Vec<ExtElem> = Vec::new();
+        for &x in &raw {
+            for &y in &raw {
+                cases.push(ExtElem([Elem(x), Elem(y), Elem(x), Elem(y)]));
+                cases.push(ExtElem([Elem(x), Elem(x), Elem(y), Elem(P - 1)]));
+            }
+        }
+        let mut rng = rand::rngs::SmallRng::seed_from_u64(3);
+        for _ in 0..10_000 {
+            cases.push(ExtElem::random(&mut rng));
+        }
+        for (i, &a) in cases.iter().enumerate() {
+            let b = cases[(i * 7 + 3) % cases.len()];
+            assert_eq!(a * b, schoolbook(a, b));
+            assert_eq!(a.square(), schoolbook(a, a));
+        }
     }
 
     #[test]
