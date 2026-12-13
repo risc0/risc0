@@ -1061,8 +1061,10 @@ fn povw_prove_work_receipt() -> Result<()> {
         .build()
         .unwrap();
 
+    let session = ExecutorImpl::from_elf(env, MULTI_TEST_ELF)?.run()?;
     let opts = ProverOpts::succinct();
-    let prove_info = get_prover_server(&opts)?.prove(env, MULTI_TEST_ELF)?;
+    let prove_info =
+        get_prover_server(&opts)?.prove_session(&VerifierContext::default(), &session)?;
 
     prove_info.receipt.verify(MULTI_TEST_ID)?;
     let work_receipt = prove_info.work_receipt.unwrap();
@@ -1081,6 +1083,44 @@ fn povw_prove_work_receipt() -> Result<()> {
     assert_eq!(work.nonce_max.log, povw_job_id.log);
     assert_eq!(work.nonce_max.job, povw_job_id.job);
     assert!(work.nonce_max.segment > 0);
+
+    // The work reported by the session must match the work proven by the recursion programs.
+    assert_eq!(session.work(), Some(work));
+    Ok(())
+}
+
+// The nonce range on a work claim is inclusive, and segments are numbered from zero. Check that
+// the work receipt produced in dev mode covers exactly the nonces assigned to the segments, as it
+// does when proving.
+#[rstest]
+#[case::single_segment(0, false)]
+#[case::multiple_segments(1 << 17, true)]
+#[test_log::test]
+#[cfg(not(feature = "disable-dev-mode"))]
+fn povw_dev_mode_work_receipt(#[case] cycles: u64, #[case] multiple_segments: bool) -> Result<()> {
+    use crate::{DevModeProver, ProverServer as _};
+
+    let povw_job_id: PovwJobId = rand::random();
+    let env = ExecutorEnv::builder()
+        .write(&MultiTestSpec::BusyLoop { cycles })
+        .unwrap()
+        .segment_limit_po2(16)
+        .povw(povw_job_id)
+        .build()
+        .unwrap();
+    let session = execute_elf(env, MULTI_TEST_ELF)?;
+    assert_eq!(session.segments.len() > 1, multiple_segments);
+
+    let ctx = VerifierContext::default().with_dev_mode(true);
+    let prove_info = DevModeProver::new().prove_session(&ctx, &session)?;
+    let work_receipt = prove_info.work_receipt.unwrap();
+    work_receipt.verify_integrity_with_context(&ctx)?;
+
+    let work = work_receipt.claim().value()?.work.value()?;
+    let last_segment = session.segments.last().unwrap().resolve()?;
+    assert_eq!(work.nonce_min, povw_job_id.nonce(0));
+    assert_eq!(work.nonce_max, povw_job_id.nonce(last_segment.index));
+    assert_eq!(work.value, session.total_cycles);
     Ok(())
 }
 
