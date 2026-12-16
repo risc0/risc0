@@ -263,10 +263,15 @@ impl Session {
     }
 
     /// Returns the work value for this session if PoVW tracking is enabled.
+    ///
+    /// Returns [None] if the session has no segments, as no nonces are consumed.
     pub fn work(&self) -> Option<Work> {
-        self.povw_job_id.map(|povw_job_id| Work {
+        let povw_job_id = self.povw_job_id?;
+        // Segments are numbered from zero and the nonce range is inclusive.
+        let last_segment = self.segments.len().checked_sub(1)?;
+        Some(Work {
             nonce_min: povw_job_id.nonce(0),
-            nonce_max: povw_job_id.nonce(self.segments.len() as u32),
+            nonce_max: povw_job_id.nonce(last_segment as u32),
             value: self.total_cycles,
         })
     }
