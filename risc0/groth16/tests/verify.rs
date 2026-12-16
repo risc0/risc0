@@ -30,4 +30,30 @@ mod tests {
         let verifier = Verifier::from_json(proof, public_inputs, verifying_key).unwrap();
         verifier.verify().unwrap();
     }
+
+    #[test]
+    fn test_reject_out_of_range_coordinates() {
+        const PI_A_X: &str =
+            "19752044163435112998099796779947263139365269296294968520404327719124263547111";
+        // PI_A_X + 2^256 and -PI_A_X are different integers from PI_A_X, and neither fits in an
+        // unsigned 256-bit value, so the proof must not be accepted with them.
+        const PI_A_X_PLUS_2_256: &str =
+            "135544133400751308421670781788635170992635253961935532559861911727037393187047";
+        const NEG_PI_A_X: &str =
+            "-19752044163435112998099796779947263139365269296294968520404327719124263547111";
+
+        for value in [PI_A_X_PLUS_2_256, NEG_PI_A_X] {
+            let verifying_key: VerifyingKeyJson =
+                serde_json::from_str(TEST_VERIFICATION_KEY).unwrap();
+            let proof: ProofJson =
+                serde_json::from_str(&TEST_PROOF.replacen(PI_A_X, value, 1)).unwrap();
+            let public_inputs = PublicInputsJson {
+                values: serde_json::from_str(TEST_PUBLIC_INPUTS).unwrap(),
+            };
+            assert!(
+                Verifier::from_json(proof, public_inputs, verifying_key).is_err(),
+                "coordinate {value} was accepted"
+            );
+        }
+    }
 }

@@ -94,7 +94,7 @@ use core::str::FromStr;
 use anyhow::{anyhow, Error, Result};
 use ark_bn254::{G1Affine, G2Affine};
 use ark_serialize::CanonicalDeserialize;
-use num_bigint::BigInt;
+use num_bigint::{BigInt, Sign};
 
 pub use types::{ProofJson, PublicInputsJson, Seal, VerifyingKeyJson};
 pub use verifier::{verifying_key, Fr, Verifier, VerifyingKey};
@@ -136,27 +136,31 @@ pub(crate) fn from_u256(value: &str) -> Result<Vec<u8>, Error> {
     if let Some(stripped) = value.strip_prefix("0x") {
         from_u256_hex(stripped)
     } else {
-        Ok(to_fixed_array(
-            BigInt::from_str(value)
-                .map_err(|_| anyhow!("conversion from u256 failed"))?
-                .to_bytes_be()
-                .1,
-        )
-        .to_vec())
+        let (sign, bytes) = BigInt::from_str(value)
+            .map_err(|_| anyhow!("conversion from u256 failed"))?
+            .to_bytes_be();
+        if sign == Sign::Minus {
+            return Err(anyhow!("conversion from u256 failed: negative value"));
+        }
+        Ok(to_fixed_array(bytes)?.to_vec())
     }
 }
 
 // Convert the U256 value to a byte array in big-endian format
 pub(crate) fn from_u256_hex(value: &str) -> Result<Vec<u8>, Error> {
     Ok(
-        to_fixed_array(hex::decode(value).map_err(|_| anyhow!("conversion from u256 failed"))?)
+        to_fixed_array(hex::decode(value).map_err(|_| anyhow!("conversion from u256 failed"))?)?
             .to_vec(),
     )
 }
 
-fn to_fixed_array(input: Vec<u8>) -> [u8; 32] {
+fn to_fixed_array(input: Vec<u8>) -> Result<[u8; 32], Error> {
+    if input.len() > 32 {
+        return Err(anyhow!(
+            "conversion from u256 failed: value exceeds 256 bits"
+        ));
+    }
     let mut fixed_array = [0u8; 32];
-    let start = core::cmp::max(32, input.len()) - core::cmp::min(32, input.len());
-    fixed_array[start..].copy_from_slice(&input[input.len().saturating_sub(32)..]);
-    fixed_array
+    fixed_array[32 - input.len()..].copy_from_slice(&input);
+    Ok(fixed_array)
 }
