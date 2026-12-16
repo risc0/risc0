@@ -20,8 +20,8 @@ use docker_generate::DockerFile;
 use tempfile::tempdir;
 
 use crate::{
-    config::GuestInfo, encode_rust_flags, get_env_var, get_package, GuestOptions,
-    RISC0_TARGET_TRIPLE,
+    cargo_feature_args, config::GuestInfo, encode_rust_flags, get_env_var, get_package,
+    GuestOptions, RISC0_TARGET_TRIPLE,
 };
 
 const DOCKER_IGNORE: &str = r#"
@@ -117,7 +117,7 @@ fn create_dockerfile(manifest_path: &Path, temp_dir: &Path, guest_info: &GuestIn
     let encoded_rust_flags = encode_rust_flags(&guest_info.metadata, true);
     let rustflags_env = &[("CARGO_ENCODED_RUSTFLAGS", encoded_rust_flags.as_str())];
 
-    let common_args = vec![
+    let common_args = [
         "--locked",
         "--target",
         RISC0_TARGET_TRIPLE,
@@ -125,22 +125,16 @@ fn create_dockerfile(manifest_path: &Path, temp_dir: &Path, guest_info: &GuestIn
         "$CARGO_MANIFEST_PATH",
     ];
 
-    let mut build_args = common_args.clone();
-    let features_str = guest_info.options.features.join(",");
-    if !guest_info.options.features.is_empty() {
-        build_args.push("--features");
-        build_args.push(&features_str);
-    }
-
     let fetch_cmd = [&["cargo", "+risc0", "fetch"], common_args.as_slice()]
         .concat()
         .join(" ");
-    let build_cmd = [
-        &["cargo", "+risc0", "build", "--release"],
-        build_args.as_slice(),
-    ]
-    .concat()
-    .join(" ");
+    let feature_args = cargo_feature_args(&guest_info.options);
+    let build_cmd = ["cargo", "+risc0", "build", "--release"]
+        .into_iter()
+        .chain(common_args)
+        .chain(feature_args.iter().map(String::as_str))
+        .collect::<Vec<_>>()
+        .join(" ");
 
     let docker_opts = guest_info.options.use_docker.clone().unwrap_or_default();
     let docker_tag = format!(
