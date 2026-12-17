@@ -87,7 +87,8 @@ private:
     coeff->m = unpadded.m;
     coeff->c = unpadded.c;
     coeff->s = unpadded.s;
-    coeff->value = unpadded.value;
+    coeff->_pad = 0;
+    memcpy(coeff->value, &unpadded.value, sizeof(coeff->value));
     return coeff_size;
   }
 

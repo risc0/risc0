@@ -10,10 +10,33 @@
 typedef uint8_t byte;
 #endif
 
-struct coeff_t {
+// coeff_t is filled in by host code, copied to the device as raw bytes and read by
+// witness_into_poly, and it is also the record format of preprocessed_coeffs.bin. Its layout
+// must therefore be the same in the host and the device compilation passes. It used to hold an
+// fr_t, but fr_t is a different type in each pass (blst_256_t on the host, sppark's mont_t on the
+// device), and since sppark 0.1.15 the device fr_t is 32-byte aligned: the device then saw a
+// 64-byte coeff_t while the host and the file used 48 bytes, and the kernel read out of bounds.
+// Keep the value as plain limbs so that the layout does not depend on either fr_t.
+struct __align__(16) coeff_t {
   uint32_t m, c, s;
-  fr_t value;
+  uint32_t _pad;
+  uint32_t value[8];
+
+  __host__ __device__ __forceinline__ fr_t get_value() const {
+    fr_t ret;
+#ifdef __CUDA_ARCH__
+#pragma unroll
+    for (size_t i = 0; i < 8; i++)
+      ret[i] = value[i];
+#else
+    memcpy(&ret, value, sizeof(ret));
+#endif
+    return ret;
+  }
 };
+
+static_assert(sizeof(fr_t) == sizeof(coeff_t::value), "fr_t is expected to be 256 bits");
+static_assert(sizeof(coeff_t) == 48, "coeff_t is the record format of preprocessed_coeffs.bin");
 
 class preprocessed_coeffs {
 private:
@@ -141,11 +164,26 @@ public:
 
     try {
       {
+        if (file_size < 4 * sizeof(size_t)) {
+          throw sppark_error{EINVAL, "preprocessed coeffs file (\"%s\") is too short: ", file_path};
+        }
+
         size_t* ptr = (size_t*)_ptr;
         size_t coeff_count_a = ptr[0];
         size_t coeff_count_b = ptr[1];
         size_t unique_count_a = ptr[2];
         size_t unique_count_b = ptr[3];
+
+        size_t expected_size = 4 * sizeof(size_t) +
+                               (coeff_count_a + coeff_count_b) * sizeof(coeff_t) +
+                               (unique_count_a + unique_count_b) * sizeof(uint32_t);
+        if (file_size != expected_size) {
+          throw sppark_error{EINVAL,
+                             "preprocessed coeffs file (\"%s\") has %zu bytes, expected %zu: ",
+                             file_path,
+                             file_size,
+                             expected_size};
+        }
 
         d_coeffs = gpu_ptr_t<coeff_t>(
             (coeff_t*)gpu.Dmalloc((coeff_count_a + coeff_count_b) * sizeof(coeff_t)));
