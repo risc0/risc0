@@ -63,7 +63,7 @@ __global__ __launch_bounds__(512) void witness_into_poly(fr_t* out,
     for (size_t j = 0; j < coeff_count; j++) {
       coeff = coeffs[start_idx + j];
       fr_t val = witness[coeff.s];
-      fr_t aux = val * coeff.value;
+      fr_t aux = val * coeff.get_value();
       sum += aux;
     }
 
