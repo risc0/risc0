@@ -174,9 +174,31 @@ public:
         size_t unique_count_a = ptr[2];
         size_t unique_count_b = ptr[3];
 
-        size_t expected_size = 4 * sizeof(size_t) +
-                               (coeff_count_a + coeff_count_b) * sizeof(coeff_t) +
-                               (unique_count_a + unique_count_b) * sizeof(uint32_t);
+        // Bound each count by what the file can hold before adding or multiplying,
+        // so that a corrupted header cannot wrap size_t and still match file_size.
+        size_t payload = file_size - 4 * sizeof(size_t);
+        size_t max_coeffs = payload / sizeof(coeff_t);
+        if (coeff_count_a > max_coeffs || coeff_count_b > max_coeffs - coeff_count_a) {
+          throw sppark_error{
+              EINVAL,
+              "preprocessed coeffs file (\"%s\") is too short for %zu + %zu coeffs: ",
+              file_path,
+              coeff_count_a,
+              coeff_count_b};
+        }
+        size_t coeffs_size = (coeff_count_a + coeff_count_b) * sizeof(coeff_t);
+        size_t max_indices = (payload - coeffs_size) / sizeof(uint32_t);
+        if (unique_count_a > max_indices || unique_count_b > max_indices - unique_count_a) {
+          throw sppark_error{
+              EINVAL,
+              "preprocessed coeffs file (\"%s\") is too short for %zu + %zu indices: ",
+              file_path,
+              unique_count_a,
+              unique_count_b};
+        }
+
+        size_t expected_size =
+            4 * sizeof(size_t) + coeffs_size + (unique_count_a + unique_count_b) * sizeof(uint32_t);
         if (file_size != expected_size) {
           throw sppark_error{EINVAL,
                              "preprocessed coeffs file (\"%s\") has %zu bytes, expected %zu: ",
