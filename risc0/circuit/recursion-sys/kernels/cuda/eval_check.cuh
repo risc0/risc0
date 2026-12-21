@@ -16,4 +16,4 @@
 
 constexpr size_t INV_RATE = 4;
 
-__constant__ FpExt poly_mix[158];
+__constant__ FpExt poly_mix[160];

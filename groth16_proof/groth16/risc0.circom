@@ -42,6 +42,21 @@ template valid_baby_bear() {
   high_bits_eq4 * low_bits === 0;
 }
 
+// Constrain each of the N signals of in to be a canonical Baby Bear field element,
+// i.e. less than P.  Used for the field elements read from the proof, which are
+// otherwise unconstrained inputs.
+template valid_baby_bears(N) {
+  signal input in[N];
+  component bits[N];
+  component vbb[N];
+  for (var i = 0; i < N; i++) {
+    bits[i] = to_bits_exact(31);
+    bits[i].in <== in[i];
+    vbb[i] = valid_baby_bear();
+    vbb[i].in <== bits[i].out;
+  }
+}
+
 // Normalize a Baby Bear field element to be less than P.
 // signal in is an element with value at most N bits in size.
 // signal out is the normalized representative field element.

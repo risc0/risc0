@@ -1740,12 +1740,11 @@ struct PoseidonStateLayout {
   NondetExtRegLayout zcheck;
 };
 using ArgU16Layout24LayoutArray = std::array<ArgU16Layout, 24>;
-using ArgU8Layout2LayoutArray = std::array<ArgU8Layout, 2>;
 struct _Arguments_Poseidon0StateLayout {
   MemoryArgLayout16LayoutArray memoryArg;
   CycleArgLayout8LayoutArray cycleArg;
   ArgU16Layout24LayoutArray argU16;
-  ArgU8Layout2LayoutArray argU8;
+  ArgU8Layout3LayoutArray argU8;
 };
 struct PoseidonEntry_SuperArm0Layout {
   PoseidonStateLayout _super;
@@ -1830,6 +1829,7 @@ struct Poseidon0StateArm0Layout {
   ArgU16Layout _extra35;
   ArgU8Layout _extra36;
   ArgU8Layout _extra37;
+  ArgU8Layout _extra38;
 };
 struct ReadElemLayout {
   MemoryReadLayout elem32;
@@ -1867,6 +1867,7 @@ struct Poseidon0StateArm1Layout {
   ArgU16Layout _extra23;
   ArgU8Layout _extra24;
   ArgU8Layout _extra25;
+  ArgU8Layout _extra26;
 };
 using NondetRegLayout3LayoutArray = std::array<NondetRegLayout, 3>;
 struct OneHot_3_Layout {
@@ -1949,6 +1950,7 @@ struct Poseidon0StateArm2Layout {
   ArgU16Layout _extra23;
   ArgU8Layout _extra24;
   ArgU8Layout _extra25;
+  ArgU8Layout _extra26;
 };
 struct Poseidon0StateArm3Layout {
   PoseidonStateLayout _super;
@@ -2002,6 +2004,7 @@ struct Poseidon0StateArm3Layout {
   ArgU16Layout _extra47;
   ArgU8Layout _extra48;
   ArgU8Layout _extra49;
+  ArgU8Layout _extra50;
 };
 struct Poseidon0StateArm4Layout {
   PoseidonStateLayout _super;
@@ -2055,6 +2058,7 @@ struct Poseidon0StateArm4Layout {
   ArgU16Layout _extra47;
   ArgU8Layout _extra48;
   ArgU8Layout _extra49;
+  ArgU8Layout _extra50;
 };
 struct PoseidonCheckOut__0_SuperLayout {
   ReadElemLayout goal;
@@ -2121,7 +2125,6 @@ struct PoseidonStoreOutLayout {
   PoseidonStateLayout _super;
   PoseidonStoreOut__0_SuperLayout8LayoutArray _1;
   IsZeroLayout isNormal;
-  NondetExtRegLayout extInv;
 };
 struct PoseidonDoOut_SuperLayout {
   PoseidonStateLayout _super;
@@ -2141,6 +2144,7 @@ struct Poseidon0StateArm5Layout {
   PoseidonDoOutLayout _super;
   ArgU8Layout _extra0;
   ArgU8Layout _extra1;
+  ArgU8Layout _extra2;
 };
 struct PoseidonPaging_SuperLayout {
   PoseidonStateLayout _super;
@@ -2156,19 +2160,19 @@ struct IsU24Layout {
   NondetU8RegLayout _0;
 };
 using ArgU8Layout1LayoutArray = std::array<ArgU8Layout, 1>;
-struct _Arguments_PoseidonPaging__1Layout {
+struct _Arguments_PoseidonPaging__2Layout {
   ArgU16Layout1LayoutArray argU16;
   ArgU8Layout1LayoutArray argU8;
 };
-struct PoseidonPaging__1Arm0_SuperLayout {
+struct PoseidonPaging__2Arm0_SuperLayout {
   IsU24Layout _0;
 };
-struct PoseidonPaging__1Arm1_SuperLayout {
+struct PoseidonPaging__2Arm1_SuperLayout {
   IsU24Layout _0;
 };
-struct PoseidonPaging__1Layout {
-  PoseidonPaging__1Arm0_SuperLayout arm0;
-  PoseidonPaging__1Arm1_SuperLayout arm1;
+struct PoseidonPaging__2Layout {
+  PoseidonPaging__2Arm0_SuperLayout arm0;
+  PoseidonPaging__2Arm1_SuperLayout arm1;
 };
 struct PoseidonPagingLayout {
   PoseidonPaging_SuperLayout _super;
@@ -2176,9 +2180,10 @@ struct PoseidonPagingLayout {
   NondetRegLayout curMode;
   OneHot_6_Layout modeSplit;
   IsU24Layout _0;
-  _Arguments_PoseidonPaging__1Layout _arguments_PoseidonPaging__1;
-  PoseidonPaging__1Layout _3;
-  NondetRegLayout _4;
+  IsU24Layout _1;
+  _Arguments_PoseidonPaging__2Layout _arguments_PoseidonPaging__2;
+  PoseidonPaging__2Layout _4;
+  NondetRegLayout _5;
 };
 struct Poseidon0StateArm6Layout {
   PoseidonPagingLayout _super;
@@ -2227,7 +2232,6 @@ struct Poseidon0StateArm6Layout {
   ArgU16Layout _extra42;
   ArgU16Layout _extra43;
   ArgU16Layout _extra44;
-  ArgU16Layout _extra45;
 };
 struct PoseidonStoreState__0_SuperLayout {
   FieldToWordLayout ftw;
@@ -2242,6 +2246,7 @@ struct Poseidon0StateArm7Layout {
   PoseidonStoreStateLayout _super;
   ArgU8Layout _extra0;
   ArgU8Layout _extra1;
+  ArgU8Layout _extra2;
 };
 struct Poseidon0StateLayout {
   PoseidonStateLayout _super;

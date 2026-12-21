@@ -15,11 +15,13 @@
 use std::rc::Rc;
 
 use risc0_binfmt::{MemoryImage, Program};
+use risc0_circuit_rv32im_sys::RawPreflightCycle;
 use risc0_zkp::field::Elem;
 use test_log::test;
 
 use crate::{
     execute::{
+        platform::{major, CycleState},
         testutil::{self, NullSyscall, DEFAULT_SESSION_LIMIT},
         DEFAULT_SEGMENT_LIMIT_PO2,
     },
@@ -181,6 +183,84 @@ fn total_cycles_mismatch_fails() {
         match WitnessGenerator::new(&hal, &circuit_hal, results, mode) {
             Ok(_) => panic!("witgen accepted totalCycles = {claimed} ({mode:?})"),
             Err(err) => tracing::debug!("expected failure ({claimed}, {mode:?}): {err:#}"),
+        }
+    }
+}
+
+/// Each paging mode accepts only its own range of indexes into the merkle tree of memory: nodes
+/// are `[1, 2^22)`, pages (the leaves) are `[2^22, 2^23)`, and the two "done" cycles are pinned to
+/// `2^23` (load) and `0` (store). An index outside the range for its mode aliases memory which
+/// belongs to another index, letting a word be paged out twice, which breaks the memory argument.
+///
+/// Every tampered index below still satisfies the ordering check against the previous index
+/// (increasing on load, decreasing on store), so the range check is what must reject it, and it
+/// must do so on the paging cycle itself rather than on a later cycle.
+#[test]
+fn paging_idx_out_of_range_fails() {
+    const NODES: u32 = 1 << 22;
+    const PAGING_MINOR: u8 = (CycleState::PoseidonPaging as u32 % 8) as u8;
+
+    let image = MemoryImage::new_kernel(testutil::kernel::basic());
+    let result = testutil::execute(
+        image,
+        DEFAULT_SEGMENT_LIMIT_PO2,
+        MAX_INSN_CYCLES,
+        DEFAULT_SESSION_LIMIT,
+        &NullSyscall,
+        None,
+    )
+    .unwrap();
+    let segment = result.segments.first().unwrap();
+
+    let suite = risc0_zkp::core::hash::poseidon2::Poseidon2HashSuite::new_suite();
+    let hal = risc0_zkp::hal::cpu::CpuHal::new(suite);
+    let circuit_hal = crate::prove::hal::cpu::CpuCircuitHal;
+    let mut rng = rand::rng();
+    let rand_z = ExtVal::random(&mut rng);
+
+    // Sanity check: the honest indexes are accepted, and are within the range for their mode.
+    let honest = PreflightResults::new(segment, rand_z).unwrap();
+    WitnessGenerator::new(&hal, &circuit_hal, honest.clone(), StepMode::SeqForward).unwrap();
+    let is_paging =
+        |cycle: &RawPreflightCycle| cycle.major == major::POSEIDON0 && cycle.minor == PAGING_MINOR;
+    for cycle in honest.trace.cycles.iter().filter(|c| is_paging(c)) {
+        let range = match cycle.machine_mode {
+            0 | 4 => 1..NODES,
+            1 | 3 => NODES..2 * NODES,
+            2 => 2 * NODES..2 * NODES + 1,
+            5 => 0..1,
+            mode => panic!("unexpected paging mode {mode}"),
+        };
+        assert!(range.contains(&cycle.paging_idx), "{cycle:?}");
+    }
+
+    // (mode, tampered index) for the first paging cycle of each mode.
+    for (mode, bad_idx) in [
+        (0, NODES),         // LoadNode with the index of a page
+        (1, 2 * NODES),     // LoadPage past the last page
+        (2, 2 * NODES + 1), // LoadDone not at the end
+        (3, NODES - 1),     // StorePage with the index of a node
+        (4, 0),             // StoreNode below the root
+    ] {
+        let mut results = honest.clone();
+        let (row, cycle) = results
+            .trace
+            .cycles
+            .iter_mut()
+            .enumerate()
+            .find(|(_, cycle)| is_paging(cycle) && cycle.machine_mode == mode)
+            .unwrap_or_else(|| panic!("no paging cycle with mode {mode}"));
+        tracing::debug!("mode {mode}: row {row}, {} -> {bad_idx}", cycle.paging_idx);
+        cycle.paging_idx = bad_idx;
+
+        match WitnessGenerator::new(&hal, &circuit_hal, results, StepMode::SeqForward) {
+            Ok(_) => panic!("witgen accepted paging index {bad_idx} in mode {mode}"),
+            Err(err) => {
+                // The range check is a lookup, so its failure is a table error. Without the
+                // range check, the failure would instead be a memory mismatch on the next cycle.
+                let msg = format!("{err:#}");
+                assert!(msg.contains("u8/16 table error"), "mode {mode}: {msg}");
+            }
         }
     }
 }
