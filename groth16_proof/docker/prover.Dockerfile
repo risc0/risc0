@@ -52,8 +52,8 @@ FROM golang:1.23-bookworm AS gnark
 WORKDIR /usr/src/gnark
 
 # Download the proving key and copy the generated constraint system
-ADD --checksum=sha256:b69993d9dbb22e6c064b1f1b75da6e176c983e23d9b308664b91188f0479abf8 \
-  https://artifacts.risczero.net/zkey/2026-10-20.1/stark_verify_final.zkey.gz groth16/stark_verify_final.zkey.gz
+ADD --checksum=sha256:044edf818e800ff8c844b3fb70f885a1f13da7b50d60460a441c8cdbab37b1d9 \
+  https://artifacts.risczero.net/zkey/2026-12-01.1/stark_verify_final.zkey.gz groth16/stark_verify_final.zkey.gz
 COPY --from=circom /usr/src/groth16/stark_verify.r1cs groth16/stark_verify.r1cs
 
 # Pre-download Go modules for cache efficiency

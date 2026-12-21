@@ -7048,76 +7048,72 @@ Val x12 = (arg1_0.hasState._super * Val(23));
 // builtin Sub
 // PoseidonStoreOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:311)
 Val x13 = (Val(1) - arg1_0.hasState._super);
-// builtin ExtInv
-// PoseidonStoreOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:312)
-ExtVal x14 = inv_0(arg1_0.zcheck._super);
-NondetExtRegStruct x15 = exec_NondetExtReg(ctx,x14, LAYOUT_LOOKUP(layout2, extInv));
 // PoseidonOpDef(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:8)
 // GetDef(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:72)
-// PoseidonStoreOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:313)
-PoseidonOpDefStruct x16 = PoseidonOpDefStruct{
+// PoseidonStoreOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:312)
+PoseidonOpDefStruct x14 = PoseidonOpDefStruct{
   .hasState = arg1_0.hasState._super,   .stateAddr = arg1_0.stateAddr._super,   .bufOutAddr = arg1_0.bufOutAddr._super,   .isElem = arg1_0.isElem._super,   .checkOut = arg1_0.checkOut._super,   .loadTxType = arg1_0.loadTxType._super};
 // PoseidonStoreOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:300)
-Val24Array x17 = Val24Array{arg1_0.inner[0]._super, arg1_0.inner[1]._super, arg1_0.inner[2]._super, arg1_0.inner[3]._super, arg1_0.inner[4]._super, arg1_0.inner[5]._super, arg1_0.inner[6]._super, arg1_0.inner[7]._super, arg1_0.inner[8]._super, arg1_0.inner[9]._super, arg1_0.inner[10]._super, arg1_0.inner[11]._super, arg1_0.inner[12]._super, arg1_0.inner[13]._super, arg1_0.inner[14]._super, arg1_0.inner[15]._super, arg1_0.inner[16]._super, arg1_0.inner[17]._super, arg1_0.inner[18]._super, arg1_0.inner[19]._super, arg1_0.inner[20]._super, arg1_0.inner[21]._super, arg1_0.inner[22]._super, arg1_0.inner[23]._super};
-// PoseidonStoreOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:313)
-PoseidonStateStruct x18 = exec_PoseidonState(ctx,x16, (x12 + (x13 * x11)), Val(0), Val(0), Val(0), arg1_0.mode._super, x17, ExtVal(0, 0, 0, 0), LAYOUT_LOOKUP(layout2, _super));
-return x18;
+Val24Array x15 = Val24Array{arg1_0.inner[0]._super, arg1_0.inner[1]._super, arg1_0.inner[2]._super, arg1_0.inner[3]._super, arg1_0.inner[4]._super, arg1_0.inner[5]._super, arg1_0.inner[6]._super, arg1_0.inner[7]._super, arg1_0.inner[8]._super, arg1_0.inner[9]._super, arg1_0.inner[10]._super, arg1_0.inner[11]._super, arg1_0.inner[12]._super, arg1_0.inner[13]._super, arg1_0.inner[14]._super, arg1_0.inner[15]._super, arg1_0.inner[16]._super, arg1_0.inner[17]._super, arg1_0.inner[18]._super, arg1_0.inner[19]._super, arg1_0.inner[20]._super, arg1_0.inner[21]._super, arg1_0.inner[22]._super, arg1_0.inner[23]._super};
+// PoseidonStoreOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:312)
+PoseidonStateStruct x16 = exec_PoseidonState(ctx,x14, (x12 + (x13 * x11)), Val(0), Val(0), Val(0), arg1_0.mode._super, x15, ExtVal(0, 0, 0, 0), LAYOUT_LOOKUP(layout2, _super));
+return x16;
 }
 __device__ PoseidonStateStruct exec_PoseidonDoOut(ExecContext& ctx,NondetRegStruct arg0, PoseidonStateStruct arg1_0, BoundLayout<PoseidonDoOutLayout> layout2)   {
 // builtin Sub
-// PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)
+// PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)
 Val x3 = (Val(1) - arg1_0.checkOut._super);
 PoseidonStateStruct x4;
 if (to_size_t(arg1_0.checkOut._super)) {
 PoseidonStateStruct x5 = exec_PoseidonCheckOut(ctx,arg0, arg1_0, LAYOUT_LOOKUP(layout2, _super.arm0._super));
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra0.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra0.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra0.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra1.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra1.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra1.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra2.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra2.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra2.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra3.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra3.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra3.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra4.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra4.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra4.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra5.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra5.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra5.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra6.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra6.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra6.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra7.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra7.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra7.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra8.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra8.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra8.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra9.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra9.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra9.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra10.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra10.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra10.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra11.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra11.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra11.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra12.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra12.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra12.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra13.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra13.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra13.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra14.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra14.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra14.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra15.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra15.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra15.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra16.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra16.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra16.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra17.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra17.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra17.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra18.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra18.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra18.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra19.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra19.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra19.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra20.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra20.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra20.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra21.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra21.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra21.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra22.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra22.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra22.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 STORE(LAYOUT_LOOKUP(layout2, _super.arm0._extra23.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra23.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, _super.arm0._extra23.count._super), 0), "PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)");
 x4 = x5;
 } else if (to_size_t(x3)) {
 PoseidonStateStruct x6 = exec_PoseidonStoreOut(ctx,arg0, arg1_0, LAYOUT_LOOKUP(layout2, _super.arm1));
@@ -7129,12 +7125,12 @@ PoseidonStateStruct x7 = back_PoseidonState(ctx,0, LAYOUT_LOOKUP(layout2, _super
 return x7;
 }
 __device__ PoseidonStateStruct exec_PoseidonStoreState(ExecContext& ctx,NondetRegStruct arg0, PoseidonStateStruct arg1_0, BoundLayout<PoseidonStoreStateLayout> layout2)   {
-// PoseidonStoreState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:321)
+// PoseidonStoreState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:320)
 PoseidonStoreState__0Struct8Array x3 = map(Val8Array{Val(0), Val(1), Val(2), Val(3), Val(4), Val(5), Val(6), Val(7)}, LAYOUT_LOOKUP(layout2, _1), ([&](Val8Array::value_type x4, BoundLayout<PoseidonStoreState__0_SuperLayout8LayoutArray::value_type> x5) {
-// PoseidonStoreState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:322)
+// PoseidonStoreState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:321)
 FieldToWordStruct x6 = exec_FieldToWord(ctx,arg1_0.inner[to_size_t((x4 + Val(16)))]._super, LAYOUT_LOOKUP(x5, ftw));
 // builtin Add
-// PoseidonStoreState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:323)
+// PoseidonStoreState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:322)
 Val x7 = (arg1_0.stateAddr._super + x4);
 MemoryWriteStruct x8 = exec_MemoryWrite(ctx,arg0, x7, x6.ret, LAYOUT_LOOKUP(x5, mw));
 return PoseidonStoreState__0Struct{
@@ -7143,683 +7139,709 @@ return PoseidonStoreState__0Struct{
 }));
 // PoseidonOpDef(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:8)
 // GetDef(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:72)
-// PoseidonStoreState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:327)
+// PoseidonStoreState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:326)
 PoseidonOpDefStruct x9 = PoseidonOpDefStruct{
   .hasState = arg1_0.hasState._super,   .stateAddr = arg1_0.stateAddr._super,   .bufOutAddr = arg1_0.bufOutAddr._super,   .isElem = arg1_0.isElem._super,   .checkOut = arg1_0.checkOut._super,   .loadTxType = arg1_0.loadTxType._super};
-// PoseidonStoreState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:320)
+// PoseidonStoreState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:319)
 Val24Array x10 = Val24Array{arg1_0.inner[0]._super, arg1_0.inner[1]._super, arg1_0.inner[2]._super, arg1_0.inner[3]._super, arg1_0.inner[4]._super, arg1_0.inner[5]._super, arg1_0.inner[6]._super, arg1_0.inner[7]._super, arg1_0.inner[8]._super, arg1_0.inner[9]._super, arg1_0.inner[10]._super, arg1_0.inner[11]._super, arg1_0.inner[12]._super, arg1_0.inner[13]._super, arg1_0.inner[14]._super, arg1_0.inner[15]._super, arg1_0.inner[16]._super, arg1_0.inner[17]._super, arg1_0.inner[18]._super, arg1_0.inner[19]._super, arg1_0.inner[20]._super, arg1_0.inner[21]._super, arg1_0.inner[22]._super, arg1_0.inner[23]._super};
-// PoseidonStoreState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:327)
+// PoseidonStoreState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:326)
 PoseidonStateStruct x11 = exec_PoseidonState(ctx,x9, Val(48), Val(0), Val(0), Val(0), arg1_0.mode._super, x10, ExtVal(0, 0, 0, 0), LAYOUT_LOOKUP(layout2, _super));
 return x11;
 }
 __device__ IsU24Struct exec_IsU24(ExecContext& ctx,Val arg0, BoundLayout<IsU24Layout> layout1)   {
-// IsU24(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:341)
+// IsU24(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:340)
 NondetU16RegStruct x2 = exec_NondetU16Reg(ctx,bitAnd(arg0, Val(65535)), LAYOUT_LOOKUP(layout1, low16));
-// IsU24(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:342)
+// IsU24(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:341)
 U8RegStruct x3 = exec_U8Reg(ctx,((arg0 - x2._super._super) * Val(2013235201)), LAYOUT_LOOKUP(layout1, _0));
 return IsU24Struct{
 };
 }
 __device__ PoseidonStateStruct exec_PoseidonPagingLoadNode(ExecContext& ctx,NondetRegStruct arg0, Val arg1_0, BoundLayout<PoseidonStateLayout> layout2)   {
 // PoseidonOpDef(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:8)
-// PoseidonPagingLoadNode(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:346)
+// PoseidonPagingLoadNode(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:345)
 PoseidonOpDefStruct x3 = PoseidonOpDefStruct{
   .hasState = Val(0),   .stateAddr = Val(0),   .bufOutAddr = (Val(1140850688) - (arg1_0 * Val(8))),   .isElem = Val(1),   .checkOut = Val(1),   .loadTxType = Val(1)};
 // builtin Mul
-// NodeIdxToAddr(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:338)
-// PoseidonPagingLoadNode(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:358)
+// NodeIdxToAddr(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:337)
+// PoseidonPagingLoadNode(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:357)
 Val x4 = (((arg1_0 * Val(2)) + Val(1)) * Val(8));
-// PoseidonPagingLoadNode(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:354)
+// PoseidonPagingLoadNode(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:353)
 PoseidonStateStruct x5 = exec_PoseidonState(ctx,x3, Val(18), Val(0), (Val(1140850688) - x4), Val(1), Val(0), Val24Array{Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0)}, ExtVal(0, 0, 0, 0), layout2);
 return x5;
 }
 __device__ PoseidonStateStruct exec_PoseidonPagingLoadPage(ExecContext& ctx,NondetRegStruct arg0, Val arg1_0, BoundLayout<PoseidonStateLayout> layout2)   {
 // PoseidonOpDef(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:8)
-// PoseidonPagingLoadPage(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:368)
+// PoseidonPagingLoadPage(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:367)
 PoseidonOpDefStruct x3 = PoseidonOpDefStruct{
   .hasState = Val(0),   .stateAddr = Val(0),   .bufOutAddr = (Val(1140850688) - (arg1_0 * Val(8))),   .isElem = Val(0),   .checkOut = Val(1),   .loadTxType = Val(1)};
-// PoseidonPagingLoadPage(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:376)
+// PoseidonPagingLoadPage(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:375)
 PoseidonStateStruct x4 = exec_PoseidonState(ctx,x3, Val(18), Val(0), ((arg1_0 - Val(4194304)) * Val(256)), Val(32), Val(1), Val24Array{Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0)}, ExtVal(0, 0, 0, 0), layout2);
 return x4;
 }
 __device__ PoseidonStateStruct exec_PoseidonPagingLoadDone(ExecContext& ctx,BoundLayout<PoseidonStateLayout> layout0)   {
-// PoseidonPagingLoadDone(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:390)
+// PoseidonPagingLoadDone(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:389)
 PoseidonStateStruct x1 = exec_PoseidonState(ctx,PoseidonOpDefStruct{
   .hasState = Val(0),   .stateAddr = Val(0),   .bufOutAddr = Val(1073741824),   .isElem = Val(0),   .checkOut = Val(0),   .loadTxType = Val(0)}, Val(1), Val(0), Val(0), Val(0), Val(2), Val24Array{Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0)}, ExtVal(0, 0, 0, 0), layout0);
 return x1;
 }
 __device__ PoseidonStateStruct exec_PoseidonPagingStoreNode(ExecContext& ctx,NondetRegStruct arg0, Val arg1_0, BoundLayout<PoseidonStateLayout> layout2)   {
 // PoseidonOpDef(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:8)
-// PoseidonPagingStoreNode(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:394)
+// PoseidonPagingStoreNode(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:393)
 PoseidonOpDefStruct x3 = PoseidonOpDefStruct{
   .hasState = Val(0),   .stateAddr = Val(0),   .bufOutAddr = (Val(1140850688) - (arg1_0 * Val(8))),   .isElem = Val(1),   .checkOut = Val(0),   .loadTxType = Val(2)};
 // builtin Mul
-// NodeIdxToAddr(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:338)
-// PoseidonPagingStoreNode(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:406)
+// NodeIdxToAddr(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:337)
+// PoseidonPagingStoreNode(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:405)
 Val x4 = (((arg1_0 * Val(2)) + Val(1)) * Val(8));
-// PoseidonPagingStoreNode(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:402)
+// PoseidonPagingStoreNode(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:401)
 PoseidonStateStruct x5 = exec_PoseidonState(ctx,x3, Val(18), Val(0), (Val(1140850688) - x4), Val(1), Val(4), Val24Array{Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0)}, ExtVal(0, 0, 0, 0), layout2);
 return x5;
 }
 __device__ PoseidonStateStruct exec_PoseidonPagingStorePage(ExecContext& ctx,NondetRegStruct arg0, Val arg1_0, BoundLayout<PoseidonStateLayout> layout2)   {
 // PoseidonOpDef(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:8)
-// PoseidonPagingStorePage(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:416)
+// PoseidonPagingStorePage(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:415)
 PoseidonOpDefStruct x3 = PoseidonOpDefStruct{
   .hasState = Val(0),   .stateAddr = Val(0),   .bufOutAddr = (Val(1140850688) - (arg1_0 * Val(8))),   .isElem = Val(0),   .checkOut = Val(0),   .loadTxType = Val(2)};
-// PoseidonPagingStorePage(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:424)
+// PoseidonPagingStorePage(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:423)
 PoseidonStateStruct x4 = exec_PoseidonState(ctx,x3, Val(18), Val(0), ((arg1_0 - Val(4194304)) * Val(256)), Val(32), Val(3), Val24Array{Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0)}, ExtVal(0, 0, 0, 0), layout2);
 return x4;
 }
 __device__ PoseidonStateStruct exec_PoseidonPagingStoreDone(ExecContext& ctx,BoundLayout<PoseidonStateLayout> layout0)   {
-// PoseidonPagingStoreDone(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:438)
+// PoseidonPagingStoreDone(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:437)
 PoseidonStateStruct x1 = exec_PoseidonState(ctx,PoseidonOpDefStruct{
   .hasState = Val(0),   .stateAddr = Val(0),   .bufOutAddr = Val(1140850688),   .isElem = Val(0),   .checkOut = Val(0),   .loadTxType = Val(0)}, Val(5), Val(0), Val(0), Val(0), Val(5), Val24Array{Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0)}, ExtVal(0, 0, 0, 0), layout0);
 return x1;
 }
 __device__ PoseidonStateStruct exec_PoseidonPaging(ExecContext& ctx,NondetRegStruct arg0, Val arg1_0, PoseidonStateStruct arg2_0, BoundLayout<PoseidonPagingLayout> layout3)   {
 // builtin Sub
-// NodeAddrToIdx(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:337)
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:442)
+// NodeAddrToIdx(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:336)
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:441)
 Val x4 = (Val(1140850688) - arg2_0.bufOutAddr._super);
 // builtin Mul
 // Div(<preamble>:19)
 Val x5 = (x4 * Val(1761607681));
-// nextPagingIdx(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:335)
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:443)
+// nextPagingIdx(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:334)
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:442)
 auto [x6, x7] = INVOKE_EXTERN(ctx,nextPagingIdx);
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:444)
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:443)
 NondetRegStruct x8 = exec_NondetReg(ctx,x6, LAYOUT_LOOKUP(layout3, curIdx));
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:445)
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:444)
 NondetRegStruct x9 = exec_NondetReg(ctx,x7, LAYOUT_LOOKUP(layout3, curMode));
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:446)
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:445)
 OneHot_6_Struct x10 = exec_OneHot_6_(ctx,x9._super, LAYOUT_LOOKUP(layout3, modeSplit));
 // builtin Add
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:447)
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:446)
 Val x11 = (x10._super[0]._super + x10._super[1]._super);
 Val x12 = (x11 + x10._super[2]._super);
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:448)
-IsU24Struct x13 = exec_IsU24(ctx,x8._super, LAYOUT_LOOKUP(layout3, _0));
-// builtin Component
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:449)
-ComponentStruct x14 = ComponentStruct{
-};
-ComponentStruct x15;
-if (to_size_t(x12)) {
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:451)
-IsU24Struct x16 = exec_IsU24(ctx,(x8._super - (x5 + Val(1))), LAYOUT_LOOKUP(layout3, _3.arm0._0));
-x15 = x14;
-} else if (to_size_t((Val(1) - x12))) {
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:454)
-IsU24Struct x17 = exec_IsU24(ctx,((x5 - Val(1)) - x8._super), LAYOUT_LOOKUP(layout3, _3.arm1._0));
-x15 = x14;
-} else {
-   assert(0 && "Reached unreachable mux arm");
-}
 // PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:457)
-NondetRegStruct x18 = exec_BitReg(ctx,(x9._super - arg1_0), LAYOUT_LOOKUP(layout3, _4));
-PoseidonStateStruct x19;
-if (to_size_t(x10._super[0]._super)) {
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:459)
-PoseidonStateStruct x20 = exec_PoseidonPagingLoadNode(ctx,arg0, x8._super, LAYOUT_LOOKUP(layout3, _super.arm0));
-x19 = x20;
-} else if (to_size_t(x10._super[1]._super)) {
+Val x13 = (x10._super[0]._super + x10._super[4]._super);
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:458)
+Val x14 = (x10._super[1]._super + x10._super[3]._super);
+// builtin Mul
 // PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:460)
-PoseidonStateStruct x21 = exec_PoseidonPagingLoadPage(ctx,arg0, x8._super, LAYOUT_LOOKUP(layout3, _super.arm1));
-x19 = x21;
-} else if (to_size_t(x10._super[2]._super)) {
+Val x15 = (x10._super[2]._super * Val(8388608));
+// builtin Add
 // PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:461)
-PoseidonStateStruct x22 = exec_PoseidonPagingLoadDone(ctx,LAYOUT_LOOKUP(layout3, _super.arm2));
-x19 = x22;
-} else if (to_size_t(x10._super[3]._super)) {
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:462)
-PoseidonStateStruct x23 = exec_PoseidonPagingStorePage(ctx,arg0, x8._super, LAYOUT_LOOKUP(layout3, _super.arm3));
-x19 = x23;
-} else if (to_size_t(x10._super[4]._super)) {
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:463)
-PoseidonStateStruct x24 = exec_PoseidonPagingStoreNode(ctx,arg0, x8._super, LAYOUT_LOOKUP(layout3, _super.arm4));
-x19 = x24;
-} else if (to_size_t(x10._super[5]._super)) {
+Val x16 = (((x13 * Val(4194303)) + (x14 * Val(8388607))) + x15);
+// builtin Sub
 // PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:464)
-PoseidonStateStruct x25 = exec_PoseidonPagingStoreDone(ctx,LAYOUT_LOOKUP(layout3, _super.arm5));
-x19 = x25;
+Val x17 = (x8._super - ((x13 + (x14 * Val(4194304))) + x15));
+IsU24Struct x18 = exec_IsU24(ctx,x17, LAYOUT_LOOKUP(layout3, _0));
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:465)
+IsU24Struct x19 = exec_IsU24(ctx,(x16 - x8._super), LAYOUT_LOOKUP(layout3, _1));
+// builtin Component
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:466)
+ComponentStruct x20 = ComponentStruct{
+};
+ComponentStruct x21;
+if (to_size_t(x12)) {
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:468)
+IsU24Struct x22 = exec_IsU24(ctx,(x8._super - (x5 + Val(1))), LAYOUT_LOOKUP(layout3, _4.arm0._0));
+x21 = x20;
+} else if (to_size_t((Val(1) - x12))) {
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:471)
+IsU24Struct x23 = exec_IsU24(ctx,((x5 - Val(1)) - x8._super), LAYOUT_LOOKUP(layout3, _4.arm1._0));
+x21 = x20;
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:458)
-PoseidonStateStruct x26 = back_PoseidonState(ctx,0, LAYOUT_LOOKUP(layout3, _super._super));
-return x26;
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:474)
+NondetRegStruct x24 = exec_BitReg(ctx,(x9._super - arg1_0), LAYOUT_LOOKUP(layout3, _5));
+PoseidonStateStruct x25;
+if (to_size_t(x10._super[0]._super)) {
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:476)
+PoseidonStateStruct x26 = exec_PoseidonPagingLoadNode(ctx,arg0, x8._super, LAYOUT_LOOKUP(layout3, _super.arm0));
+x25 = x26;
+} else if (to_size_t(x10._super[1]._super)) {
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:477)
+PoseidonStateStruct x27 = exec_PoseidonPagingLoadPage(ctx,arg0, x8._super, LAYOUT_LOOKUP(layout3, _super.arm1));
+x25 = x27;
+} else if (to_size_t(x10._super[2]._super)) {
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:478)
+PoseidonStateStruct x28 = exec_PoseidonPagingLoadDone(ctx,LAYOUT_LOOKUP(layout3, _super.arm2));
+x25 = x28;
+} else if (to_size_t(x10._super[3]._super)) {
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:479)
+PoseidonStateStruct x29 = exec_PoseidonPagingStorePage(ctx,arg0, x8._super, LAYOUT_LOOKUP(layout3, _super.arm3));
+x25 = x29;
+} else if (to_size_t(x10._super[4]._super)) {
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:480)
+PoseidonStateStruct x30 = exec_PoseidonPagingStoreNode(ctx,arg0, x8._super, LAYOUT_LOOKUP(layout3, _super.arm4));
+x25 = x30;
+} else if (to_size_t(x10._super[5]._super)) {
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:481)
+PoseidonStateStruct x31 = exec_PoseidonPagingStoreDone(ctx,LAYOUT_LOOKUP(layout3, _super.arm5));
+x25 = x31;
+} else {
+   assert(0 && "Reached unreachable mux arm");
+}
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:475)
+PoseidonStateStruct x32 = back_PoseidonState(ctx,0, LAYOUT_LOOKUP(layout3, _super._super));
+return x32;
 }
 __device__ InstOutputBaseStruct exec_Poseidon0(ExecContext& ctx,NondetRegStruct arg0, InstInputStruct arg1_0, BoundLayout<Poseidon0Layout> layout2, GlobalBuf global3)   {
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:469)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:486)
 DoCycleTableStruct x4 = exec_DoCycleTable(ctx,arg0, LAYOUT_LOOKUP(layout2, _0));
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:470)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:487)
 Val x5 = (arg1_0.state - (arg1_0.minor + Val(16)));
-EQZ(x5, "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:470)");
+EQZ(x5, "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:487)");
 PoseidonStateStruct x6;
 if (to_size_t(arg1_0.minorOnehot._super[0]._super)) {
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:473)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:490)
 PoseidonStateStruct x7 = exec_PoseidonEntry(ctx,arg0, arg1_0.pcU32, arg1_0.mode, LAYOUT_LOOKUP(layout2, stateRedef.arm0._super));
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra0.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra0.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra0.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra1.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra1.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra1.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra2.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra2.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra2.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra3.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra3.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra3.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra4.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra4.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra4.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra5.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra5.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra5.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra6.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra6.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra6.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra7.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra7.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra7.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra8.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra8.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra8.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra9.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra9.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra9.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra10.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra10.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra10.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra11.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra11.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra11.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra12.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra12.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra12.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra13.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra13.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra13.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra14.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra14.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra14.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra15.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra15.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra15.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra16.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra16.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra16.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra17.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra17.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra17.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra18.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra18.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra18.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra19.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra19.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra19.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra20.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra20.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra20.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra21.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra21.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra21.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra22.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra22.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra22.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra23.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra23.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra23.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra24.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra24.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra24.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra25.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra25.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra25.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra26.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra26.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra26.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra27.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra27.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra27.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra28.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra28.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra28.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra29.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra29.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra29.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra30.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra30.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra30.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra31.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra31.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra31.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra32.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra32.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra32.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra33.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra33.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra33.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra34.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra34.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra34.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra35.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra35.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra35.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra36.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra36.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra36.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra37.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra37.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra37.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
+STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra38.count._super), Val(0));
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm0._extra38.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 x6 = x7;
 } else if (to_size_t(arg1_0.minorOnehot._super[1]._super)) {
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:474)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:491)
 PoseidonStateStruct x8 = back_PoseidonState(ctx,1, LAYOUT_LOOKUP(layout2, state));
 PoseidonStateStruct x9 = exec_PoseidonLoadState(ctx,arg0, x8, LAYOUT_LOOKUP(layout2, stateRedef.arm1._super));
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra0.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra0.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra0.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra1.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra1.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra1.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra2.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra2.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra2.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra3.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra3.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra3.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra4.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra4.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra4.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra5.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra5.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra5.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra6.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra6.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra6.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra7.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra7.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra7.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra8.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra8.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra8.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra9.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra9.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra9.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra10.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra10.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra10.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra11.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra11.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra11.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra12.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra12.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra12.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra13.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra13.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra13.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra14.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra14.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra14.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra15.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra15.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra15.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra16.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra16.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra16.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra17.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra17.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra17.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra18.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra18.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra18.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra19.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra19.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra19.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra20.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra20.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra20.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra21.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra21.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra21.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra22.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra22.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra22.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra23.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra23.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra23.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra24.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra24.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra24.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra25.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra25.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra25.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
+STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra26.count._super), Val(0));
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm1._extra26.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 x6 = x9;
 } else if (to_size_t(arg1_0.minorOnehot._super[2]._super)) {
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:475)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:492)
 PoseidonStateStruct x10 = back_PoseidonState(ctx,1, LAYOUT_LOOKUP(layout2, state));
 PoseidonStateStruct x11 = exec_PoseidonLoadIn(ctx,arg0, x10, LAYOUT_LOOKUP(layout2, stateRedef.arm2._super), global3);
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra0.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra0.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra0.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra1.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra1.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra1.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra2.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra2.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra2.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra3.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra3.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra3.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra4.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra4.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra4.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra5.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra5.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra5.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra6.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra6.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra6.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra7.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra7.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra7.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra8.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra8.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra8.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra9.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra9.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra9.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra10.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra10.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra10.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra11.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra11.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra11.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra12.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra12.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra12.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra13.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra13.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra13.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra14.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra14.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra14.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra15.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra15.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra15.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra16.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra16.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra16.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra17.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra17.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra17.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra18.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra18.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra18.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra19.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra19.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra19.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra20.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra20.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra20.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra21.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra21.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra21.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra22.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra22.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra22.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra23.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra23.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra23.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra24.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra24.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra24.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra25.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra25.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra25.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
+STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra26.count._super), Val(0));
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm2._extra26.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 x6 = x11;
 } else if (to_size_t(arg1_0.minorOnehot._super[3]._super)) {
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:476)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:493)
 PoseidonStateStruct x12 = exec_PoseidonInvalid(ctx,LAYOUT_LOOKUP(layout2, stateRedef.arm3._super));
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra0.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra0.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra0.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra1.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra1.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra1.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra2.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra2.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra2.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra3.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra3.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra3.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra4.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra4.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra4.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra5.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra5.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra5.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra6.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra6.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra6.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra7.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra7.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra7.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra8.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra8.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra8.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra9.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra9.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra9.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra10.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra10.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra10.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra11.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra11.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra11.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra12.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra12.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra12.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra13.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra13.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra13.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra14.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra14.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra14.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra15.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra15.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra15.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra16.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra16.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra16.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra17.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra17.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra17.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra18.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra18.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra18.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra19.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra19.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra19.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra20.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra20.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra20.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra21.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra21.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra21.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra22.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra22.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra22.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra23.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra23.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra23.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra24.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra24.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra24.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra25.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra25.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra25.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra26.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra26.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra26.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra27.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra27.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra27.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra28.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra28.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra28.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra29.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra29.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra29.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra30.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra30.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra30.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra31.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra31.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra31.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra32.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra32.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra32.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra33.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra33.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra33.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra34.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra34.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra34.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra35.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra35.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra35.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra36.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra36.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra36.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra37.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra37.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra37.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra38.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra38.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra38.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra39.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra39.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra39.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra40.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra40.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra40.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra41.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra41.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra41.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra42.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra42.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra42.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra43.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra43.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra43.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra44.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra44.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra44.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra45.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra45.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra45.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra46.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra46.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra46.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra47.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra47.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra47.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra48.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra48.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra48.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra49.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra49.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra49.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
+STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra50.count._super), Val(0));
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm3._extra50.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 x6 = x12;
 } else if (to_size_t(arg1_0.minorOnehot._super[4]._super)) {
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:477)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:494)
 PoseidonStateStruct x13 = exec_PoseidonInvalid(ctx,LAYOUT_LOOKUP(layout2, stateRedef.arm4._super));
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra0.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra0.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra0.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra1.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra1.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra1.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra2.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra2.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra2.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra3.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra3.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra3.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra4.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra4.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra4.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra5.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra5.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra5.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra6.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra6.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra6.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra7.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra7.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra7.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra8.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra8.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra8.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra9.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra9.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra9.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra10.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra10.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra10.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra11.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra11.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra11.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra12.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra12.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra12.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra13.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra13.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra13.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra14.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra14.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra14.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra15.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra15.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra15.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra16.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra16.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra16.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra17.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra17.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra17.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra18.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra18.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra18.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra19.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra19.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra19.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra20.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra20.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra20.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra21.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra21.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra21.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra22.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra22.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra22.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra23.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra23.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra23.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra24.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra24.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra24.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra25.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra25.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra25.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra26.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra26.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra26.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra27.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra27.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra27.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra28.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra28.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra28.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra29.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra29.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra29.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra30.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra30.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra30.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra31.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra31.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra31.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra32.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra32.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra32.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra33.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra33.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra33.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra34.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra34.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra34.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra35.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra35.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra35.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra36.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra36.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra36.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra37.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra37.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra37.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra38.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra38.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra38.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra39.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra39.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra39.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra40.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra40.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra40.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra41.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra41.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra41.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra42.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra42.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra42.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra43.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra43.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra43.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra44.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra44.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra44.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra45.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra45.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra45.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra46.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra46.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra46.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra47.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra47.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra47.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra48.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra48.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra48.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra49.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra49.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra49.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
+STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra50.count._super), Val(0));
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm4._extra50.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 x6 = x13;
 } else if (to_size_t(arg1_0.minorOnehot._super[5]._super)) {
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:478)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:495)
 PoseidonStateStruct x14 = back_PoseidonState(ctx,1, LAYOUT_LOOKUP(layout2, state));
 PoseidonStateStruct x15 = exec_PoseidonDoOut(ctx,arg0, x14, LAYOUT_LOOKUP(layout2, stateRedef.arm5._super));
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm5._extra0.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm5._extra0.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm5._extra0.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm5._extra1.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm5._extra1.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm5._extra1.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
+STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm5._extra2.count._super), Val(0));
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm5._extra2.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 x6 = x15;
 } else if (to_size_t(arg1_0.minorOnehot._super[6]._super)) {
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:479)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:496)
 PoseidonStateStruct x16 = back_PoseidonState(ctx,1, LAYOUT_LOOKUP(layout2, state));
 PoseidonStateStruct x17 = exec_PoseidonPaging(ctx,arg0, arg1_0.mode, x16, LAYOUT_LOOKUP(layout2, stateRedef.arm6._super));
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra0.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra0.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra0.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra1.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra1.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra1.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra2.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra2.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra2.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra3.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra3.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra3.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra4.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra4.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra4.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra5.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra5.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra5.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra6.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra6.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra6.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra7.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra7.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra7.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra8.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra8.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra8.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra9.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra9.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra9.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra10.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra10.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra10.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra11.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra11.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra11.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra12.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra12.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra12.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra13.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra13.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra13.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra14.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra14.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra14.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra15.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra15.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra15.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra16.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra16.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra16.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra17.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra17.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra17.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra18.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra18.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra18.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra19.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra19.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra19.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra20.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra20.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra20.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra21.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra21.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra21.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra22.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra22.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra22.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra23.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra23.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra23.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra24.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra24.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra24.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra25.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra25.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra25.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra26.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra26.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra26.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra27.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra27.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra27.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra28.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra28.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra28.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra29.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra29.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra29.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra30.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra30.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra30.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra31.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra31.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra31.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra32.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra32.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra32.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra33.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra33.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra33.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra34.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra34.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra34.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra35.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra35.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra35.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra36.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra36.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra36.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra37.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra37.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra37.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra38.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra38.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra38.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra39.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra39.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra39.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra40.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra40.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra40.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra41.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra41.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra41.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra42.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra42.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra42.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra43.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra43.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra43.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra44.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra44.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
-STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra45.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra45.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm6._extra44.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 x6 = x17;
 } else if (to_size_t(arg1_0.minorOnehot._super[7]._super)) {
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:480)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:497)
 PoseidonStateStruct x18 = back_PoseidonState(ctx,1, LAYOUT_LOOKUP(layout2, state));
 PoseidonStateStruct x19 = exec_PoseidonStoreState(ctx,arg0, x18, LAYOUT_LOOKUP(layout2, stateRedef.arm7._super));
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm7._extra0.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm7._extra0.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm7._extra0.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm7._extra1.count._super), Val(0));
-EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm7._extra1.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)");
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm7._extra1.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
+STORE(LAYOUT_LOOKUP(layout2, stateRedef.arm7._extra2.count._super), Val(0));
+EQZ(LOAD(LAYOUT_LOOKUP(layout2, stateRedef.arm7._extra2.count._super), 0), "Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)");
 x6 = x19;
 } else {
    assert(0 && "Reached unreachable mux arm");
@@ -7828,7 +7850,7 @@ PoseidonStateStruct x20 = back_PoseidonState(ctx,0, LAYOUT_LOOKUP(layout2, state
 // BigIntTopState(zirgen/circuit/rv32im/v2/dsl/inst.zir:107)
 // BigIntTopStateNull(zirgen/circuit/rv32im/v2/dsl/inst.zir:114)
 // InstOutput(zirgen/circuit/rv32im/v2/dsl/inst.zir:86)
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:482)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:499)
 BigIntTopStateStruct x21 = BigIntTopStateStruct{
   .polyOp = Val(0),   .coeff = Val(0),   .witness = Val16Array{Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0)}};
 // InstOutputBase(zirgen/circuit/rv32im/v2/dsl/inst.zir:78)
@@ -7837,55 +7859,55 @@ InstOutputBaseStruct x22 = InstOutputBaseStruct{
 return x22;
 }
 __device__ InstOutputBaseStruct exec_Poseidon1(ExecContext& ctx,NondetRegStruct arg0, InstInputStruct arg1_0, BoundLayout<Poseidon1Layout> layout2)   {
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:486)
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:503)
 DoCycleTableStruct x3 = exec_DoCycleTable(ctx,arg0, LAYOUT_LOOKUP(layout2, _0));
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:487)
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:504)
 Val x4 = (arg1_0.state - (arg1_0.minor + Val(24)));
-EQZ(x4, "Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:487)");
+EQZ(x4, "Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:504)");
 PoseidonStateStruct x5;
 if (to_size_t(arg1_0.minorOnehot._super[0]._super)) {
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:490)
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:507)
 PoseidonStateStruct x6 = back_PoseidonState(ctx,1, LAYOUT_LOOKUP(layout2, state));
 PoseidonStateStruct x7 = exec_PoseidonExtRound(ctx,x6, LAYOUT_LOOKUP(layout2, stateRedef.arm0));
 x5 = x7;
 } else if (to_size_t(arg1_0.minorOnehot._super[1]._super)) {
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:491)
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:508)
 PoseidonStateStruct x8 = back_PoseidonState(ctx,1, LAYOUT_LOOKUP(layout2, state));
 PoseidonStateStruct x9 = exec_PoseidonIntRounds(ctx,x8, LAYOUT_LOOKUP(layout2, stateRedef.arm1));
 x5 = x9;
 } else if (to_size_t(arg1_0.minorOnehot._super[2]._super)) {
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:492)
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:509)
 PoseidonStateStruct x10 = exec_PoseidonInvalid(ctx,LAYOUT_LOOKUP(layout2, stateRedef.arm2));
 x5 = x10;
 } else if (to_size_t(arg1_0.minorOnehot._super[3]._super)) {
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:493)
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:510)
 PoseidonStateStruct x11 = exec_PoseidonInvalid(ctx,LAYOUT_LOOKUP(layout2, stateRedef.arm3));
 x5 = x11;
 } else if (to_size_t(arg1_0.minorOnehot._super[4]._super)) {
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:494)
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:511)
 PoseidonStateStruct x12 = exec_PoseidonInvalid(ctx,LAYOUT_LOOKUP(layout2, stateRedef.arm4));
 x5 = x12;
 } else if (to_size_t(arg1_0.minorOnehot._super[5]._super)) {
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:495)
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:512)
 PoseidonStateStruct x13 = exec_PoseidonInvalid(ctx,LAYOUT_LOOKUP(layout2, stateRedef.arm5));
 x5 = x13;
 } else if (to_size_t(arg1_0.minorOnehot._super[6]._super)) {
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:496)
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:513)
 PoseidonStateStruct x14 = exec_PoseidonInvalid(ctx,LAYOUT_LOOKUP(layout2, stateRedef.arm6));
 x5 = x14;
 } else if (to_size_t(arg1_0.minorOnehot._super[7]._super)) {
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:497)
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:514)
 PoseidonStateStruct x15 = exec_PoseidonInvalid(ctx,LAYOUT_LOOKUP(layout2, stateRedef.arm7));
 x5 = x15;
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:506)
 PoseidonStateStruct x16 = back_PoseidonState(ctx,0, LAYOUT_LOOKUP(layout2, stateRedef._super));
 // BigIntTopState(zirgen/circuit/rv32im/v2/dsl/inst.zir:107)
 // BigIntTopStateNull(zirgen/circuit/rv32im/v2/dsl/inst.zir:114)
 // InstOutput(zirgen/circuit/rv32im/v2/dsl/inst.zir:86)
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:499)
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:516)
 BigIntTopStateStruct x17 = BigIntTopStateStruct{
   .polyOp = Val(0),   .coeff = Val(0),   .witness = Val16Array{Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0), Val(0)}};
 // InstOutputBase(zirgen/circuit/rv32im/v2/dsl/inst.zir:78)
@@ -18171,7 +18193,7 @@ PoseidonStateStruct x1001;
 if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 0), _super), 0))) {
 // builtin Sub
 // PoseidonEntry(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:132)
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:473)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:490)
 // Top(zirgen/circuit/rv32im/v2/dsl/top.zir:91)
 Val x1002 = (Val(1) - LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm0._super.pcZero._super._super), 0));
 PoseidonStateStruct x1003;
@@ -18374,7 +18396,7 @@ x1001 = x1076;
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
 // PoseidonLoadState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:156)
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:474)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:491)
 NondetRegStruct x1077 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm1._super._super.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
@@ -18474,7 +18496,7 @@ if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instRes
 // MemoryGet(zirgen/circuit/rv32im/v2/dsl/mem.zir:129)
 // PoseidonLoadInShort(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:178)
 // PoseidonLoadIn(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:234)
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:475)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:492)
 ValU32Struct x1115 = ValU32Struct{
   .low = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm2._super._super.arm0.loadList), 0), _super.arm0.io.newTxn.dataLow._super), 0),   .high = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm2._super._super.arm0.loadList), 0), _super.arm0.io.newTxn.dataHigh._super), 0)};
 x1114 = GetDataStruct{
@@ -19632,7 +19654,7 @@ x1001 = x1390;
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
 // PoseidonInvalid(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:61)
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:476)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:493)
 NondetRegStruct x1391 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm3._super.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
@@ -19725,7 +19747,7 @@ x1001 = PoseidonStateStruct{
 // builtin NondetReg
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:477)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:494)
 NondetRegStruct x1427 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm4._super.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
@@ -19815,10 +19837,10 @@ NondetExtRegStruct x1462 = NondetExtRegStruct{
 x1001 = PoseidonStateStruct{
   .hasState = x1427,   .stateAddr = x1428,   .bufOutAddr = x1429,   .isElem = x1430,   .checkOut = x1431,   .loadTxType = x1432,   .nextState = x1433,   .subState = x1434,   .bufInAddr = x1435,   .count = x1436,   .mode = x1437,   .inner = NondetRegStruct24Array{x1438, x1439, x1440, x1441, x1442, x1443, x1444, x1445, x1446, x1447, x1448, x1449, x1450, x1451, x1452, x1453, x1454, x1455, x1456, x1457, x1458, x1459, x1460, x1461},   .zcheck = x1462};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 5), _super), 0))) {
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:478)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:495)
 PoseidonStateStruct x1463 = back_PoseidonState(ctx,1, LAYOUT_LOOKUP(layout0, instResult.arm9.state));
 // builtin Sub
-// PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:317)
+// PoseidonDoOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:316)
 Val x1464 = (Val(1) - x1463.checkOut._super);
 PoseidonStateStruct x1465;
 if (to_size_t(x1463.checkOut._super)) {
@@ -20137,7 +20159,7 @@ x1547 = x19;
 // builtin NondetReg
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
-// PoseidonStoreOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:313)
+// PoseidonStoreOut(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:312)
 NondetRegStruct x1550 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm5._super._super.arm1._super.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
@@ -20233,1704 +20255,1716 @@ PoseidonStateStruct x1586 = back_PoseidonState(ctx,0, LAYOUT_LOOKUP(layout0, ins
 x1001 = x1586;
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 6), _super), 0))) {
 // builtin Add
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:447)
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:479)
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:446)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:496)
 Val x1587 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super.modeSplit._super), 0), _super), 0) + LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super.modeSplit._super), 1), _super), 0));
 Val x1588 = (x1587 + LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super.modeSplit._super), 2), _super), 0));
 // ArgU16(zirgen/circuit/rv32im/v2/dsl/lookups.zir:36)
 // NondetU16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:42)
-// IsU24(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:341)
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:448)
+// IsU24(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:340)
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:464)
 Val x1589 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._0.low16.arg.val._super), 0), Val(65536));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x1589), "value out of range!");
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
 // NondetU8Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:18)
 // U8Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:26)
-// IsU24(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:342)
+// IsU24(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:341)
 Val x1590 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._0._0.arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x1590), "value out of range!");
-ComponentStruct x1591;
-if (to_size_t(x1588)) {
 // ArgU16(zirgen/circuit/rv32im/v2/dsl/lookups.zir:36)
 // NondetU16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:42)
-// IsU24(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:341)
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:451)
-Val x1592 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._3.arm0._0.low16.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1592), "value out of range!");
+// IsU24(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:340)
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:465)
+Val x1591 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._1.low16.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1591), "value out of range!");
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
 // NondetU8Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:18)
 // U8Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:26)
-// IsU24(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:342)
-Val x1593 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._3.arm0._0._0.arg.val._super), 0), Val(256));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1593), "value out of range!");
-x1591 = x19;
-} else if (to_size_t((Val(1) - x1588))) {
+// IsU24(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:341)
+Val x1592 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._1._0.arg.val._super), 0), Val(256));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1592), "value out of range!");
+ComponentStruct x1593;
+if (to_size_t(x1588)) {
 // ArgU16(zirgen/circuit/rv32im/v2/dsl/lookups.zir:36)
 // NondetU16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:42)
-// IsU24(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:341)
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:454)
-Val x1594 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._3.arm1._0.low16.arg.val._super), 0), Val(65536));
+// IsU24(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:340)
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:468)
+Val x1594 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._4.arm0._0.low16.arg.val._super), 0), Val(65536));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x1594), "value out of range!");
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
 // NondetU8Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:18)
 // U8Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:26)
-// IsU24(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:342)
-Val x1595 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._3.arm1._0._0.arg.val._super), 0), Val(256));
+// IsU24(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:341)
+Val x1595 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._4.arm0._0._0.arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x1595), "value out of range!");
-x1591 = x19;
+x1593 = x19;
+} else if (to_size_t((Val(1) - x1588))) {
+// ArgU16(zirgen/circuit/rv32im/v2/dsl/lookups.zir:36)
+// NondetU16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:42)
+// IsU24(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:340)
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:471)
+Val x1596 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._4.arm1._0.low16.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1596), "value out of range!");
+// ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
+// NondetU8Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:18)
+// U8Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:26)
+// IsU24(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:341)
+Val x1597 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._4.arm1._0._0.arg.val._super), 0), Val(256));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1597), "value out of range!");
+x1593 = x19;
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
-PoseidonStateStruct x1596;
+PoseidonStateStruct x1598;
 if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super.modeSplit._super), 0), _super), 0))) {
 // builtin NondetReg
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
-// PoseidonPagingLoadNode(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:354)
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:459)
-NondetRegStruct x1597 = NondetRegStruct{
+// PoseidonPagingLoadNode(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:353)
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:476)
+NondetRegStruct x1599 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
-NondetRegStruct x1598 = NondetRegStruct{
+NondetRegStruct x1600 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.stateAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:36)
-NondetRegStruct x1599 = NondetRegStruct{
+NondetRegStruct x1601 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.bufOutAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:37)
-NondetRegStruct x1600 = NondetRegStruct{
+NondetRegStruct x1602 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.isElem._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:38)
-NondetRegStruct x1601 = NondetRegStruct{
+NondetRegStruct x1603 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.checkOut._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:39)
-NondetRegStruct x1602 = NondetRegStruct{
+NondetRegStruct x1604 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.loadTxType._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:41)
-NondetRegStruct x1603 = NondetRegStruct{
+NondetRegStruct x1605 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.nextState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:42)
-NondetRegStruct x1604 = NondetRegStruct{
+NondetRegStruct x1606 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.subState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:43)
-NondetRegStruct x1605 = NondetRegStruct{
+NondetRegStruct x1607 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.bufInAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:44)
-NondetRegStruct x1606 = NondetRegStruct{
+NondetRegStruct x1608 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.count._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:45)
-NondetRegStruct x1607 = NondetRegStruct{
+NondetRegStruct x1609 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.mode._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:47)
-NondetRegStruct x1608 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 0), _super), 0)};
-NondetRegStruct x1609 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 1), _super), 0)};
 NondetRegStruct x1610 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 0), _super), 0)};
 NondetRegStruct x1611 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 1), _super), 0)};
 NondetRegStruct x1612 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 2), _super), 0)};
 NondetRegStruct x1613 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 3), _super), 0)};
 NondetRegStruct x1614 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 4), _super), 0)};
 NondetRegStruct x1615 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 5), _super), 0)};
 NondetRegStruct x1616 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 6), _super), 0)};
 NondetRegStruct x1617 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 7), _super), 0)};
 NondetRegStruct x1618 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 8), _super), 0)};
 NondetRegStruct x1619 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 9), _super), 0)};
 NondetRegStruct x1620 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 10), _super), 0)};
 NondetRegStruct x1621 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 11), _super), 0)};
 NondetRegStruct x1622 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 12), _super), 0)};
 NondetRegStruct x1623 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 13), _super), 0)};
 NondetRegStruct x1624 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 14), _super), 0)};
 NondetRegStruct x1625 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 15), _super), 0)};
 NondetRegStruct x1626 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 16), _super), 0)};
 NondetRegStruct x1627 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 17), _super), 0)};
 NondetRegStruct x1628 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 18), _super), 0)};
 NondetRegStruct x1629 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 19), _super), 0)};
 NondetRegStruct x1630 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 20), _super), 0)};
 NondetRegStruct x1631 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 21), _super), 0)};
+NondetRegStruct x1632 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 22), _super), 0)};
+NondetRegStruct x1633 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.inner), 23), _super), 0)};
 // builtin NondetExtReg
 // ExtReg(<preamble>:12)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:48)
-NondetExtRegStruct x1632 = NondetExtRegStruct{
+NondetExtRegStruct x1634 = NondetExtRegStruct{
   ._super = LOAD_EXT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm0.zcheck._super), 0)};
-x1596 = PoseidonStateStruct{
-  .hasState = x1597,   .stateAddr = x1598,   .bufOutAddr = x1599,   .isElem = x1600,   .checkOut = x1601,   .loadTxType = x1602,   .nextState = x1603,   .subState = x1604,   .bufInAddr = x1605,   .count = x1606,   .mode = x1607,   .inner = NondetRegStruct24Array{x1608, x1609, x1610, x1611, x1612, x1613, x1614, x1615, x1616, x1617, x1618, x1619, x1620, x1621, x1622, x1623, x1624, x1625, x1626, x1627, x1628, x1629, x1630, x1631},   .zcheck = x1632};
+x1598 = PoseidonStateStruct{
+  .hasState = x1599,   .stateAddr = x1600,   .bufOutAddr = x1601,   .isElem = x1602,   .checkOut = x1603,   .loadTxType = x1604,   .nextState = x1605,   .subState = x1606,   .bufInAddr = x1607,   .count = x1608,   .mode = x1609,   .inner = NondetRegStruct24Array{x1610, x1611, x1612, x1613, x1614, x1615, x1616, x1617, x1618, x1619, x1620, x1621, x1622, x1623, x1624, x1625, x1626, x1627, x1628, x1629, x1630, x1631, x1632, x1633},   .zcheck = x1634};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super.modeSplit._super), 1), _super), 0))) {
 // builtin NondetReg
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
-// PoseidonPagingLoadPage(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:376)
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:460)
-NondetRegStruct x1633 = NondetRegStruct{
+// PoseidonPagingLoadPage(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:375)
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:477)
+NondetRegStruct x1635 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
-NondetRegStruct x1634 = NondetRegStruct{
+NondetRegStruct x1636 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.stateAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:36)
-NondetRegStruct x1635 = NondetRegStruct{
+NondetRegStruct x1637 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.bufOutAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:37)
-NondetRegStruct x1636 = NondetRegStruct{
+NondetRegStruct x1638 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.isElem._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:38)
-NondetRegStruct x1637 = NondetRegStruct{
+NondetRegStruct x1639 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.checkOut._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:39)
-NondetRegStruct x1638 = NondetRegStruct{
+NondetRegStruct x1640 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.loadTxType._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:41)
-NondetRegStruct x1639 = NondetRegStruct{
+NondetRegStruct x1641 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.nextState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:42)
-NondetRegStruct x1640 = NondetRegStruct{
+NondetRegStruct x1642 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.subState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:43)
-NondetRegStruct x1641 = NondetRegStruct{
+NondetRegStruct x1643 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.bufInAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:44)
-NondetRegStruct x1642 = NondetRegStruct{
+NondetRegStruct x1644 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.count._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:45)
-NondetRegStruct x1643 = NondetRegStruct{
+NondetRegStruct x1645 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.mode._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:47)
-NondetRegStruct x1644 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 0), _super), 0)};
-NondetRegStruct x1645 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 1), _super), 0)};
 NondetRegStruct x1646 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 0), _super), 0)};
 NondetRegStruct x1647 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 1), _super), 0)};
 NondetRegStruct x1648 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 2), _super), 0)};
 NondetRegStruct x1649 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 3), _super), 0)};
 NondetRegStruct x1650 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 4), _super), 0)};
 NondetRegStruct x1651 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 5), _super), 0)};
 NondetRegStruct x1652 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 6), _super), 0)};
 NondetRegStruct x1653 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 7), _super), 0)};
 NondetRegStruct x1654 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 8), _super), 0)};
 NondetRegStruct x1655 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 9), _super), 0)};
 NondetRegStruct x1656 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 10), _super), 0)};
 NondetRegStruct x1657 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 11), _super), 0)};
 NondetRegStruct x1658 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 12), _super), 0)};
 NondetRegStruct x1659 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 13), _super), 0)};
 NondetRegStruct x1660 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 14), _super), 0)};
 NondetRegStruct x1661 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 15), _super), 0)};
 NondetRegStruct x1662 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 16), _super), 0)};
 NondetRegStruct x1663 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 17), _super), 0)};
 NondetRegStruct x1664 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 18), _super), 0)};
 NondetRegStruct x1665 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 19), _super), 0)};
 NondetRegStruct x1666 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 20), _super), 0)};
 NondetRegStruct x1667 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 21), _super), 0)};
+NondetRegStruct x1668 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 22), _super), 0)};
+NondetRegStruct x1669 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.inner), 23), _super), 0)};
 // builtin NondetExtReg
 // ExtReg(<preamble>:12)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:48)
-NondetExtRegStruct x1668 = NondetExtRegStruct{
+NondetExtRegStruct x1670 = NondetExtRegStruct{
   ._super = LOAD_EXT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm1.zcheck._super), 0)};
-x1596 = PoseidonStateStruct{
-  .hasState = x1633,   .stateAddr = x1634,   .bufOutAddr = x1635,   .isElem = x1636,   .checkOut = x1637,   .loadTxType = x1638,   .nextState = x1639,   .subState = x1640,   .bufInAddr = x1641,   .count = x1642,   .mode = x1643,   .inner = NondetRegStruct24Array{x1644, x1645, x1646, x1647, x1648, x1649, x1650, x1651, x1652, x1653, x1654, x1655, x1656, x1657, x1658, x1659, x1660, x1661, x1662, x1663, x1664, x1665, x1666, x1667},   .zcheck = x1668};
+x1598 = PoseidonStateStruct{
+  .hasState = x1635,   .stateAddr = x1636,   .bufOutAddr = x1637,   .isElem = x1638,   .checkOut = x1639,   .loadTxType = x1640,   .nextState = x1641,   .subState = x1642,   .bufInAddr = x1643,   .count = x1644,   .mode = x1645,   .inner = NondetRegStruct24Array{x1646, x1647, x1648, x1649, x1650, x1651, x1652, x1653, x1654, x1655, x1656, x1657, x1658, x1659, x1660, x1661, x1662, x1663, x1664, x1665, x1666, x1667, x1668, x1669},   .zcheck = x1670};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super.modeSplit._super), 2), _super), 0))) {
 // builtin NondetReg
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
-// PoseidonPagingLoadDone(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:390)
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:461)
-NondetRegStruct x1669 = NondetRegStruct{
+// PoseidonPagingLoadDone(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:389)
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:478)
+NondetRegStruct x1671 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
-NondetRegStruct x1670 = NondetRegStruct{
+NondetRegStruct x1672 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.stateAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:36)
-NondetRegStruct x1671 = NondetRegStruct{
+NondetRegStruct x1673 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.bufOutAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:37)
-NondetRegStruct x1672 = NondetRegStruct{
+NondetRegStruct x1674 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.isElem._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:38)
-NondetRegStruct x1673 = NondetRegStruct{
+NondetRegStruct x1675 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.checkOut._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:39)
-NondetRegStruct x1674 = NondetRegStruct{
+NondetRegStruct x1676 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.loadTxType._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:41)
-NondetRegStruct x1675 = NondetRegStruct{
+NondetRegStruct x1677 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.nextState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:42)
-NondetRegStruct x1676 = NondetRegStruct{
+NondetRegStruct x1678 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.subState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:43)
-NondetRegStruct x1677 = NondetRegStruct{
+NondetRegStruct x1679 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.bufInAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:44)
-NondetRegStruct x1678 = NondetRegStruct{
+NondetRegStruct x1680 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.count._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:45)
-NondetRegStruct x1679 = NondetRegStruct{
+NondetRegStruct x1681 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.mode._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:47)
-NondetRegStruct x1680 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 0), _super), 0)};
-NondetRegStruct x1681 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 1), _super), 0)};
 NondetRegStruct x1682 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 0), _super), 0)};
 NondetRegStruct x1683 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 1), _super), 0)};
 NondetRegStruct x1684 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 2), _super), 0)};
 NondetRegStruct x1685 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 3), _super), 0)};
 NondetRegStruct x1686 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 4), _super), 0)};
 NondetRegStruct x1687 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 5), _super), 0)};
 NondetRegStruct x1688 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 6), _super), 0)};
 NondetRegStruct x1689 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 7), _super), 0)};
 NondetRegStruct x1690 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 8), _super), 0)};
 NondetRegStruct x1691 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 9), _super), 0)};
 NondetRegStruct x1692 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 10), _super), 0)};
 NondetRegStruct x1693 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 11), _super), 0)};
 NondetRegStruct x1694 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 12), _super), 0)};
 NondetRegStruct x1695 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 13), _super), 0)};
 NondetRegStruct x1696 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 14), _super), 0)};
 NondetRegStruct x1697 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 15), _super), 0)};
 NondetRegStruct x1698 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 16), _super), 0)};
 NondetRegStruct x1699 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 17), _super), 0)};
 NondetRegStruct x1700 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 18), _super), 0)};
 NondetRegStruct x1701 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 19), _super), 0)};
 NondetRegStruct x1702 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 20), _super), 0)};
 NondetRegStruct x1703 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 21), _super), 0)};
+NondetRegStruct x1704 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 22), _super), 0)};
+NondetRegStruct x1705 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.inner), 23), _super), 0)};
 // builtin NondetExtReg
 // ExtReg(<preamble>:12)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:48)
-NondetExtRegStruct x1704 = NondetExtRegStruct{
+NondetExtRegStruct x1706 = NondetExtRegStruct{
   ._super = LOAD_EXT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm2.zcheck._super), 0)};
-x1596 = PoseidonStateStruct{
-  .hasState = x1669,   .stateAddr = x1670,   .bufOutAddr = x1671,   .isElem = x1672,   .checkOut = x1673,   .loadTxType = x1674,   .nextState = x1675,   .subState = x1676,   .bufInAddr = x1677,   .count = x1678,   .mode = x1679,   .inner = NondetRegStruct24Array{x1680, x1681, x1682, x1683, x1684, x1685, x1686, x1687, x1688, x1689, x1690, x1691, x1692, x1693, x1694, x1695, x1696, x1697, x1698, x1699, x1700, x1701, x1702, x1703},   .zcheck = x1704};
+x1598 = PoseidonStateStruct{
+  .hasState = x1671,   .stateAddr = x1672,   .bufOutAddr = x1673,   .isElem = x1674,   .checkOut = x1675,   .loadTxType = x1676,   .nextState = x1677,   .subState = x1678,   .bufInAddr = x1679,   .count = x1680,   .mode = x1681,   .inner = NondetRegStruct24Array{x1682, x1683, x1684, x1685, x1686, x1687, x1688, x1689, x1690, x1691, x1692, x1693, x1694, x1695, x1696, x1697, x1698, x1699, x1700, x1701, x1702, x1703, x1704, x1705},   .zcheck = x1706};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super.modeSplit._super), 3), _super), 0))) {
 // builtin NondetReg
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
-// PoseidonPagingStorePage(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:424)
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:462)
-NondetRegStruct x1705 = NondetRegStruct{
+// PoseidonPagingStorePage(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:423)
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:479)
+NondetRegStruct x1707 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
-NondetRegStruct x1706 = NondetRegStruct{
+NondetRegStruct x1708 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.stateAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:36)
-NondetRegStruct x1707 = NondetRegStruct{
+NondetRegStruct x1709 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.bufOutAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:37)
-NondetRegStruct x1708 = NondetRegStruct{
+NondetRegStruct x1710 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.isElem._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:38)
-NondetRegStruct x1709 = NondetRegStruct{
+NondetRegStruct x1711 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.checkOut._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:39)
-NondetRegStruct x1710 = NondetRegStruct{
+NondetRegStruct x1712 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.loadTxType._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:41)
-NondetRegStruct x1711 = NondetRegStruct{
+NondetRegStruct x1713 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.nextState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:42)
-NondetRegStruct x1712 = NondetRegStruct{
+NondetRegStruct x1714 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.subState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:43)
-NondetRegStruct x1713 = NondetRegStruct{
+NondetRegStruct x1715 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.bufInAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:44)
-NondetRegStruct x1714 = NondetRegStruct{
+NondetRegStruct x1716 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.count._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:45)
-NondetRegStruct x1715 = NondetRegStruct{
+NondetRegStruct x1717 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.mode._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:47)
-NondetRegStruct x1716 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 0), _super), 0)};
-NondetRegStruct x1717 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 1), _super), 0)};
 NondetRegStruct x1718 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 0), _super), 0)};
 NondetRegStruct x1719 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 1), _super), 0)};
 NondetRegStruct x1720 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 2), _super), 0)};
 NondetRegStruct x1721 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 3), _super), 0)};
 NondetRegStruct x1722 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 4), _super), 0)};
 NondetRegStruct x1723 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 5), _super), 0)};
 NondetRegStruct x1724 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 6), _super), 0)};
 NondetRegStruct x1725 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 7), _super), 0)};
 NondetRegStruct x1726 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 8), _super), 0)};
 NondetRegStruct x1727 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 9), _super), 0)};
 NondetRegStruct x1728 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 10), _super), 0)};
 NondetRegStruct x1729 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 11), _super), 0)};
 NondetRegStruct x1730 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 12), _super), 0)};
 NondetRegStruct x1731 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 13), _super), 0)};
 NondetRegStruct x1732 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 14), _super), 0)};
 NondetRegStruct x1733 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 15), _super), 0)};
 NondetRegStruct x1734 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 16), _super), 0)};
 NondetRegStruct x1735 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 17), _super), 0)};
 NondetRegStruct x1736 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 18), _super), 0)};
 NondetRegStruct x1737 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 19), _super), 0)};
 NondetRegStruct x1738 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 20), _super), 0)};
 NondetRegStruct x1739 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 21), _super), 0)};
+NondetRegStruct x1740 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 22), _super), 0)};
+NondetRegStruct x1741 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.inner), 23), _super), 0)};
 // builtin NondetExtReg
 // ExtReg(<preamble>:12)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:48)
-NondetExtRegStruct x1740 = NondetExtRegStruct{
+NondetExtRegStruct x1742 = NondetExtRegStruct{
   ._super = LOAD_EXT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm3.zcheck._super), 0)};
-x1596 = PoseidonStateStruct{
-  .hasState = x1705,   .stateAddr = x1706,   .bufOutAddr = x1707,   .isElem = x1708,   .checkOut = x1709,   .loadTxType = x1710,   .nextState = x1711,   .subState = x1712,   .bufInAddr = x1713,   .count = x1714,   .mode = x1715,   .inner = NondetRegStruct24Array{x1716, x1717, x1718, x1719, x1720, x1721, x1722, x1723, x1724, x1725, x1726, x1727, x1728, x1729, x1730, x1731, x1732, x1733, x1734, x1735, x1736, x1737, x1738, x1739},   .zcheck = x1740};
+x1598 = PoseidonStateStruct{
+  .hasState = x1707,   .stateAddr = x1708,   .bufOutAddr = x1709,   .isElem = x1710,   .checkOut = x1711,   .loadTxType = x1712,   .nextState = x1713,   .subState = x1714,   .bufInAddr = x1715,   .count = x1716,   .mode = x1717,   .inner = NondetRegStruct24Array{x1718, x1719, x1720, x1721, x1722, x1723, x1724, x1725, x1726, x1727, x1728, x1729, x1730, x1731, x1732, x1733, x1734, x1735, x1736, x1737, x1738, x1739, x1740, x1741},   .zcheck = x1742};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super.modeSplit._super), 4), _super), 0))) {
 // builtin NondetReg
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
-// PoseidonPagingStoreNode(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:402)
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:463)
-NondetRegStruct x1741 = NondetRegStruct{
+// PoseidonPagingStoreNode(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:401)
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:480)
+NondetRegStruct x1743 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
-NondetRegStruct x1742 = NondetRegStruct{
+NondetRegStruct x1744 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.stateAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:36)
-NondetRegStruct x1743 = NondetRegStruct{
+NondetRegStruct x1745 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.bufOutAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:37)
-NondetRegStruct x1744 = NondetRegStruct{
+NondetRegStruct x1746 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.isElem._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:38)
-NondetRegStruct x1745 = NondetRegStruct{
+NondetRegStruct x1747 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.checkOut._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:39)
-NondetRegStruct x1746 = NondetRegStruct{
+NondetRegStruct x1748 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.loadTxType._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:41)
-NondetRegStruct x1747 = NondetRegStruct{
+NondetRegStruct x1749 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.nextState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:42)
-NondetRegStruct x1748 = NondetRegStruct{
+NondetRegStruct x1750 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.subState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:43)
-NondetRegStruct x1749 = NondetRegStruct{
+NondetRegStruct x1751 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.bufInAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:44)
-NondetRegStruct x1750 = NondetRegStruct{
+NondetRegStruct x1752 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.count._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:45)
-NondetRegStruct x1751 = NondetRegStruct{
+NondetRegStruct x1753 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.mode._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:47)
-NondetRegStruct x1752 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 0), _super), 0)};
-NondetRegStruct x1753 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 1), _super), 0)};
 NondetRegStruct x1754 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 0), _super), 0)};
 NondetRegStruct x1755 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 1), _super), 0)};
 NondetRegStruct x1756 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 2), _super), 0)};
 NondetRegStruct x1757 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 3), _super), 0)};
 NondetRegStruct x1758 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 4), _super), 0)};
 NondetRegStruct x1759 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 5), _super), 0)};
 NondetRegStruct x1760 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 6), _super), 0)};
 NondetRegStruct x1761 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 7), _super), 0)};
 NondetRegStruct x1762 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 8), _super), 0)};
 NondetRegStruct x1763 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 9), _super), 0)};
 NondetRegStruct x1764 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 10), _super), 0)};
 NondetRegStruct x1765 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 11), _super), 0)};
 NondetRegStruct x1766 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 12), _super), 0)};
 NondetRegStruct x1767 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 13), _super), 0)};
 NondetRegStruct x1768 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 14), _super), 0)};
 NondetRegStruct x1769 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 15), _super), 0)};
 NondetRegStruct x1770 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 16), _super), 0)};
 NondetRegStruct x1771 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 17), _super), 0)};
 NondetRegStruct x1772 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 18), _super), 0)};
 NondetRegStruct x1773 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 19), _super), 0)};
 NondetRegStruct x1774 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 20), _super), 0)};
 NondetRegStruct x1775 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 21), _super), 0)};
+NondetRegStruct x1776 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 22), _super), 0)};
+NondetRegStruct x1777 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.inner), 23), _super), 0)};
 // builtin NondetExtReg
 // ExtReg(<preamble>:12)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:48)
-NondetExtRegStruct x1776 = NondetExtRegStruct{
+NondetExtRegStruct x1778 = NondetExtRegStruct{
   ._super = LOAD_EXT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm4.zcheck._super), 0)};
-x1596 = PoseidonStateStruct{
-  .hasState = x1741,   .stateAddr = x1742,   .bufOutAddr = x1743,   .isElem = x1744,   .checkOut = x1745,   .loadTxType = x1746,   .nextState = x1747,   .subState = x1748,   .bufInAddr = x1749,   .count = x1750,   .mode = x1751,   .inner = NondetRegStruct24Array{x1752, x1753, x1754, x1755, x1756, x1757, x1758, x1759, x1760, x1761, x1762, x1763, x1764, x1765, x1766, x1767, x1768, x1769, x1770, x1771, x1772, x1773, x1774, x1775},   .zcheck = x1776};
+x1598 = PoseidonStateStruct{
+  .hasState = x1743,   .stateAddr = x1744,   .bufOutAddr = x1745,   .isElem = x1746,   .checkOut = x1747,   .loadTxType = x1748,   .nextState = x1749,   .subState = x1750,   .bufInAddr = x1751,   .count = x1752,   .mode = x1753,   .inner = NondetRegStruct24Array{x1754, x1755, x1756, x1757, x1758, x1759, x1760, x1761, x1762, x1763, x1764, x1765, x1766, x1767, x1768, x1769, x1770, x1771, x1772, x1773, x1774, x1775, x1776, x1777},   .zcheck = x1778};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super.modeSplit._super), 5), _super), 0))) {
 // builtin NondetReg
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
-// PoseidonPagingStoreDone(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:438)
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:464)
-NondetRegStruct x1777 = NondetRegStruct{
+// PoseidonPagingStoreDone(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:437)
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:481)
+NondetRegStruct x1779 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
-NondetRegStruct x1778 = NondetRegStruct{
+NondetRegStruct x1780 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.stateAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:36)
-NondetRegStruct x1779 = NondetRegStruct{
+NondetRegStruct x1781 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.bufOutAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:37)
-NondetRegStruct x1780 = NondetRegStruct{
+NondetRegStruct x1782 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.isElem._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:38)
-NondetRegStruct x1781 = NondetRegStruct{
+NondetRegStruct x1783 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.checkOut._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:39)
-NondetRegStruct x1782 = NondetRegStruct{
+NondetRegStruct x1784 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.loadTxType._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:41)
-NondetRegStruct x1783 = NondetRegStruct{
+NondetRegStruct x1785 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.nextState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:42)
-NondetRegStruct x1784 = NondetRegStruct{
+NondetRegStruct x1786 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.subState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:43)
-NondetRegStruct x1785 = NondetRegStruct{
+NondetRegStruct x1787 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.bufInAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:44)
-NondetRegStruct x1786 = NondetRegStruct{
+NondetRegStruct x1788 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.count._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:45)
-NondetRegStruct x1787 = NondetRegStruct{
+NondetRegStruct x1789 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.mode._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:47)
-NondetRegStruct x1788 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 0), _super), 0)};
-NondetRegStruct x1789 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 1), _super), 0)};
 NondetRegStruct x1790 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 0), _super), 0)};
 NondetRegStruct x1791 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 1), _super), 0)};
 NondetRegStruct x1792 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 2), _super), 0)};
 NondetRegStruct x1793 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 3), _super), 0)};
 NondetRegStruct x1794 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 4), _super), 0)};
 NondetRegStruct x1795 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 5), _super), 0)};
 NondetRegStruct x1796 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 6), _super), 0)};
 NondetRegStruct x1797 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 7), _super), 0)};
 NondetRegStruct x1798 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 8), _super), 0)};
 NondetRegStruct x1799 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 9), _super), 0)};
 NondetRegStruct x1800 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 10), _super), 0)};
 NondetRegStruct x1801 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 11), _super), 0)};
 NondetRegStruct x1802 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 12), _super), 0)};
 NondetRegStruct x1803 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 13), _super), 0)};
 NondetRegStruct x1804 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 14), _super), 0)};
 NondetRegStruct x1805 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 15), _super), 0)};
 NondetRegStruct x1806 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 16), _super), 0)};
 NondetRegStruct x1807 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 17), _super), 0)};
 NondetRegStruct x1808 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 18), _super), 0)};
 NondetRegStruct x1809 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 19), _super), 0)};
 NondetRegStruct x1810 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 20), _super), 0)};
 NondetRegStruct x1811 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 21), _super), 0)};
+NondetRegStruct x1812 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 22), _super), 0)};
+NondetRegStruct x1813 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.inner), 23), _super), 0)};
 // builtin NondetExtReg
 // ExtReg(<preamble>:12)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:48)
-NondetExtRegStruct x1812 = NondetExtRegStruct{
+NondetExtRegStruct x1814 = NondetExtRegStruct{
   ._super = LOAD_EXT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super.arm5.zcheck._super), 0)};
-x1596 = PoseidonStateStruct{
-  .hasState = x1777,   .stateAddr = x1778,   .bufOutAddr = x1779,   .isElem = x1780,   .checkOut = x1781,   .loadTxType = x1782,   .nextState = x1783,   .subState = x1784,   .bufInAddr = x1785,   .count = x1786,   .mode = x1787,   .inner = NondetRegStruct24Array{x1788, x1789, x1790, x1791, x1792, x1793, x1794, x1795, x1796, x1797, x1798, x1799, x1800, x1801, x1802, x1803, x1804, x1805, x1806, x1807, x1808, x1809, x1810, x1811},   .zcheck = x1812};
+x1598 = PoseidonStateStruct{
+  .hasState = x1779,   .stateAddr = x1780,   .bufOutAddr = x1781,   .isElem = x1782,   .checkOut = x1783,   .loadTxType = x1784,   .nextState = x1785,   .subState = x1786,   .bufInAddr = x1787,   .count = x1788,   .mode = x1789,   .inner = NondetRegStruct24Array{x1790, x1791, x1792, x1793, x1794, x1795, x1796, x1797, x1798, x1799, x1800, x1801, x1802, x1803, x1804, x1805, x1806, x1807, x1808, x1809, x1810, x1811, x1812, x1813},   .zcheck = x1814};
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
-// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:458)
-PoseidonStateStruct x1813 = back_PoseidonState(ctx,0, LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super._super));
-x1001 = x1813;
+// PoseidonPaging(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:475)
+PoseidonStateStruct x1815 = back_PoseidonState(ctx,0, LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm6._super._super._super));
+x1001 = x1815;
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 7), _super), 0))) {
 // ArgU16(zirgen/circuit/rv32im/v2/dsl/lookups.zir:36)
 // NondetU16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:42)
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:282)
-// PoseidonStoreState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:322)
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:480)
-Val x1814 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 0), ftw.low.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1814), "value out of range!");
+// PoseidonStoreState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:321)
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:497)
+Val x1816 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 0), ftw.low.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1816), "value out of range!");
 // U16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:50)
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:283)
-Val x1815 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 0), ftw.high.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1815), "value out of range!");
+Val x1817 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 0), ftw.high.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1817), "value out of range!");
 // builtin Sub
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:290)
-Val x1816 = (Val(1) - LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 0), ftw.lowIsZero._super), 0));
-ComponentStruct x1817;
+Val x1818 = (Val(1) - LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 0), ftw.lowIsZero._super), 0));
+ComponentStruct x1819;
 if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 0), ftw.lowIsZero._super), 0))) {
 // ArgU16(zirgen/circuit/rv32im/v2/dsl/lookups.zir:36)
 // NondetU16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:42)
 // U16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:50)
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:292)
-Val x1818 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 0), ftw._2.arm0._0.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1818), "value out of range!");
-x1817 = x19;
-} else if (to_size_t(x1816)) {
+Val x1820 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 0), ftw._2.arm0._0.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1820), "value out of range!");
+x1819 = x19;
+} else if (to_size_t(x1818)) {
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:294)
-Val x1819 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 0), ftw._2.arm1._0.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1819), "value out of range!");
-x1817 = x19;
+Val x1821 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 0), ftw._2.arm1._0.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1821), "value out of range!");
+x1819 = x19;
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:282)
-Val x1820 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 1), ftw.low.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1820), "value out of range!");
+Val x1822 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 1), ftw.low.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1822), "value out of range!");
 // U16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:50)
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:283)
-Val x1821 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 1), ftw.high.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1821), "value out of range!");
+Val x1823 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 1), ftw.high.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1823), "value out of range!");
 // builtin Sub
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:290)
-Val x1822 = (Val(1) - LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 1), ftw.lowIsZero._super), 0));
-ComponentStruct x1823;
+Val x1824 = (Val(1) - LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 1), ftw.lowIsZero._super), 0));
+ComponentStruct x1825;
 if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 1), ftw.lowIsZero._super), 0))) {
 // ArgU16(zirgen/circuit/rv32im/v2/dsl/lookups.zir:36)
 // NondetU16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:42)
 // U16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:50)
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:292)
-Val x1824 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 1), ftw._2.arm0._0.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1824), "value out of range!");
-x1823 = x19;
-} else if (to_size_t(x1822)) {
+Val x1826 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 1), ftw._2.arm0._0.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1826), "value out of range!");
+x1825 = x19;
+} else if (to_size_t(x1824)) {
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:294)
-Val x1825 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 1), ftw._2.arm1._0.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1825), "value out of range!");
-x1823 = x19;
+Val x1827 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 1), ftw._2.arm1._0.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1827), "value out of range!");
+x1825 = x19;
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:282)
-Val x1826 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 2), ftw.low.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1826), "value out of range!");
+Val x1828 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 2), ftw.low.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1828), "value out of range!");
 // U16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:50)
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:283)
-Val x1827 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 2), ftw.high.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1827), "value out of range!");
+Val x1829 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 2), ftw.high.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1829), "value out of range!");
 // builtin Sub
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:290)
-Val x1828 = (Val(1) - LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 2), ftw.lowIsZero._super), 0));
-ComponentStruct x1829;
+Val x1830 = (Val(1) - LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 2), ftw.lowIsZero._super), 0));
+ComponentStruct x1831;
 if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 2), ftw.lowIsZero._super), 0))) {
 // ArgU16(zirgen/circuit/rv32im/v2/dsl/lookups.zir:36)
 // NondetU16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:42)
 // U16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:50)
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:292)
-Val x1830 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 2), ftw._2.arm0._0.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1830), "value out of range!");
-x1829 = x19;
-} else if (to_size_t(x1828)) {
+Val x1832 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 2), ftw._2.arm0._0.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1832), "value out of range!");
+x1831 = x19;
+} else if (to_size_t(x1830)) {
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:294)
-Val x1831 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 2), ftw._2.arm1._0.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1831), "value out of range!");
-x1829 = x19;
+Val x1833 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 2), ftw._2.arm1._0.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1833), "value out of range!");
+x1831 = x19;
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:282)
-Val x1832 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 3), ftw.low.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1832), "value out of range!");
+Val x1834 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 3), ftw.low.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1834), "value out of range!");
 // U16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:50)
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:283)
-Val x1833 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 3), ftw.high.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1833), "value out of range!");
+Val x1835 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 3), ftw.high.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1835), "value out of range!");
 // builtin Sub
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:290)
-Val x1834 = (Val(1) - LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 3), ftw.lowIsZero._super), 0));
-ComponentStruct x1835;
+Val x1836 = (Val(1) - LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 3), ftw.lowIsZero._super), 0));
+ComponentStruct x1837;
 if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 3), ftw.lowIsZero._super), 0))) {
 // ArgU16(zirgen/circuit/rv32im/v2/dsl/lookups.zir:36)
 // NondetU16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:42)
 // U16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:50)
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:292)
-Val x1836 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 3), ftw._2.arm0._0.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1836), "value out of range!");
-x1835 = x19;
-} else if (to_size_t(x1834)) {
+Val x1838 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 3), ftw._2.arm0._0.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1838), "value out of range!");
+x1837 = x19;
+} else if (to_size_t(x1836)) {
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:294)
-Val x1837 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 3), ftw._2.arm1._0.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1837), "value out of range!");
-x1835 = x19;
+Val x1839 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 3), ftw._2.arm1._0.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1839), "value out of range!");
+x1837 = x19;
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:282)
-Val x1838 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 4), ftw.low.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1838), "value out of range!");
+Val x1840 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 4), ftw.low.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1840), "value out of range!");
 // U16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:50)
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:283)
-Val x1839 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 4), ftw.high.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1839), "value out of range!");
+Val x1841 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 4), ftw.high.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1841), "value out of range!");
 // builtin Sub
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:290)
-Val x1840 = (Val(1) - LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 4), ftw.lowIsZero._super), 0));
-ComponentStruct x1841;
+Val x1842 = (Val(1) - LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 4), ftw.lowIsZero._super), 0));
+ComponentStruct x1843;
 if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 4), ftw.lowIsZero._super), 0))) {
 // ArgU16(zirgen/circuit/rv32im/v2/dsl/lookups.zir:36)
 // NondetU16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:42)
 // U16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:50)
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:292)
-Val x1842 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 4), ftw._2.arm0._0.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1842), "value out of range!");
-x1841 = x19;
-} else if (to_size_t(x1840)) {
+Val x1844 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 4), ftw._2.arm0._0.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1844), "value out of range!");
+x1843 = x19;
+} else if (to_size_t(x1842)) {
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:294)
-Val x1843 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 4), ftw._2.arm1._0.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1843), "value out of range!");
-x1841 = x19;
+Val x1845 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 4), ftw._2.arm1._0.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1845), "value out of range!");
+x1843 = x19;
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:282)
-Val x1844 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 5), ftw.low.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1844), "value out of range!");
+Val x1846 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 5), ftw.low.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1846), "value out of range!");
 // U16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:50)
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:283)
-Val x1845 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 5), ftw.high.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1845), "value out of range!");
+Val x1847 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 5), ftw.high.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1847), "value out of range!");
 // builtin Sub
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:290)
-Val x1846 = (Val(1) - LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 5), ftw.lowIsZero._super), 0));
-ComponentStruct x1847;
+Val x1848 = (Val(1) - LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 5), ftw.lowIsZero._super), 0));
+ComponentStruct x1849;
 if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 5), ftw.lowIsZero._super), 0))) {
 // ArgU16(zirgen/circuit/rv32im/v2/dsl/lookups.zir:36)
 // NondetU16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:42)
 // U16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:50)
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:292)
-Val x1848 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 5), ftw._2.arm0._0.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1848), "value out of range!");
-x1847 = x19;
-} else if (to_size_t(x1846)) {
+Val x1850 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 5), ftw._2.arm0._0.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1850), "value out of range!");
+x1849 = x19;
+} else if (to_size_t(x1848)) {
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:294)
-Val x1849 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 5), ftw._2.arm1._0.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1849), "value out of range!");
-x1847 = x19;
+Val x1851 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 5), ftw._2.arm1._0.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1851), "value out of range!");
+x1849 = x19;
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:282)
-Val x1850 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 6), ftw.low.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1850), "value out of range!");
+Val x1852 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 6), ftw.low.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1852), "value out of range!");
 // U16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:50)
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:283)
-Val x1851 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 6), ftw.high.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1851), "value out of range!");
+Val x1853 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 6), ftw.high.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1853), "value out of range!");
 // builtin Sub
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:290)
-Val x1852 = (Val(1) - LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 6), ftw.lowIsZero._super), 0));
-ComponentStruct x1853;
+Val x1854 = (Val(1) - LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 6), ftw.lowIsZero._super), 0));
+ComponentStruct x1855;
 if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 6), ftw.lowIsZero._super), 0))) {
 // ArgU16(zirgen/circuit/rv32im/v2/dsl/lookups.zir:36)
 // NondetU16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:42)
 // U16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:50)
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:292)
-Val x1854 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 6), ftw._2.arm0._0.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1854), "value out of range!");
-x1853 = x19;
-} else if (to_size_t(x1852)) {
+Val x1856 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 6), ftw._2.arm0._0.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1856), "value out of range!");
+x1855 = x19;
+} else if (to_size_t(x1854)) {
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:294)
-Val x1855 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 6), ftw._2.arm1._0.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1855), "value out of range!");
-x1853 = x19;
+Val x1857 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 6), ftw._2.arm1._0.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1857), "value out of range!");
+x1855 = x19;
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:282)
-Val x1856 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 7), ftw.low.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1856), "value out of range!");
+Val x1858 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 7), ftw.low.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1858), "value out of range!");
 // U16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:50)
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:283)
-Val x1857 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 7), ftw.high.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1857), "value out of range!");
+Val x1859 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 7), ftw.high.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1859), "value out of range!");
 // builtin Sub
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:290)
-Val x1858 = (Val(1) - LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 7), ftw.lowIsZero._super), 0));
-ComponentStruct x1859;
+Val x1860 = (Val(1) - LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 7), ftw.lowIsZero._super), 0));
+ComponentStruct x1861;
 if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 7), ftw.lowIsZero._super), 0))) {
 // ArgU16(zirgen/circuit/rv32im/v2/dsl/lookups.zir:36)
 // NondetU16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:42)
 // U16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:50)
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:292)
-Val x1860 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 7), ftw._2.arm0._0.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1860), "value out of range!");
-x1859 = x19;
-} else if (to_size_t(x1858)) {
+Val x1862 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 7), ftw._2.arm0._0.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1862), "value out of range!");
+x1861 = x19;
+} else if (to_size_t(x1860)) {
 // FieldToWord(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:294)
-Val x1861 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 7), ftw._2.arm1._0.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x1861), "value out of range!");
-x1859 = x19;
+Val x1863 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._1), 7), ftw._2.arm1._0.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x1863), "value out of range!");
+x1861 = x19;
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
 // builtin NondetReg
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
-// PoseidonStoreState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:327)
-NondetRegStruct x1862 = NondetRegStruct{
+// PoseidonStoreState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:326)
+NondetRegStruct x1864 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
-NondetRegStruct x1863 = NondetRegStruct{
+NondetRegStruct x1865 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.stateAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:36)
-NondetRegStruct x1864 = NondetRegStruct{
+NondetRegStruct x1866 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.bufOutAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:37)
-NondetRegStruct x1865 = NondetRegStruct{
+NondetRegStruct x1867 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.isElem._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:38)
-NondetRegStruct x1866 = NondetRegStruct{
+NondetRegStruct x1868 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.checkOut._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:39)
-NondetRegStruct x1867 = NondetRegStruct{
+NondetRegStruct x1869 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.loadTxType._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:41)
-NondetRegStruct x1868 = NondetRegStruct{
+NondetRegStruct x1870 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.nextState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:42)
-NondetRegStruct x1869 = NondetRegStruct{
+NondetRegStruct x1871 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.subState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:43)
-NondetRegStruct x1870 = NondetRegStruct{
+NondetRegStruct x1872 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.bufInAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:44)
-NondetRegStruct x1871 = NondetRegStruct{
+NondetRegStruct x1873 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.count._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:45)
-NondetRegStruct x1872 = NondetRegStruct{
+NondetRegStruct x1874 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.mode._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:47)
-NondetRegStruct x1873 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 0), _super), 0)};
-NondetRegStruct x1874 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 1), _super), 0)};
 NondetRegStruct x1875 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 0), _super), 0)};
 NondetRegStruct x1876 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 1), _super), 0)};
 NondetRegStruct x1877 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 2), _super), 0)};
 NondetRegStruct x1878 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 3), _super), 0)};
 NondetRegStruct x1879 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 4), _super), 0)};
 NondetRegStruct x1880 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 5), _super), 0)};
 NondetRegStruct x1881 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 6), _super), 0)};
 NondetRegStruct x1882 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 7), _super), 0)};
 NondetRegStruct x1883 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 8), _super), 0)};
 NondetRegStruct x1884 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 9), _super), 0)};
 NondetRegStruct x1885 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 10), _super), 0)};
 NondetRegStruct x1886 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 11), _super), 0)};
 NondetRegStruct x1887 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 12), _super), 0)};
 NondetRegStruct x1888 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 13), _super), 0)};
 NondetRegStruct x1889 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 14), _super), 0)};
 NondetRegStruct x1890 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 15), _super), 0)};
 NondetRegStruct x1891 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 16), _super), 0)};
 NondetRegStruct x1892 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 17), _super), 0)};
 NondetRegStruct x1893 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 18), _super), 0)};
 NondetRegStruct x1894 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 19), _super), 0)};
 NondetRegStruct x1895 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 20), _super), 0)};
 NondetRegStruct x1896 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 21), _super), 0)};
+NondetRegStruct x1897 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 22), _super), 0)};
+NondetRegStruct x1898 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.inner), 23), _super), 0)};
 // builtin NondetExtReg
 // ExtReg(<preamble>:12)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:48)
-NondetExtRegStruct x1897 = NondetExtRegStruct{
+NondetExtRegStruct x1899 = NondetExtRegStruct{
   ._super = LOAD_EXT(LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef.arm7._super._super.zcheck._super), 0)};
 x1001 = PoseidonStateStruct{
-  .hasState = x1862,   .stateAddr = x1863,   .bufOutAddr = x1864,   .isElem = x1865,   .checkOut = x1866,   .loadTxType = x1867,   .nextState = x1868,   .subState = x1869,   .bufInAddr = x1870,   .count = x1871,   .mode = x1872,   .inner = NondetRegStruct24Array{x1873, x1874, x1875, x1876, x1877, x1878, x1879, x1880, x1881, x1882, x1883, x1884, x1885, x1886, x1887, x1888, x1889, x1890, x1891, x1892, x1893, x1894, x1895, x1896},   .zcheck = x1897};
+  .hasState = x1864,   .stateAddr = x1865,   .bufOutAddr = x1866,   .isElem = x1867,   .checkOut = x1868,   .loadTxType = x1869,   .nextState = x1870,   .subState = x1871,   .bufInAddr = x1872,   .count = x1873,   .mode = x1874,   .inner = NondetRegStruct24Array{x1875, x1876, x1877, x1878, x1879, x1880, x1881, x1882, x1883, x1884, x1885, x1886, x1887, x1888, x1889, x1890, x1891, x1892, x1893, x1894, x1895, x1896, x1897, x1898},   .zcheck = x1899};
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
-// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:472)
-PoseidonStateStruct x1898 = back_PoseidonState(ctx,0, LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef._super));
+// Poseidon0(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)
+PoseidonStateStruct x1900 = back_PoseidonState(ctx,0, LAYOUT_LOOKUP(layout0, instResult.arm9.stateRedef._super));
 x21 = InstOutputBaseStruct{
-  .newPc = x11,   .newState = x1898.nextState._super,   .newMode = x1898.mode._super,   .topState = x16};
+  .newPc = x11,   .newState = x1900.nextState._super,   .newMode = x1900.mode._super,   .topState = x16};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, majorOnehot._super), 10), _super), 0))) {
-PoseidonStateStruct x1899;
+PoseidonStateStruct x1901;
 if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 0), _super), 0))) {
 // builtin NondetReg
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
 // PoseidonExtRound(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:253)
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:490)
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:507)
 // Top(zirgen/circuit/rv32im/v2/dsl/top.zir:92)
-NondetRegStruct x1900 = NondetRegStruct{
+NondetRegStruct x1902 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
-NondetRegStruct x1901 = NondetRegStruct{
+NondetRegStruct x1903 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.stateAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:36)
-NondetRegStruct x1902 = NondetRegStruct{
+NondetRegStruct x1904 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.bufOutAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:37)
-NondetRegStruct x1903 = NondetRegStruct{
+NondetRegStruct x1905 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.isElem._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:38)
-NondetRegStruct x1904 = NondetRegStruct{
+NondetRegStruct x1906 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.checkOut._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:39)
-NondetRegStruct x1905 = NondetRegStruct{
+NondetRegStruct x1907 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.loadTxType._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:41)
-NondetRegStruct x1906 = NondetRegStruct{
+NondetRegStruct x1908 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.nextState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:42)
-NondetRegStruct x1907 = NondetRegStruct{
+NondetRegStruct x1909 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.subState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:43)
-NondetRegStruct x1908 = NondetRegStruct{
+NondetRegStruct x1910 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.bufInAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:44)
-NondetRegStruct x1909 = NondetRegStruct{
+NondetRegStruct x1911 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.count._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:45)
-NondetRegStruct x1910 = NondetRegStruct{
+NondetRegStruct x1912 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.mode._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:47)
-NondetRegStruct x1911 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 0), _super), 0)};
-NondetRegStruct x1912 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 1), _super), 0)};
 NondetRegStruct x1913 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 0), _super), 0)};
 NondetRegStruct x1914 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 1), _super), 0)};
 NondetRegStruct x1915 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 2), _super), 0)};
 NondetRegStruct x1916 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 3), _super), 0)};
 NondetRegStruct x1917 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 4), _super), 0)};
 NondetRegStruct x1918 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 5), _super), 0)};
 NondetRegStruct x1919 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 6), _super), 0)};
 NondetRegStruct x1920 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 7), _super), 0)};
 NondetRegStruct x1921 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 8), _super), 0)};
 NondetRegStruct x1922 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 9), _super), 0)};
 NondetRegStruct x1923 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 10), _super), 0)};
 NondetRegStruct x1924 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 11), _super), 0)};
 NondetRegStruct x1925 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 12), _super), 0)};
 NondetRegStruct x1926 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 13), _super), 0)};
 NondetRegStruct x1927 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 14), _super), 0)};
 NondetRegStruct x1928 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 15), _super), 0)};
 NondetRegStruct x1929 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 16), _super), 0)};
 NondetRegStruct x1930 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 17), _super), 0)};
 NondetRegStruct x1931 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 18), _super), 0)};
 NondetRegStruct x1932 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 19), _super), 0)};
 NondetRegStruct x1933 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 20), _super), 0)};
 NondetRegStruct x1934 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 21), _super), 0)};
+NondetRegStruct x1935 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 22), _super), 0)};
+NondetRegStruct x1936 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.inner), 23), _super), 0)};
 // builtin NondetExtReg
 // ExtReg(<preamble>:12)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:48)
-NondetExtRegStruct x1935 = NondetExtRegStruct{
+NondetExtRegStruct x1937 = NondetExtRegStruct{
   ._super = LOAD_EXT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm0._super.zcheck._super), 0)};
-x1899 = PoseidonStateStruct{
-  .hasState = x1900,   .stateAddr = x1901,   .bufOutAddr = x1902,   .isElem = x1903,   .checkOut = x1904,   .loadTxType = x1905,   .nextState = x1906,   .subState = x1907,   .bufInAddr = x1908,   .count = x1909,   .mode = x1910,   .inner = NondetRegStruct24Array{x1911, x1912, x1913, x1914, x1915, x1916, x1917, x1918, x1919, x1920, x1921, x1922, x1923, x1924, x1925, x1926, x1927, x1928, x1929, x1930, x1931, x1932, x1933, x1934},   .zcheck = x1935};
+x1901 = PoseidonStateStruct{
+  .hasState = x1902,   .stateAddr = x1903,   .bufOutAddr = x1904,   .isElem = x1905,   .checkOut = x1906,   .loadTxType = x1907,   .nextState = x1908,   .subState = x1909,   .bufInAddr = x1910,   .count = x1911,   .mode = x1912,   .inner = NondetRegStruct24Array{x1913, x1914, x1915, x1916, x1917, x1918, x1919, x1920, x1921, x1922, x1923, x1924, x1925, x1926, x1927, x1928, x1929, x1930, x1931, x1932, x1933, x1934, x1935, x1936},   .zcheck = x1937};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 1), _super), 0))) {
 // builtin NondetReg
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
 // PoseidonIntRounds(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:258)
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:491)
-NondetRegStruct x1936 = NondetRegStruct{
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:508)
+NondetRegStruct x1938 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
-NondetRegStruct x1937 = NondetRegStruct{
+NondetRegStruct x1939 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.stateAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:36)
-NondetRegStruct x1938 = NondetRegStruct{
+NondetRegStruct x1940 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.bufOutAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:37)
-NondetRegStruct x1939 = NondetRegStruct{
+NondetRegStruct x1941 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.isElem._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:38)
-NondetRegStruct x1940 = NondetRegStruct{
+NondetRegStruct x1942 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.checkOut._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:39)
-NondetRegStruct x1941 = NondetRegStruct{
+NondetRegStruct x1943 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.loadTxType._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:41)
-NondetRegStruct x1942 = NondetRegStruct{
+NondetRegStruct x1944 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.nextState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:42)
-NondetRegStruct x1943 = NondetRegStruct{
+NondetRegStruct x1945 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.subState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:43)
-NondetRegStruct x1944 = NondetRegStruct{
+NondetRegStruct x1946 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.bufInAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:44)
-NondetRegStruct x1945 = NondetRegStruct{
+NondetRegStruct x1947 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.count._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:45)
-NondetRegStruct x1946 = NondetRegStruct{
+NondetRegStruct x1948 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.mode._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:47)
-NondetRegStruct x1947 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 0), _super), 0)};
-NondetRegStruct x1948 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 1), _super), 0)};
 NondetRegStruct x1949 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 0), _super), 0)};
 NondetRegStruct x1950 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 1), _super), 0)};
 NondetRegStruct x1951 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 2), _super), 0)};
 NondetRegStruct x1952 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 3), _super), 0)};
 NondetRegStruct x1953 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 4), _super), 0)};
 NondetRegStruct x1954 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 5), _super), 0)};
 NondetRegStruct x1955 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 6), _super), 0)};
 NondetRegStruct x1956 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 7), _super), 0)};
 NondetRegStruct x1957 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 8), _super), 0)};
 NondetRegStruct x1958 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 9), _super), 0)};
 NondetRegStruct x1959 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 10), _super), 0)};
 NondetRegStruct x1960 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 11), _super), 0)};
 NondetRegStruct x1961 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 12), _super), 0)};
 NondetRegStruct x1962 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 13), _super), 0)};
 NondetRegStruct x1963 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 14), _super), 0)};
 NondetRegStruct x1964 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 15), _super), 0)};
 NondetRegStruct x1965 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 16), _super), 0)};
 NondetRegStruct x1966 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 17), _super), 0)};
 NondetRegStruct x1967 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 18), _super), 0)};
 NondetRegStruct x1968 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 19), _super), 0)};
 NondetRegStruct x1969 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 20), _super), 0)};
 NondetRegStruct x1970 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 21), _super), 0)};
+NondetRegStruct x1971 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 22), _super), 0)};
+NondetRegStruct x1972 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.inner), 23), _super), 0)};
 // builtin NondetExtReg
 // ExtReg(<preamble>:12)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:48)
-NondetExtRegStruct x1971 = NondetExtRegStruct{
+NondetExtRegStruct x1973 = NondetExtRegStruct{
   ._super = LOAD_EXT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm1._super.zcheck._super), 0)};
-x1899 = PoseidonStateStruct{
-  .hasState = x1936,   .stateAddr = x1937,   .bufOutAddr = x1938,   .isElem = x1939,   .checkOut = x1940,   .loadTxType = x1941,   .nextState = x1942,   .subState = x1943,   .bufInAddr = x1944,   .count = x1945,   .mode = x1946,   .inner = NondetRegStruct24Array{x1947, x1948, x1949, x1950, x1951, x1952, x1953, x1954, x1955, x1956, x1957, x1958, x1959, x1960, x1961, x1962, x1963, x1964, x1965, x1966, x1967, x1968, x1969, x1970},   .zcheck = x1971};
+x1901 = PoseidonStateStruct{
+  .hasState = x1938,   .stateAddr = x1939,   .bufOutAddr = x1940,   .isElem = x1941,   .checkOut = x1942,   .loadTxType = x1943,   .nextState = x1944,   .subState = x1945,   .bufInAddr = x1946,   .count = x1947,   .mode = x1948,   .inner = NondetRegStruct24Array{x1949, x1950, x1951, x1952, x1953, x1954, x1955, x1956, x1957, x1958, x1959, x1960, x1961, x1962, x1963, x1964, x1965, x1966, x1967, x1968, x1969, x1970, x1971, x1972},   .zcheck = x1973};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 2), _super), 0))) {
 // builtin NondetReg
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
 // PoseidonInvalid(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:61)
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:492)
-NondetRegStruct x1972 = NondetRegStruct{
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:509)
+NondetRegStruct x1974 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
-NondetRegStruct x1973 = NondetRegStruct{
+NondetRegStruct x1975 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.stateAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:36)
-NondetRegStruct x1974 = NondetRegStruct{
+NondetRegStruct x1976 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.bufOutAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:37)
-NondetRegStruct x1975 = NondetRegStruct{
+NondetRegStruct x1977 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.isElem._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:38)
-NondetRegStruct x1976 = NondetRegStruct{
+NondetRegStruct x1978 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.checkOut._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:39)
-NondetRegStruct x1977 = NondetRegStruct{
+NondetRegStruct x1979 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.loadTxType._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:41)
-NondetRegStruct x1978 = NondetRegStruct{
+NondetRegStruct x1980 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.nextState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:42)
-NondetRegStruct x1979 = NondetRegStruct{
+NondetRegStruct x1981 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.subState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:43)
-NondetRegStruct x1980 = NondetRegStruct{
+NondetRegStruct x1982 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.bufInAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:44)
-NondetRegStruct x1981 = NondetRegStruct{
+NondetRegStruct x1983 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.count._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:45)
-NondetRegStruct x1982 = NondetRegStruct{
+NondetRegStruct x1984 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.mode._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:47)
-NondetRegStruct x1983 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 0), _super), 0)};
-NondetRegStruct x1984 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 1), _super), 0)};
 NondetRegStruct x1985 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 0), _super), 0)};
 NondetRegStruct x1986 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 1), _super), 0)};
 NondetRegStruct x1987 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 2), _super), 0)};
 NondetRegStruct x1988 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 3), _super), 0)};
 NondetRegStruct x1989 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 4), _super), 0)};
 NondetRegStruct x1990 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 5), _super), 0)};
 NondetRegStruct x1991 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 6), _super), 0)};
 NondetRegStruct x1992 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 7), _super), 0)};
 NondetRegStruct x1993 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 8), _super), 0)};
 NondetRegStruct x1994 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 9), _super), 0)};
 NondetRegStruct x1995 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 10), _super), 0)};
 NondetRegStruct x1996 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 11), _super), 0)};
 NondetRegStruct x1997 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 12), _super), 0)};
 NondetRegStruct x1998 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 13), _super), 0)};
 NondetRegStruct x1999 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 14), _super), 0)};
 NondetRegStruct x2000 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 15), _super), 0)};
 NondetRegStruct x2001 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 16), _super), 0)};
 NondetRegStruct x2002 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 17), _super), 0)};
 NondetRegStruct x2003 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 18), _super), 0)};
 NondetRegStruct x2004 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 19), _super), 0)};
 NondetRegStruct x2005 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 20), _super), 0)};
 NondetRegStruct x2006 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 21), _super), 0)};
+NondetRegStruct x2007 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 22), _super), 0)};
+NondetRegStruct x2008 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.inner), 23), _super), 0)};
 // builtin NondetExtReg
 // ExtReg(<preamble>:12)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:48)
-NondetExtRegStruct x2007 = NondetExtRegStruct{
+NondetExtRegStruct x2009 = NondetExtRegStruct{
   ._super = LOAD_EXT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm2.zcheck._super), 0)};
-x1899 = PoseidonStateStruct{
-  .hasState = x1972,   .stateAddr = x1973,   .bufOutAddr = x1974,   .isElem = x1975,   .checkOut = x1976,   .loadTxType = x1977,   .nextState = x1978,   .subState = x1979,   .bufInAddr = x1980,   .count = x1981,   .mode = x1982,   .inner = NondetRegStruct24Array{x1983, x1984, x1985, x1986, x1987, x1988, x1989, x1990, x1991, x1992, x1993, x1994, x1995, x1996, x1997, x1998, x1999, x2000, x2001, x2002, x2003, x2004, x2005, x2006},   .zcheck = x2007};
+x1901 = PoseidonStateStruct{
+  .hasState = x1974,   .stateAddr = x1975,   .bufOutAddr = x1976,   .isElem = x1977,   .checkOut = x1978,   .loadTxType = x1979,   .nextState = x1980,   .subState = x1981,   .bufInAddr = x1982,   .count = x1983,   .mode = x1984,   .inner = NondetRegStruct24Array{x1985, x1986, x1987, x1988, x1989, x1990, x1991, x1992, x1993, x1994, x1995, x1996, x1997, x1998, x1999, x2000, x2001, x2002, x2003, x2004, x2005, x2006, x2007, x2008},   .zcheck = x2009};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 3), _super), 0))) {
 // builtin NondetReg
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:493)
-NondetRegStruct x2008 = NondetRegStruct{
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:510)
+NondetRegStruct x2010 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
-NondetRegStruct x2009 = NondetRegStruct{
+NondetRegStruct x2011 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.stateAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:36)
-NondetRegStruct x2010 = NondetRegStruct{
+NondetRegStruct x2012 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.bufOutAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:37)
-NondetRegStruct x2011 = NondetRegStruct{
+NondetRegStruct x2013 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.isElem._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:38)
-NondetRegStruct x2012 = NondetRegStruct{
+NondetRegStruct x2014 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.checkOut._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:39)
-NondetRegStruct x2013 = NondetRegStruct{
+NondetRegStruct x2015 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.loadTxType._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:41)
-NondetRegStruct x2014 = NondetRegStruct{
+NondetRegStruct x2016 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.nextState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:42)
-NondetRegStruct x2015 = NondetRegStruct{
+NondetRegStruct x2017 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.subState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:43)
-NondetRegStruct x2016 = NondetRegStruct{
+NondetRegStruct x2018 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.bufInAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:44)
-NondetRegStruct x2017 = NondetRegStruct{
+NondetRegStruct x2019 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.count._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:45)
-NondetRegStruct x2018 = NondetRegStruct{
+NondetRegStruct x2020 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.mode._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:47)
-NondetRegStruct x2019 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 0), _super), 0)};
-NondetRegStruct x2020 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 1), _super), 0)};
 NondetRegStruct x2021 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 0), _super), 0)};
 NondetRegStruct x2022 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 1), _super), 0)};
 NondetRegStruct x2023 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 2), _super), 0)};
 NondetRegStruct x2024 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 3), _super), 0)};
 NondetRegStruct x2025 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 4), _super), 0)};
 NondetRegStruct x2026 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 5), _super), 0)};
 NondetRegStruct x2027 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 6), _super), 0)};
 NondetRegStruct x2028 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 7), _super), 0)};
 NondetRegStruct x2029 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 8), _super), 0)};
 NondetRegStruct x2030 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 9), _super), 0)};
 NondetRegStruct x2031 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 10), _super), 0)};
 NondetRegStruct x2032 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 11), _super), 0)};
 NondetRegStruct x2033 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 12), _super), 0)};
 NondetRegStruct x2034 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 13), _super), 0)};
 NondetRegStruct x2035 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 14), _super), 0)};
 NondetRegStruct x2036 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 15), _super), 0)};
 NondetRegStruct x2037 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 16), _super), 0)};
 NondetRegStruct x2038 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 17), _super), 0)};
 NondetRegStruct x2039 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 18), _super), 0)};
 NondetRegStruct x2040 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 19), _super), 0)};
 NondetRegStruct x2041 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 20), _super), 0)};
 NondetRegStruct x2042 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 21), _super), 0)};
+NondetRegStruct x2043 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 22), _super), 0)};
+NondetRegStruct x2044 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.inner), 23), _super), 0)};
 // builtin NondetExtReg
 // ExtReg(<preamble>:12)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:48)
-NondetExtRegStruct x2043 = NondetExtRegStruct{
+NondetExtRegStruct x2045 = NondetExtRegStruct{
   ._super = LOAD_EXT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm3.zcheck._super), 0)};
-x1899 = PoseidonStateStruct{
-  .hasState = x2008,   .stateAddr = x2009,   .bufOutAddr = x2010,   .isElem = x2011,   .checkOut = x2012,   .loadTxType = x2013,   .nextState = x2014,   .subState = x2015,   .bufInAddr = x2016,   .count = x2017,   .mode = x2018,   .inner = NondetRegStruct24Array{x2019, x2020, x2021, x2022, x2023, x2024, x2025, x2026, x2027, x2028, x2029, x2030, x2031, x2032, x2033, x2034, x2035, x2036, x2037, x2038, x2039, x2040, x2041, x2042},   .zcheck = x2043};
+x1901 = PoseidonStateStruct{
+  .hasState = x2010,   .stateAddr = x2011,   .bufOutAddr = x2012,   .isElem = x2013,   .checkOut = x2014,   .loadTxType = x2015,   .nextState = x2016,   .subState = x2017,   .bufInAddr = x2018,   .count = x2019,   .mode = x2020,   .inner = NondetRegStruct24Array{x2021, x2022, x2023, x2024, x2025, x2026, x2027, x2028, x2029, x2030, x2031, x2032, x2033, x2034, x2035, x2036, x2037, x2038, x2039, x2040, x2041, x2042, x2043, x2044},   .zcheck = x2045};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 4), _super), 0))) {
 // builtin NondetReg
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:494)
-NondetRegStruct x2044 = NondetRegStruct{
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:511)
+NondetRegStruct x2046 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
-NondetRegStruct x2045 = NondetRegStruct{
+NondetRegStruct x2047 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.stateAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:36)
-NondetRegStruct x2046 = NondetRegStruct{
+NondetRegStruct x2048 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.bufOutAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:37)
-NondetRegStruct x2047 = NondetRegStruct{
+NondetRegStruct x2049 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.isElem._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:38)
-NondetRegStruct x2048 = NondetRegStruct{
+NondetRegStruct x2050 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.checkOut._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:39)
-NondetRegStruct x2049 = NondetRegStruct{
+NondetRegStruct x2051 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.loadTxType._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:41)
-NondetRegStruct x2050 = NondetRegStruct{
+NondetRegStruct x2052 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.nextState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:42)
-NondetRegStruct x2051 = NondetRegStruct{
+NondetRegStruct x2053 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.subState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:43)
-NondetRegStruct x2052 = NondetRegStruct{
+NondetRegStruct x2054 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.bufInAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:44)
-NondetRegStruct x2053 = NondetRegStruct{
+NondetRegStruct x2055 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.count._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:45)
-NondetRegStruct x2054 = NondetRegStruct{
+NondetRegStruct x2056 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.mode._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:47)
-NondetRegStruct x2055 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 0), _super), 0)};
-NondetRegStruct x2056 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 1), _super), 0)};
 NondetRegStruct x2057 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 0), _super), 0)};
 NondetRegStruct x2058 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 1), _super), 0)};
 NondetRegStruct x2059 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 2), _super), 0)};
 NondetRegStruct x2060 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 3), _super), 0)};
 NondetRegStruct x2061 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 4), _super), 0)};
 NondetRegStruct x2062 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 5), _super), 0)};
 NondetRegStruct x2063 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 6), _super), 0)};
 NondetRegStruct x2064 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 7), _super), 0)};
 NondetRegStruct x2065 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 8), _super), 0)};
 NondetRegStruct x2066 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 9), _super), 0)};
 NondetRegStruct x2067 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 10), _super), 0)};
 NondetRegStruct x2068 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 11), _super), 0)};
 NondetRegStruct x2069 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 12), _super), 0)};
 NondetRegStruct x2070 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 13), _super), 0)};
 NondetRegStruct x2071 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 14), _super), 0)};
 NondetRegStruct x2072 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 15), _super), 0)};
 NondetRegStruct x2073 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 16), _super), 0)};
 NondetRegStruct x2074 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 17), _super), 0)};
 NondetRegStruct x2075 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 18), _super), 0)};
 NondetRegStruct x2076 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 19), _super), 0)};
 NondetRegStruct x2077 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 20), _super), 0)};
 NondetRegStruct x2078 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 21), _super), 0)};
+NondetRegStruct x2079 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 22), _super), 0)};
+NondetRegStruct x2080 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.inner), 23), _super), 0)};
 // builtin NondetExtReg
 // ExtReg(<preamble>:12)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:48)
-NondetExtRegStruct x2079 = NondetExtRegStruct{
+NondetExtRegStruct x2081 = NondetExtRegStruct{
   ._super = LOAD_EXT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm4.zcheck._super), 0)};
-x1899 = PoseidonStateStruct{
-  .hasState = x2044,   .stateAddr = x2045,   .bufOutAddr = x2046,   .isElem = x2047,   .checkOut = x2048,   .loadTxType = x2049,   .nextState = x2050,   .subState = x2051,   .bufInAddr = x2052,   .count = x2053,   .mode = x2054,   .inner = NondetRegStruct24Array{x2055, x2056, x2057, x2058, x2059, x2060, x2061, x2062, x2063, x2064, x2065, x2066, x2067, x2068, x2069, x2070, x2071, x2072, x2073, x2074, x2075, x2076, x2077, x2078},   .zcheck = x2079};
+x1901 = PoseidonStateStruct{
+  .hasState = x2046,   .stateAddr = x2047,   .bufOutAddr = x2048,   .isElem = x2049,   .checkOut = x2050,   .loadTxType = x2051,   .nextState = x2052,   .subState = x2053,   .bufInAddr = x2054,   .count = x2055,   .mode = x2056,   .inner = NondetRegStruct24Array{x2057, x2058, x2059, x2060, x2061, x2062, x2063, x2064, x2065, x2066, x2067, x2068, x2069, x2070, x2071, x2072, x2073, x2074, x2075, x2076, x2077, x2078, x2079, x2080},   .zcheck = x2081};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 5), _super), 0))) {
 // builtin NondetReg
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:495)
-NondetRegStruct x2080 = NondetRegStruct{
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:512)
+NondetRegStruct x2082 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
-NondetRegStruct x2081 = NondetRegStruct{
+NondetRegStruct x2083 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.stateAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:36)
-NondetRegStruct x2082 = NondetRegStruct{
+NondetRegStruct x2084 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.bufOutAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:37)
-NondetRegStruct x2083 = NondetRegStruct{
+NondetRegStruct x2085 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.isElem._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:38)
-NondetRegStruct x2084 = NondetRegStruct{
+NondetRegStruct x2086 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.checkOut._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:39)
-NondetRegStruct x2085 = NondetRegStruct{
+NondetRegStruct x2087 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.loadTxType._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:41)
-NondetRegStruct x2086 = NondetRegStruct{
+NondetRegStruct x2088 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.nextState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:42)
-NondetRegStruct x2087 = NondetRegStruct{
+NondetRegStruct x2089 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.subState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:43)
-NondetRegStruct x2088 = NondetRegStruct{
+NondetRegStruct x2090 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.bufInAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:44)
-NondetRegStruct x2089 = NondetRegStruct{
+NondetRegStruct x2091 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.count._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:45)
-NondetRegStruct x2090 = NondetRegStruct{
+NondetRegStruct x2092 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.mode._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:47)
-NondetRegStruct x2091 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 0), _super), 0)};
-NondetRegStruct x2092 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 1), _super), 0)};
 NondetRegStruct x2093 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 0), _super), 0)};
 NondetRegStruct x2094 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 1), _super), 0)};
 NondetRegStruct x2095 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 2), _super), 0)};
 NondetRegStruct x2096 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 3), _super), 0)};
 NondetRegStruct x2097 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 4), _super), 0)};
 NondetRegStruct x2098 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 5), _super), 0)};
 NondetRegStruct x2099 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 6), _super), 0)};
 NondetRegStruct x2100 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 7), _super), 0)};
 NondetRegStruct x2101 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 8), _super), 0)};
 NondetRegStruct x2102 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 9), _super), 0)};
 NondetRegStruct x2103 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 10), _super), 0)};
 NondetRegStruct x2104 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 11), _super), 0)};
 NondetRegStruct x2105 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 12), _super), 0)};
 NondetRegStruct x2106 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 13), _super), 0)};
 NondetRegStruct x2107 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 14), _super), 0)};
 NondetRegStruct x2108 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 15), _super), 0)};
 NondetRegStruct x2109 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 16), _super), 0)};
 NondetRegStruct x2110 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 17), _super), 0)};
 NondetRegStruct x2111 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 18), _super), 0)};
 NondetRegStruct x2112 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 19), _super), 0)};
 NondetRegStruct x2113 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 20), _super), 0)};
 NondetRegStruct x2114 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 21), _super), 0)};
+NondetRegStruct x2115 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 22), _super), 0)};
+NondetRegStruct x2116 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.inner), 23), _super), 0)};
 // builtin NondetExtReg
 // ExtReg(<preamble>:12)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:48)
-NondetExtRegStruct x2115 = NondetExtRegStruct{
+NondetExtRegStruct x2117 = NondetExtRegStruct{
   ._super = LOAD_EXT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm5.zcheck._super), 0)};
-x1899 = PoseidonStateStruct{
-  .hasState = x2080,   .stateAddr = x2081,   .bufOutAddr = x2082,   .isElem = x2083,   .checkOut = x2084,   .loadTxType = x2085,   .nextState = x2086,   .subState = x2087,   .bufInAddr = x2088,   .count = x2089,   .mode = x2090,   .inner = NondetRegStruct24Array{x2091, x2092, x2093, x2094, x2095, x2096, x2097, x2098, x2099, x2100, x2101, x2102, x2103, x2104, x2105, x2106, x2107, x2108, x2109, x2110, x2111, x2112, x2113, x2114},   .zcheck = x2115};
+x1901 = PoseidonStateStruct{
+  .hasState = x2082,   .stateAddr = x2083,   .bufOutAddr = x2084,   .isElem = x2085,   .checkOut = x2086,   .loadTxType = x2087,   .nextState = x2088,   .subState = x2089,   .bufInAddr = x2090,   .count = x2091,   .mode = x2092,   .inner = NondetRegStruct24Array{x2093, x2094, x2095, x2096, x2097, x2098, x2099, x2100, x2101, x2102, x2103, x2104, x2105, x2106, x2107, x2108, x2109, x2110, x2111, x2112, x2113, x2114, x2115, x2116},   .zcheck = x2117};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 6), _super), 0))) {
 // builtin NondetReg
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:496)
-NondetRegStruct x2116 = NondetRegStruct{
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:513)
+NondetRegStruct x2118 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
-NondetRegStruct x2117 = NondetRegStruct{
+NondetRegStruct x2119 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.stateAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:36)
-NondetRegStruct x2118 = NondetRegStruct{
+NondetRegStruct x2120 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.bufOutAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:37)
-NondetRegStruct x2119 = NondetRegStruct{
+NondetRegStruct x2121 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.isElem._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:38)
-NondetRegStruct x2120 = NondetRegStruct{
+NondetRegStruct x2122 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.checkOut._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:39)
-NondetRegStruct x2121 = NondetRegStruct{
+NondetRegStruct x2123 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.loadTxType._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:41)
-NondetRegStruct x2122 = NondetRegStruct{
+NondetRegStruct x2124 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.nextState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:42)
-NondetRegStruct x2123 = NondetRegStruct{
+NondetRegStruct x2125 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.subState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:43)
-NondetRegStruct x2124 = NondetRegStruct{
+NondetRegStruct x2126 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.bufInAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:44)
-NondetRegStruct x2125 = NondetRegStruct{
+NondetRegStruct x2127 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.count._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:45)
-NondetRegStruct x2126 = NondetRegStruct{
+NondetRegStruct x2128 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.mode._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:47)
-NondetRegStruct x2127 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 0), _super), 0)};
-NondetRegStruct x2128 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 1), _super), 0)};
 NondetRegStruct x2129 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 0), _super), 0)};
 NondetRegStruct x2130 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 1), _super), 0)};
 NondetRegStruct x2131 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 2), _super), 0)};
 NondetRegStruct x2132 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 3), _super), 0)};
 NondetRegStruct x2133 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 4), _super), 0)};
 NondetRegStruct x2134 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 5), _super), 0)};
 NondetRegStruct x2135 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 6), _super), 0)};
 NondetRegStruct x2136 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 7), _super), 0)};
 NondetRegStruct x2137 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 8), _super), 0)};
 NondetRegStruct x2138 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 9), _super), 0)};
 NondetRegStruct x2139 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 10), _super), 0)};
 NondetRegStruct x2140 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 11), _super), 0)};
 NondetRegStruct x2141 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 12), _super), 0)};
 NondetRegStruct x2142 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 13), _super), 0)};
 NondetRegStruct x2143 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 14), _super), 0)};
 NondetRegStruct x2144 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 15), _super), 0)};
 NondetRegStruct x2145 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 16), _super), 0)};
 NondetRegStruct x2146 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 17), _super), 0)};
 NondetRegStruct x2147 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 18), _super), 0)};
 NondetRegStruct x2148 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 19), _super), 0)};
 NondetRegStruct x2149 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 20), _super), 0)};
 NondetRegStruct x2150 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 21), _super), 0)};
+NondetRegStruct x2151 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 22), _super), 0)};
+NondetRegStruct x2152 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.inner), 23), _super), 0)};
 // builtin NondetExtReg
 // ExtReg(<preamble>:12)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:48)
-NondetExtRegStruct x2151 = NondetExtRegStruct{
+NondetExtRegStruct x2153 = NondetExtRegStruct{
   ._super = LOAD_EXT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm6.zcheck._super), 0)};
-x1899 = PoseidonStateStruct{
-  .hasState = x2116,   .stateAddr = x2117,   .bufOutAddr = x2118,   .isElem = x2119,   .checkOut = x2120,   .loadTxType = x2121,   .nextState = x2122,   .subState = x2123,   .bufInAddr = x2124,   .count = x2125,   .mode = x2126,   .inner = NondetRegStruct24Array{x2127, x2128, x2129, x2130, x2131, x2132, x2133, x2134, x2135, x2136, x2137, x2138, x2139, x2140, x2141, x2142, x2143, x2144, x2145, x2146, x2147, x2148, x2149, x2150},   .zcheck = x2151};
+x1901 = PoseidonStateStruct{
+  .hasState = x2118,   .stateAddr = x2119,   .bufOutAddr = x2120,   .isElem = x2121,   .checkOut = x2122,   .loadTxType = x2123,   .nextState = x2124,   .subState = x2125,   .bufInAddr = x2126,   .count = x2127,   .mode = x2128,   .inner = NondetRegStruct24Array{x2129, x2130, x2131, x2132, x2133, x2134, x2135, x2136, x2137, x2138, x2139, x2140, x2141, x2142, x2143, x2144, x2145, x2146, x2147, x2148, x2149, x2150, x2151, x2152},   .zcheck = x2153};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 7), _super), 0))) {
 // builtin NondetReg
 // Reg(<preamble>:5)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:34)
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:497)
-NondetRegStruct x2152 = NondetRegStruct{
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:514)
+NondetRegStruct x2154 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.hasState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:35)
-NondetRegStruct x2153 = NondetRegStruct{
+NondetRegStruct x2155 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.stateAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:36)
-NondetRegStruct x2154 = NondetRegStruct{
+NondetRegStruct x2156 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.bufOutAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:37)
-NondetRegStruct x2155 = NondetRegStruct{
+NondetRegStruct x2157 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.isElem._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:38)
-NondetRegStruct x2156 = NondetRegStruct{
+NondetRegStruct x2158 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.checkOut._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:39)
-NondetRegStruct x2157 = NondetRegStruct{
+NondetRegStruct x2159 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.loadTxType._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:41)
-NondetRegStruct x2158 = NondetRegStruct{
+NondetRegStruct x2160 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.nextState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:42)
-NondetRegStruct x2159 = NondetRegStruct{
+NondetRegStruct x2161 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.subState._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:43)
-NondetRegStruct x2160 = NondetRegStruct{
+NondetRegStruct x2162 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.bufInAddr._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:44)
-NondetRegStruct x2161 = NondetRegStruct{
+NondetRegStruct x2163 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.count._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:45)
-NondetRegStruct x2162 = NondetRegStruct{
+NondetRegStruct x2164 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.mode._super), 0)};
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:47)
-NondetRegStruct x2163 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 0), _super), 0)};
-NondetRegStruct x2164 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 1), _super), 0)};
 NondetRegStruct x2165 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 0), _super), 0)};
 NondetRegStruct x2166 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 1), _super), 0)};
 NondetRegStruct x2167 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 2), _super), 0)};
 NondetRegStruct x2168 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 3), _super), 0)};
 NondetRegStruct x2169 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 4), _super), 0)};
 NondetRegStruct x2170 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 5), _super), 0)};
 NondetRegStruct x2171 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 6), _super), 0)};
 NondetRegStruct x2172 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 7), _super), 0)};
 NondetRegStruct x2173 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 8), _super), 0)};
 NondetRegStruct x2174 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 9), _super), 0)};
 NondetRegStruct x2175 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 10), _super), 0)};
 NondetRegStruct x2176 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 11), _super), 0)};
 NondetRegStruct x2177 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 12), _super), 0)};
 NondetRegStruct x2178 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 13), _super), 0)};
 NondetRegStruct x2179 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 14), _super), 0)};
 NondetRegStruct x2180 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 15), _super), 0)};
 NondetRegStruct x2181 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 16), _super), 0)};
 NondetRegStruct x2182 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 17), _super), 0)};
 NondetRegStruct x2183 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 18), _super), 0)};
 NondetRegStruct x2184 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 19), _super), 0)};
 NondetRegStruct x2185 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 20), _super), 0)};
 NondetRegStruct x2186 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 21), _super), 0)};
+NondetRegStruct x2187 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 22), _super), 0)};
+NondetRegStruct x2188 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.inner), 23), _super), 0)};
 // builtin NondetExtReg
 // ExtReg(<preamble>:12)
 // PoseidonState(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:48)
-NondetExtRegStruct x2187 = NondetExtRegStruct{
+NondetExtRegStruct x2189 = NondetExtRegStruct{
   ._super = LOAD_EXT(LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef.arm7.zcheck._super), 0)};
-x1899 = PoseidonStateStruct{
-  .hasState = x2152,   .stateAddr = x2153,   .bufOutAddr = x2154,   .isElem = x2155,   .checkOut = x2156,   .loadTxType = x2157,   .nextState = x2158,   .subState = x2159,   .bufInAddr = x2160,   .count = x2161,   .mode = x2162,   .inner = NondetRegStruct24Array{x2163, x2164, x2165, x2166, x2167, x2168, x2169, x2170, x2171, x2172, x2173, x2174, x2175, x2176, x2177, x2178, x2179, x2180, x2181, x2182, x2183, x2184, x2185, x2186},   .zcheck = x2187};
+x1901 = PoseidonStateStruct{
+  .hasState = x2154,   .stateAddr = x2155,   .bufOutAddr = x2156,   .isElem = x2157,   .checkOut = x2158,   .loadTxType = x2159,   .nextState = x2160,   .subState = x2161,   .bufInAddr = x2162,   .count = x2163,   .mode = x2164,   .inner = NondetRegStruct24Array{x2165, x2166, x2167, x2168, x2169, x2170, x2171, x2172, x2173, x2174, x2175, x2176, x2177, x2178, x2179, x2180, x2181, x2182, x2183, x2184, x2185, x2186, x2187, x2188},   .zcheck = x2189};
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
-// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:489)
-PoseidonStateStruct x2188 = back_PoseidonState(ctx,0, LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef._super));
+// Poseidon1(zirgen/circuit/rv32im/v2/dsl/inst_p2.zir:506)
+PoseidonStateStruct x2190 = back_PoseidonState(ctx,0, LAYOUT_LOOKUP(layout0, instResult.arm10.stateRedef._super));
 x21 = InstOutputBaseStruct{
-  .newPc = x11,   .newState = x2188.nextState._super,   .newMode = x2188.mode._super,   .topState = x16};
+  .newPc = x11,   .newState = x2190.nextState._super,   .newMode = x2190.mode._super,   .topState = x16};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, majorOnehot._super), 11), _super), 0))) {
-ShaStateStruct x2189;
+ShaStateStruct x2191;
 if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 0), _super), 0))) {
 // builtin NondetReg
 // Reg(<preamble>:5)
@@ -21938,225 +21972,223 @@ if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInp
 // ShaEcall(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:52)
 // Sha0(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:229)
 // Top(zirgen/circuit/rv32im/v2/dsl/top.zir:93)
-NondetRegStruct x2190 = NondetRegStruct{
+NondetRegStruct x2192 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.stateInAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:21)
-NondetRegStruct x2191 = NondetRegStruct{
+NondetRegStruct x2193 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.stateOutAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:22)
-NondetRegStruct x2192 = NondetRegStruct{
+NondetRegStruct x2194 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.dataAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:23)
-NondetRegStruct x2193 = NondetRegStruct{
+NondetRegStruct x2195 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.count._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:24)
-NondetRegStruct x2194 = NondetRegStruct{
+NondetRegStruct x2196 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.kAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:25)
-NondetRegStruct x2195 = NondetRegStruct{
+NondetRegStruct x2197 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.round._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:26)
-NondetRegStruct x2196 = NondetRegStruct{
+NondetRegStruct x2198 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.nextState._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:27)
-NondetRegStruct x2197 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 0), _super), 0)};
-NondetRegStruct x2198 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 1), _super), 0)};
 NondetRegStruct x2199 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 0), _super), 0)};
 NondetRegStruct x2200 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 1), _super), 0)};
 NondetRegStruct x2201 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 2), _super), 0)};
 NondetRegStruct x2202 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 3), _super), 0)};
 NondetRegStruct x2203 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 4), _super), 0)};
 NondetRegStruct x2204 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 5), _super), 0)};
 NondetRegStruct x2205 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 6), _super), 0)};
 NondetRegStruct x2206 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 7), _super), 0)};
 NondetRegStruct x2207 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 8), _super), 0)};
 NondetRegStruct x2208 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 9), _super), 0)};
 NondetRegStruct x2209 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 10), _super), 0)};
 NondetRegStruct x2210 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 11), _super), 0)};
 NondetRegStruct x2211 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 12), _super), 0)};
 NondetRegStruct x2212 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 13), _super), 0)};
 NondetRegStruct x2213 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 14), _super), 0)};
 NondetRegStruct x2214 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 15), _super), 0)};
 NondetRegStruct x2215 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 16), _super), 0)};
 NondetRegStruct x2216 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 17), _super), 0)};
 NondetRegStruct x2217 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 18), _super), 0)};
 NondetRegStruct x2218 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 19), _super), 0)};
 NondetRegStruct x2219 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 20), _super), 0)};
 NondetRegStruct x2220 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 21), _super), 0)};
 NondetRegStruct x2221 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 22), _super), 0)};
 NondetRegStruct x2222 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 23), _super), 0)};
 NondetRegStruct x2223 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 24), _super), 0)};
 NondetRegStruct x2224 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 25), _super), 0)};
 NondetRegStruct x2225 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 26), _super), 0)};
 NondetRegStruct x2226 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 27), _super), 0)};
 NondetRegStruct x2227 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 28), _super), 0)};
 NondetRegStruct x2228 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 29), _super), 0)};
+NondetRegStruct x2229 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 30), _super), 0)};
+NondetRegStruct x2230 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.a), 31), _super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:28)
-NondetRegStruct x2229 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 0), _super), 0)};
-NondetRegStruct x2230 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 1), _super), 0)};
 NondetRegStruct x2231 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 0), _super), 0)};
 NondetRegStruct x2232 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 1), _super), 0)};
 NondetRegStruct x2233 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 2), _super), 0)};
 NondetRegStruct x2234 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 3), _super), 0)};
 NondetRegStruct x2235 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 4), _super), 0)};
 NondetRegStruct x2236 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 5), _super), 0)};
 NondetRegStruct x2237 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 6), _super), 0)};
 NondetRegStruct x2238 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 7), _super), 0)};
 NondetRegStruct x2239 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 8), _super), 0)};
 NondetRegStruct x2240 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 9), _super), 0)};
 NondetRegStruct x2241 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 10), _super), 0)};
 NondetRegStruct x2242 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 11), _super), 0)};
 NondetRegStruct x2243 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 12), _super), 0)};
 NondetRegStruct x2244 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 13), _super), 0)};
 NondetRegStruct x2245 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 14), _super), 0)};
 NondetRegStruct x2246 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 15), _super), 0)};
 NondetRegStruct x2247 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 16), _super), 0)};
 NondetRegStruct x2248 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 17), _super), 0)};
 NondetRegStruct x2249 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 18), _super), 0)};
 NondetRegStruct x2250 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 19), _super), 0)};
 NondetRegStruct x2251 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 20), _super), 0)};
 NondetRegStruct x2252 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 21), _super), 0)};
 NondetRegStruct x2253 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 22), _super), 0)};
 NondetRegStruct x2254 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 23), _super), 0)};
 NondetRegStruct x2255 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 24), _super), 0)};
 NondetRegStruct x2256 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 25), _super), 0)};
 NondetRegStruct x2257 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 26), _super), 0)};
 NondetRegStruct x2258 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 27), _super), 0)};
 NondetRegStruct x2259 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 28), _super), 0)};
 NondetRegStruct x2260 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 29), _super), 0)};
+NondetRegStruct x2261 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 30), _super), 0)};
+NondetRegStruct x2262 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.e), 31), _super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:29)
-NondetRegStruct x2261 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 0), _super), 0)};
-NondetRegStruct x2262 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 1), _super), 0)};
 NondetRegStruct x2263 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 0), _super), 0)};
 NondetRegStruct x2264 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 1), _super), 0)};
 NondetRegStruct x2265 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 2), _super), 0)};
 NondetRegStruct x2266 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 3), _super), 0)};
 NondetRegStruct x2267 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 4), _super), 0)};
 NondetRegStruct x2268 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 5), _super), 0)};
 NondetRegStruct x2269 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 6), _super), 0)};
 NondetRegStruct x2270 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 7), _super), 0)};
 NondetRegStruct x2271 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 8), _super), 0)};
 NondetRegStruct x2272 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 9), _super), 0)};
 NondetRegStruct x2273 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 10), _super), 0)};
 NondetRegStruct x2274 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 11), _super), 0)};
 NondetRegStruct x2275 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 12), _super), 0)};
 NondetRegStruct x2276 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 13), _super), 0)};
 NondetRegStruct x2277 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 14), _super), 0)};
 NondetRegStruct x2278 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 15), _super), 0)};
 NondetRegStruct x2279 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 16), _super), 0)};
 NondetRegStruct x2280 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 17), _super), 0)};
 NondetRegStruct x2281 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 18), _super), 0)};
 NondetRegStruct x2282 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 19), _super), 0)};
 NondetRegStruct x2283 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 20), _super), 0)};
 NondetRegStruct x2284 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 21), _super), 0)};
 NondetRegStruct x2285 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 22), _super), 0)};
 NondetRegStruct x2286 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 23), _super), 0)};
 NondetRegStruct x2287 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 24), _super), 0)};
 NondetRegStruct x2288 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 25), _super), 0)};
 NondetRegStruct x2289 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 26), _super), 0)};
 NondetRegStruct x2290 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 27), _super), 0)};
 NondetRegStruct x2291 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 28), _super), 0)};
 NondetRegStruct x2292 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 29), _super), 0)};
+NondetRegStruct x2293 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 30), _super), 0)};
+NondetRegStruct x2294 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm0._super.w), 31), _super), 0)};
-x2189 = ShaStateStruct{
-  .stateInAddr = x2190,   .stateOutAddr = x2191,   .dataAddr = x2192,   .count = x2193,   .kAddr = x2194,   .round = x2195,   .nextState = x2196,   .a = ShaStateAStruct32Array{ShaStateAStruct{
-  ._super = x2197}, ShaStateAStruct{
-  ._super = x2198}, ShaStateAStruct{
+x2191 = ShaStateStruct{
+  .stateInAddr = x2192,   .stateOutAddr = x2193,   .dataAddr = x2194,   .count = x2195,   .kAddr = x2196,   .round = x2197,   .nextState = x2198,   .a = ShaStateAStruct32Array{ShaStateAStruct{
   ._super = x2199}, ShaStateAStruct{
   ._super = x2200}, ShaStateAStruct{
   ._super = x2201}, ShaStateAStruct{
@@ -22186,9 +22218,9 @@ x2189 = ShaStateStruct{
   ._super = x2225}, ShaStateAStruct{
   ._super = x2226}, ShaStateAStruct{
   ._super = x2227}, ShaStateAStruct{
-  ._super = x2228}},   .e = ShaStateEStruct32Array{ShaStateEStruct{
-  ._super = x2229}, ShaStateEStruct{
-  ._super = x2230}, ShaStateEStruct{
+  ._super = x2228}, ShaStateAStruct{
+  ._super = x2229}, ShaStateAStruct{
+  ._super = x2230}},   .e = ShaStateEStruct32Array{ShaStateEStruct{
   ._super = x2231}, ShaStateEStruct{
   ._super = x2232}, ShaStateEStruct{
   ._super = x2233}, ShaStateEStruct{
@@ -22218,9 +22250,9 @@ x2189 = ShaStateStruct{
   ._super = x2257}, ShaStateEStruct{
   ._super = x2258}, ShaStateEStruct{
   ._super = x2259}, ShaStateEStruct{
-  ._super = x2260}},   .w = ShaStateWStruct32Array{ShaStateWStruct{
-  ._super = x2261}, ShaStateWStruct{
-  ._super = x2262}, ShaStateWStruct{
+  ._super = x2260}, ShaStateEStruct{
+  ._super = x2261}, ShaStateEStruct{
+  ._super = x2262}},   .w = ShaStateWStruct32Array{ShaStateWStruct{
   ._super = x2263}, ShaStateWStruct{
   ._super = x2264}, ShaStateWStruct{
   ._super = x2265}, ShaStateWStruct{
@@ -22250,27 +22282,29 @@ x2189 = ShaStateStruct{
   ._super = x2289}, ShaStateWStruct{
   ._super = x2290}, ShaStateWStruct{
   ._super = x2291}, ShaStateWStruct{
-  ._super = x2292}}};
+  ._super = x2292}, ShaStateWStruct{
+  ._super = x2293}, ShaStateWStruct{
+  ._super = x2294}}};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 1), _super), 0))) {
 // builtin Sub
 // ShaLoadState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:101)
 // Sha0(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:230)
-Val x2293 = (Val(1) - LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super.lastRound._super._super), 0));
+Val x2295 = (Val(1) - LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super.lastRound._super._super), 0));
 // ShaLoadState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:102)
-Val x2294 = (Val(1) - LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super.countZero._super._super), 0));
-Val x2295;
+Val x2296 = (Val(1) - LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super.countZero._super._super), 0));
+Val x2297;
 if (to_size_t(LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super.lastRound._super._super), 0))) {
-Val x2296;
+Val x2298;
 if (to_size_t(LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super.countZero._super._super), 0))) {
-x2296 = Val(48);
-} else if (to_size_t(x2294)) {
-x2296 = Val(34);
+x2298 = Val(48);
+} else if (to_size_t(x2296)) {
+x2298 = Val(34);
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
-x2295 = x2296;
-} else if (to_size_t(x2293)) {
-x2295 = Val(33);
+x2297 = x2298;
+} else if (to_size_t(x2295)) {
+x2297 = Val(33);
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
@@ -22278,225 +22312,223 @@ x2295 = Val(33);
 // Reg(<preamble>:5)
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:20)
 // ShaLoadState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:114)
-NondetRegStruct x2297 = NondetRegStruct{
+NondetRegStruct x2299 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.stateInAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:21)
-NondetRegStruct x2298 = NondetRegStruct{
+NondetRegStruct x2300 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.stateOutAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:22)
-NondetRegStruct x2299 = NondetRegStruct{
+NondetRegStruct x2301 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.dataAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:23)
-NondetRegStruct x2300 = NondetRegStruct{
+NondetRegStruct x2302 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.count._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:24)
-NondetRegStruct x2301 = NondetRegStruct{
+NondetRegStruct x2303 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.kAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:25)
-NondetRegStruct x2302 = NondetRegStruct{
+NondetRegStruct x2304 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.round._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:26)
-NondetRegStruct x2303 = NondetRegStruct{
+NondetRegStruct x2305 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.nextState._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:27)
-NondetRegStruct x2304 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 0), _super), 0)};
-NondetRegStruct x2305 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 1), _super), 0)};
 NondetRegStruct x2306 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 0), _super), 0)};
 NondetRegStruct x2307 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 1), _super), 0)};
 NondetRegStruct x2308 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 2), _super), 0)};
 NondetRegStruct x2309 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 3), _super), 0)};
 NondetRegStruct x2310 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 4), _super), 0)};
 NondetRegStruct x2311 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 5), _super), 0)};
 NondetRegStruct x2312 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 6), _super), 0)};
 NondetRegStruct x2313 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 7), _super), 0)};
 NondetRegStruct x2314 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 8), _super), 0)};
 NondetRegStruct x2315 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 9), _super), 0)};
 NondetRegStruct x2316 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 10), _super), 0)};
 NondetRegStruct x2317 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 11), _super), 0)};
 NondetRegStruct x2318 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 12), _super), 0)};
 NondetRegStruct x2319 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 13), _super), 0)};
 NondetRegStruct x2320 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 14), _super), 0)};
 NondetRegStruct x2321 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 15), _super), 0)};
 NondetRegStruct x2322 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 16), _super), 0)};
 NondetRegStruct x2323 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 17), _super), 0)};
 NondetRegStruct x2324 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 18), _super), 0)};
 NondetRegStruct x2325 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 19), _super), 0)};
 NondetRegStruct x2326 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 20), _super), 0)};
 NondetRegStruct x2327 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 21), _super), 0)};
 NondetRegStruct x2328 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 22), _super), 0)};
 NondetRegStruct x2329 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 23), _super), 0)};
 NondetRegStruct x2330 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 24), _super), 0)};
 NondetRegStruct x2331 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 25), _super), 0)};
 NondetRegStruct x2332 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 26), _super), 0)};
 NondetRegStruct x2333 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 27), _super), 0)};
 NondetRegStruct x2334 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 28), _super), 0)};
 NondetRegStruct x2335 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 29), _super), 0)};
+NondetRegStruct x2336 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 30), _super), 0)};
+NondetRegStruct x2337 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.a), 31), _super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:28)
-NondetRegStruct x2336 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 0), _super), 0)};
-NondetRegStruct x2337 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 1), _super), 0)};
 NondetRegStruct x2338 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 0), _super), 0)};
 NondetRegStruct x2339 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 1), _super), 0)};
 NondetRegStruct x2340 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 2), _super), 0)};
 NondetRegStruct x2341 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 3), _super), 0)};
 NondetRegStruct x2342 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 4), _super), 0)};
 NondetRegStruct x2343 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 5), _super), 0)};
 NondetRegStruct x2344 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 6), _super), 0)};
 NondetRegStruct x2345 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 7), _super), 0)};
 NondetRegStruct x2346 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 8), _super), 0)};
 NondetRegStruct x2347 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 9), _super), 0)};
 NondetRegStruct x2348 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 10), _super), 0)};
 NondetRegStruct x2349 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 11), _super), 0)};
 NondetRegStruct x2350 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 12), _super), 0)};
 NondetRegStruct x2351 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 13), _super), 0)};
 NondetRegStruct x2352 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 14), _super), 0)};
 NondetRegStruct x2353 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 15), _super), 0)};
 NondetRegStruct x2354 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 16), _super), 0)};
 NondetRegStruct x2355 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 17), _super), 0)};
 NondetRegStruct x2356 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 18), _super), 0)};
 NondetRegStruct x2357 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 19), _super), 0)};
 NondetRegStruct x2358 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 20), _super), 0)};
 NondetRegStruct x2359 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 21), _super), 0)};
 NondetRegStruct x2360 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 22), _super), 0)};
 NondetRegStruct x2361 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 23), _super), 0)};
 NondetRegStruct x2362 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 24), _super), 0)};
 NondetRegStruct x2363 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 25), _super), 0)};
 NondetRegStruct x2364 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 26), _super), 0)};
 NondetRegStruct x2365 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 27), _super), 0)};
 NondetRegStruct x2366 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 28), _super), 0)};
 NondetRegStruct x2367 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 29), _super), 0)};
+NondetRegStruct x2368 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 30), _super), 0)};
+NondetRegStruct x2369 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.e), 31), _super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:29)
-NondetRegStruct x2368 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 0), _super), 0)};
-NondetRegStruct x2369 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 1), _super), 0)};
 NondetRegStruct x2370 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 0), _super), 0)};
 NondetRegStruct x2371 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 1), _super), 0)};
 NondetRegStruct x2372 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 2), _super), 0)};
 NondetRegStruct x2373 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 3), _super), 0)};
 NondetRegStruct x2374 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 4), _super), 0)};
 NondetRegStruct x2375 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 5), _super), 0)};
 NondetRegStruct x2376 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 6), _super), 0)};
 NondetRegStruct x2377 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 7), _super), 0)};
 NondetRegStruct x2378 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 8), _super), 0)};
 NondetRegStruct x2379 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 9), _super), 0)};
 NondetRegStruct x2380 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 10), _super), 0)};
 NondetRegStruct x2381 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 11), _super), 0)};
 NondetRegStruct x2382 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 12), _super), 0)};
 NondetRegStruct x2383 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 13), _super), 0)};
 NondetRegStruct x2384 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 14), _super), 0)};
 NondetRegStruct x2385 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 15), _super), 0)};
 NondetRegStruct x2386 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 16), _super), 0)};
 NondetRegStruct x2387 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 17), _super), 0)};
 NondetRegStruct x2388 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 18), _super), 0)};
 NondetRegStruct x2389 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 19), _super), 0)};
 NondetRegStruct x2390 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 20), _super), 0)};
 NondetRegStruct x2391 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 21), _super), 0)};
 NondetRegStruct x2392 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 22), _super), 0)};
 NondetRegStruct x2393 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 23), _super), 0)};
 NondetRegStruct x2394 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 24), _super), 0)};
 NondetRegStruct x2395 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 25), _super), 0)};
 NondetRegStruct x2396 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 26), _super), 0)};
 NondetRegStruct x2397 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 27), _super), 0)};
 NondetRegStruct x2398 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 28), _super), 0)};
 NondetRegStruct x2399 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 29), _super), 0)};
+NondetRegStruct x2400 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 30), _super), 0)};
+NondetRegStruct x2401 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm1._super._super.w), 31), _super), 0)};
-x2189 = ShaStateStruct{
-  .stateInAddr = x2297,   .stateOutAddr = x2298,   .dataAddr = x2299,   .count = x2300,   .kAddr = x2301,   .round = x2302,   .nextState = x2303,   .a = ShaStateAStruct32Array{ShaStateAStruct{
-  ._super = x2304}, ShaStateAStruct{
-  ._super = x2305}, ShaStateAStruct{
+x2191 = ShaStateStruct{
+  .stateInAddr = x2299,   .stateOutAddr = x2300,   .dataAddr = x2301,   .count = x2302,   .kAddr = x2303,   .round = x2304,   .nextState = x2305,   .a = ShaStateAStruct32Array{ShaStateAStruct{
   ._super = x2306}, ShaStateAStruct{
   ._super = x2307}, ShaStateAStruct{
   ._super = x2308}, ShaStateAStruct{
@@ -22526,9 +22558,9 @@ x2189 = ShaStateStruct{
   ._super = x2332}, ShaStateAStruct{
   ._super = x2333}, ShaStateAStruct{
   ._super = x2334}, ShaStateAStruct{
-  ._super = x2335}},   .e = ShaStateEStruct32Array{ShaStateEStruct{
-  ._super = x2336}, ShaStateEStruct{
-  ._super = x2337}, ShaStateEStruct{
+  ._super = x2335}, ShaStateAStruct{
+  ._super = x2336}, ShaStateAStruct{
+  ._super = x2337}},   .e = ShaStateEStruct32Array{ShaStateEStruct{
   ._super = x2338}, ShaStateEStruct{
   ._super = x2339}, ShaStateEStruct{
   ._super = x2340}, ShaStateEStruct{
@@ -22558,9 +22590,9 @@ x2189 = ShaStateStruct{
   ._super = x2364}, ShaStateEStruct{
   ._super = x2365}, ShaStateEStruct{
   ._super = x2366}, ShaStateEStruct{
-  ._super = x2367}},   .w = ShaStateWStruct32Array{ShaStateWStruct{
-  ._super = x2368}, ShaStateWStruct{
-  ._super = x2369}, ShaStateWStruct{
+  ._super = x2367}, ShaStateEStruct{
+  ._super = x2368}, ShaStateEStruct{
+  ._super = x2369}},   .w = ShaStateWStruct32Array{ShaStateWStruct{
   ._super = x2370}, ShaStateWStruct{
   ._super = x2371}, ShaStateWStruct{
   ._super = x2372}, ShaStateWStruct{
@@ -22590,231 +22622,231 @@ x2189 = ShaStateStruct{
   ._super = x2396}, ShaStateWStruct{
   ._super = x2397}, ShaStateWStruct{
   ._super = x2398}, ShaStateWStruct{
-  ._super = x2399}}};
+  ._super = x2399}, ShaStateWStruct{
+  ._super = x2400}, ShaStateWStruct{
+  ._super = x2401}}};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 2), _super), 0))) {
 // Reg(<preamble>:5)
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:20)
 // ShaLoadData(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:144)
 // Sha0(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:231)
-NondetRegStruct x2400 = NondetRegStruct{
+NondetRegStruct x2402 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.stateInAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:21)
-NondetRegStruct x2401 = NondetRegStruct{
+NondetRegStruct x2403 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.stateOutAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:22)
-NondetRegStruct x2402 = NondetRegStruct{
+NondetRegStruct x2404 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.dataAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:23)
-NondetRegStruct x2403 = NondetRegStruct{
+NondetRegStruct x2405 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.count._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:24)
-NondetRegStruct x2404 = NondetRegStruct{
+NondetRegStruct x2406 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.kAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:25)
-NondetRegStruct x2405 = NondetRegStruct{
+NondetRegStruct x2407 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.round._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:26)
-NondetRegStruct x2406 = NondetRegStruct{
+NondetRegStruct x2408 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.nextState._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:27)
-NondetRegStruct x2407 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 0), _super), 0)};
-NondetRegStruct x2408 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 1), _super), 0)};
 NondetRegStruct x2409 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 0), _super), 0)};
 NondetRegStruct x2410 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 1), _super), 0)};
 NondetRegStruct x2411 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 2), _super), 0)};
 NondetRegStruct x2412 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 3), _super), 0)};
 NondetRegStruct x2413 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 4), _super), 0)};
 NondetRegStruct x2414 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 5), _super), 0)};
 NondetRegStruct x2415 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 6), _super), 0)};
 NondetRegStruct x2416 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 7), _super), 0)};
 NondetRegStruct x2417 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 8), _super), 0)};
 NondetRegStruct x2418 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 9), _super), 0)};
 NondetRegStruct x2419 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 10), _super), 0)};
 NondetRegStruct x2420 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 11), _super), 0)};
 NondetRegStruct x2421 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 12), _super), 0)};
 NondetRegStruct x2422 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 13), _super), 0)};
 NondetRegStruct x2423 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 14), _super), 0)};
 NondetRegStruct x2424 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 15), _super), 0)};
 NondetRegStruct x2425 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 16), _super), 0)};
 NondetRegStruct x2426 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 17), _super), 0)};
 NondetRegStruct x2427 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 18), _super), 0)};
 NondetRegStruct x2428 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 19), _super), 0)};
 NondetRegStruct x2429 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 20), _super), 0)};
 NondetRegStruct x2430 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 21), _super), 0)};
 NondetRegStruct x2431 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 22), _super), 0)};
 NondetRegStruct x2432 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 23), _super), 0)};
 NondetRegStruct x2433 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 24), _super), 0)};
 NondetRegStruct x2434 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 25), _super), 0)};
 NondetRegStruct x2435 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 26), _super), 0)};
 NondetRegStruct x2436 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 27), _super), 0)};
 NondetRegStruct x2437 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 28), _super), 0)};
 NondetRegStruct x2438 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 29), _super), 0)};
+NondetRegStruct x2439 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 30), _super), 0)};
+NondetRegStruct x2440 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.a), 31), _super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:28)
-NondetRegStruct x2439 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 0), _super), 0)};
-NondetRegStruct x2440 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 1), _super), 0)};
 NondetRegStruct x2441 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 0), _super), 0)};
 NondetRegStruct x2442 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 1), _super), 0)};
 NondetRegStruct x2443 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 2), _super), 0)};
 NondetRegStruct x2444 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 3), _super), 0)};
 NondetRegStruct x2445 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 4), _super), 0)};
 NondetRegStruct x2446 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 5), _super), 0)};
 NondetRegStruct x2447 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 6), _super), 0)};
 NondetRegStruct x2448 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 7), _super), 0)};
 NondetRegStruct x2449 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 8), _super), 0)};
 NondetRegStruct x2450 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 9), _super), 0)};
 NondetRegStruct x2451 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 10), _super), 0)};
 NondetRegStruct x2452 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 11), _super), 0)};
 NondetRegStruct x2453 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 12), _super), 0)};
 NondetRegStruct x2454 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 13), _super), 0)};
 NondetRegStruct x2455 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 14), _super), 0)};
 NondetRegStruct x2456 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 15), _super), 0)};
 NondetRegStruct x2457 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 16), _super), 0)};
 NondetRegStruct x2458 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 17), _super), 0)};
 NondetRegStruct x2459 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 18), _super), 0)};
 NondetRegStruct x2460 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 19), _super), 0)};
 NondetRegStruct x2461 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 20), _super), 0)};
 NondetRegStruct x2462 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 21), _super), 0)};
 NondetRegStruct x2463 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 22), _super), 0)};
 NondetRegStruct x2464 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 23), _super), 0)};
 NondetRegStruct x2465 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 24), _super), 0)};
 NondetRegStruct x2466 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 25), _super), 0)};
 NondetRegStruct x2467 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 26), _super), 0)};
 NondetRegStruct x2468 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 27), _super), 0)};
 NondetRegStruct x2469 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 28), _super), 0)};
 NondetRegStruct x2470 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 29), _super), 0)};
+NondetRegStruct x2471 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 30), _super), 0)};
+NondetRegStruct x2472 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.e), 31), _super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:29)
-NondetRegStruct x2471 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 0), _super), 0)};
-NondetRegStruct x2472 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 1), _super), 0)};
 NondetRegStruct x2473 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 0), _super), 0)};
 NondetRegStruct x2474 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 1), _super), 0)};
 NondetRegStruct x2475 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 2), _super), 0)};
 NondetRegStruct x2476 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 3), _super), 0)};
 NondetRegStruct x2477 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 4), _super), 0)};
 NondetRegStruct x2478 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 5), _super), 0)};
 NondetRegStruct x2479 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 6), _super), 0)};
 NondetRegStruct x2480 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 7), _super), 0)};
 NondetRegStruct x2481 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 8), _super), 0)};
 NondetRegStruct x2482 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 9), _super), 0)};
 NondetRegStruct x2483 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 10), _super), 0)};
 NondetRegStruct x2484 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 11), _super), 0)};
 NondetRegStruct x2485 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 12), _super), 0)};
 NondetRegStruct x2486 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 13), _super), 0)};
 NondetRegStruct x2487 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 14), _super), 0)};
 NondetRegStruct x2488 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 15), _super), 0)};
 NondetRegStruct x2489 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 16), _super), 0)};
 NondetRegStruct x2490 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 17), _super), 0)};
 NondetRegStruct x2491 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 18), _super), 0)};
 NondetRegStruct x2492 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 19), _super), 0)};
 NondetRegStruct x2493 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 20), _super), 0)};
 NondetRegStruct x2494 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 21), _super), 0)};
 NondetRegStruct x2495 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 22), _super), 0)};
 NondetRegStruct x2496 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 23), _super), 0)};
 NondetRegStruct x2497 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 24), _super), 0)};
 NondetRegStruct x2498 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 25), _super), 0)};
 NondetRegStruct x2499 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 26), _super), 0)};
 NondetRegStruct x2500 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 27), _super), 0)};
 NondetRegStruct x2501 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 28), _super), 0)};
 NondetRegStruct x2502 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 29), _super), 0)};
+NondetRegStruct x2503 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 30), _super), 0)};
+NondetRegStruct x2504 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm2._super._super.w), 31), _super), 0)};
-x2189 = ShaStateStruct{
-  .stateInAddr = x2400,   .stateOutAddr = x2401,   .dataAddr = x2402,   .count = x2403,   .kAddr = x2404,   .round = x2405,   .nextState = x2406,   .a = ShaStateAStruct32Array{ShaStateAStruct{
-  ._super = x2407}, ShaStateAStruct{
-  ._super = x2408}, ShaStateAStruct{
+x2191 = ShaStateStruct{
+  .stateInAddr = x2402,   .stateOutAddr = x2403,   .dataAddr = x2404,   .count = x2405,   .kAddr = x2406,   .round = x2407,   .nextState = x2408,   .a = ShaStateAStruct32Array{ShaStateAStruct{
   ._super = x2409}, ShaStateAStruct{
   ._super = x2410}, ShaStateAStruct{
   ._super = x2411}, ShaStateAStruct{
@@ -22844,9 +22876,9 @@ x2189 = ShaStateStruct{
   ._super = x2435}, ShaStateAStruct{
   ._super = x2436}, ShaStateAStruct{
   ._super = x2437}, ShaStateAStruct{
-  ._super = x2438}},   .e = ShaStateEStruct32Array{ShaStateEStruct{
-  ._super = x2439}, ShaStateEStruct{
-  ._super = x2440}, ShaStateEStruct{
+  ._super = x2438}, ShaStateAStruct{
+  ._super = x2439}, ShaStateAStruct{
+  ._super = x2440}},   .e = ShaStateEStruct32Array{ShaStateEStruct{
   ._super = x2441}, ShaStateEStruct{
   ._super = x2442}, ShaStateEStruct{
   ._super = x2443}, ShaStateEStruct{
@@ -22876,9 +22908,9 @@ x2189 = ShaStateStruct{
   ._super = x2467}, ShaStateEStruct{
   ._super = x2468}, ShaStateEStruct{
   ._super = x2469}, ShaStateEStruct{
-  ._super = x2470}},   .w = ShaStateWStruct32Array{ShaStateWStruct{
-  ._super = x2471}, ShaStateWStruct{
-  ._super = x2472}, ShaStateWStruct{
+  ._super = x2470}, ShaStateEStruct{
+  ._super = x2471}, ShaStateEStruct{
+  ._super = x2472}},   .w = ShaStateWStruct32Array{ShaStateWStruct{
   ._super = x2473}, ShaStateWStruct{
   ._super = x2474}, ShaStateWStruct{
   ._super = x2475}, ShaStateWStruct{
@@ -22908,231 +22940,231 @@ x2189 = ShaStateStruct{
   ._super = x2499}, ShaStateWStruct{
   ._super = x2500}, ShaStateWStruct{
   ._super = x2501}, ShaStateWStruct{
-  ._super = x2502}}};
+  ._super = x2502}, ShaStateWStruct{
+  ._super = x2503}, ShaStateWStruct{
+  ._super = x2504}}};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 3), _super), 0))) {
 // Reg(<preamble>:5)
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:20)
 // ShaMix(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:172)
 // Sha0(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:232)
-NondetRegStruct x2503 = NondetRegStruct{
+NondetRegStruct x2505 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.stateInAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:21)
-NondetRegStruct x2504 = NondetRegStruct{
+NondetRegStruct x2506 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.stateOutAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:22)
-NondetRegStruct x2505 = NondetRegStruct{
+NondetRegStruct x2507 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.dataAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:23)
-NondetRegStruct x2506 = NondetRegStruct{
+NondetRegStruct x2508 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.count._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:24)
-NondetRegStruct x2507 = NondetRegStruct{
+NondetRegStruct x2509 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.kAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:25)
-NondetRegStruct x2508 = NondetRegStruct{
+NondetRegStruct x2510 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.round._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:26)
-NondetRegStruct x2509 = NondetRegStruct{
+NondetRegStruct x2511 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.nextState._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:27)
-NondetRegStruct x2510 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 0), _super), 0)};
-NondetRegStruct x2511 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 1), _super), 0)};
 NondetRegStruct x2512 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 0), _super), 0)};
 NondetRegStruct x2513 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 1), _super), 0)};
 NondetRegStruct x2514 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 2), _super), 0)};
 NondetRegStruct x2515 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 3), _super), 0)};
 NondetRegStruct x2516 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 4), _super), 0)};
 NondetRegStruct x2517 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 5), _super), 0)};
 NondetRegStruct x2518 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 6), _super), 0)};
 NondetRegStruct x2519 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 7), _super), 0)};
 NondetRegStruct x2520 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 8), _super), 0)};
 NondetRegStruct x2521 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 9), _super), 0)};
 NondetRegStruct x2522 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 10), _super), 0)};
 NondetRegStruct x2523 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 11), _super), 0)};
 NondetRegStruct x2524 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 12), _super), 0)};
 NondetRegStruct x2525 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 13), _super), 0)};
 NondetRegStruct x2526 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 14), _super), 0)};
 NondetRegStruct x2527 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 15), _super), 0)};
 NondetRegStruct x2528 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 16), _super), 0)};
 NondetRegStruct x2529 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 17), _super), 0)};
 NondetRegStruct x2530 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 18), _super), 0)};
 NondetRegStruct x2531 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 19), _super), 0)};
 NondetRegStruct x2532 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 20), _super), 0)};
 NondetRegStruct x2533 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 21), _super), 0)};
 NondetRegStruct x2534 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 22), _super), 0)};
 NondetRegStruct x2535 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 23), _super), 0)};
 NondetRegStruct x2536 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 24), _super), 0)};
 NondetRegStruct x2537 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 25), _super), 0)};
 NondetRegStruct x2538 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 26), _super), 0)};
 NondetRegStruct x2539 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 27), _super), 0)};
 NondetRegStruct x2540 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 28), _super), 0)};
 NondetRegStruct x2541 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 29), _super), 0)};
+NondetRegStruct x2542 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 30), _super), 0)};
+NondetRegStruct x2543 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.a), 31), _super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:28)
-NondetRegStruct x2542 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 0), _super), 0)};
-NondetRegStruct x2543 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 1), _super), 0)};
 NondetRegStruct x2544 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 0), _super), 0)};
 NondetRegStruct x2545 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 1), _super), 0)};
 NondetRegStruct x2546 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 2), _super), 0)};
 NondetRegStruct x2547 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 3), _super), 0)};
 NondetRegStruct x2548 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 4), _super), 0)};
 NondetRegStruct x2549 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 5), _super), 0)};
 NondetRegStruct x2550 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 6), _super), 0)};
 NondetRegStruct x2551 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 7), _super), 0)};
 NondetRegStruct x2552 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 8), _super), 0)};
 NondetRegStruct x2553 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 9), _super), 0)};
 NondetRegStruct x2554 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 10), _super), 0)};
 NondetRegStruct x2555 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 11), _super), 0)};
 NondetRegStruct x2556 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 12), _super), 0)};
 NondetRegStruct x2557 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 13), _super), 0)};
 NondetRegStruct x2558 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 14), _super), 0)};
 NondetRegStruct x2559 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 15), _super), 0)};
 NondetRegStruct x2560 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 16), _super), 0)};
 NondetRegStruct x2561 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 17), _super), 0)};
 NondetRegStruct x2562 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 18), _super), 0)};
 NondetRegStruct x2563 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 19), _super), 0)};
 NondetRegStruct x2564 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 20), _super), 0)};
 NondetRegStruct x2565 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 21), _super), 0)};
 NondetRegStruct x2566 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 22), _super), 0)};
 NondetRegStruct x2567 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 23), _super), 0)};
 NondetRegStruct x2568 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 24), _super), 0)};
 NondetRegStruct x2569 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 25), _super), 0)};
 NondetRegStruct x2570 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 26), _super), 0)};
 NondetRegStruct x2571 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 27), _super), 0)};
 NondetRegStruct x2572 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 28), _super), 0)};
 NondetRegStruct x2573 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 29), _super), 0)};
+NondetRegStruct x2574 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 30), _super), 0)};
+NondetRegStruct x2575 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.e), 31), _super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:29)
-NondetRegStruct x2574 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 0), _super), 0)};
-NondetRegStruct x2575 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 1), _super), 0)};
 NondetRegStruct x2576 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 0), _super), 0)};
 NondetRegStruct x2577 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 1), _super), 0)};
 NondetRegStruct x2578 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 2), _super), 0)};
 NondetRegStruct x2579 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 3), _super), 0)};
 NondetRegStruct x2580 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 4), _super), 0)};
 NondetRegStruct x2581 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 5), _super), 0)};
 NondetRegStruct x2582 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 6), _super), 0)};
 NondetRegStruct x2583 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 7), _super), 0)};
 NondetRegStruct x2584 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 8), _super), 0)};
 NondetRegStruct x2585 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 9), _super), 0)};
 NondetRegStruct x2586 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 10), _super), 0)};
 NondetRegStruct x2587 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 11), _super), 0)};
 NondetRegStruct x2588 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 12), _super), 0)};
 NondetRegStruct x2589 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 13), _super), 0)};
 NondetRegStruct x2590 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 14), _super), 0)};
 NondetRegStruct x2591 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 15), _super), 0)};
 NondetRegStruct x2592 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 16), _super), 0)};
 NondetRegStruct x2593 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 17), _super), 0)};
 NondetRegStruct x2594 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 18), _super), 0)};
 NondetRegStruct x2595 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 19), _super), 0)};
 NondetRegStruct x2596 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 20), _super), 0)};
 NondetRegStruct x2597 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 21), _super), 0)};
 NondetRegStruct x2598 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 22), _super), 0)};
 NondetRegStruct x2599 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 23), _super), 0)};
 NondetRegStruct x2600 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 24), _super), 0)};
 NondetRegStruct x2601 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 25), _super), 0)};
 NondetRegStruct x2602 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 26), _super), 0)};
 NondetRegStruct x2603 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 27), _super), 0)};
 NondetRegStruct x2604 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 28), _super), 0)};
 NondetRegStruct x2605 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 29), _super), 0)};
+NondetRegStruct x2606 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 30), _super), 0)};
+NondetRegStruct x2607 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm3._super._super.w), 31), _super), 0)};
-x2189 = ShaStateStruct{
-  .stateInAddr = x2503,   .stateOutAddr = x2504,   .dataAddr = x2505,   .count = x2506,   .kAddr = x2507,   .round = x2508,   .nextState = x2509,   .a = ShaStateAStruct32Array{ShaStateAStruct{
-  ._super = x2510}, ShaStateAStruct{
-  ._super = x2511}, ShaStateAStruct{
+x2191 = ShaStateStruct{
+  .stateInAddr = x2505,   .stateOutAddr = x2506,   .dataAddr = x2507,   .count = x2508,   .kAddr = x2509,   .round = x2510,   .nextState = x2511,   .a = ShaStateAStruct32Array{ShaStateAStruct{
   ._super = x2512}, ShaStateAStruct{
   ._super = x2513}, ShaStateAStruct{
   ._super = x2514}, ShaStateAStruct{
@@ -23162,9 +23194,9 @@ x2189 = ShaStateStruct{
   ._super = x2538}, ShaStateAStruct{
   ._super = x2539}, ShaStateAStruct{
   ._super = x2540}, ShaStateAStruct{
-  ._super = x2541}},   .e = ShaStateEStruct32Array{ShaStateEStruct{
-  ._super = x2542}, ShaStateEStruct{
-  ._super = x2543}, ShaStateEStruct{
+  ._super = x2541}, ShaStateAStruct{
+  ._super = x2542}, ShaStateAStruct{
+  ._super = x2543}},   .e = ShaStateEStruct32Array{ShaStateEStruct{
   ._super = x2544}, ShaStateEStruct{
   ._super = x2545}, ShaStateEStruct{
   ._super = x2546}, ShaStateEStruct{
@@ -23194,9 +23226,9 @@ x2189 = ShaStateStruct{
   ._super = x2570}, ShaStateEStruct{
   ._super = x2571}, ShaStateEStruct{
   ._super = x2572}, ShaStateEStruct{
-  ._super = x2573}},   .w = ShaStateWStruct32Array{ShaStateWStruct{
-  ._super = x2574}, ShaStateWStruct{
-  ._super = x2575}, ShaStateWStruct{
+  ._super = x2573}, ShaStateEStruct{
+  ._super = x2574}, ShaStateEStruct{
+  ._super = x2575}},   .w = ShaStateWStruct32Array{ShaStateWStruct{
   ._super = x2576}, ShaStateWStruct{
   ._super = x2577}, ShaStateWStruct{
   ._super = x2578}, ShaStateWStruct{
@@ -23226,27 +23258,29 @@ x2189 = ShaStateStruct{
   ._super = x2602}, ShaStateWStruct{
   ._super = x2603}, ShaStateWStruct{
   ._super = x2604}, ShaStateWStruct{
-  ._super = x2605}}};
+  ._super = x2605}, ShaStateWStruct{
+  ._super = x2606}, ShaStateWStruct{
+  ._super = x2607}}};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 4), _super), 0))) {
 // builtin Sub
 // ShaStoreState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:194)
 // Sha0(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:233)
-Val x2606 = (Val(1) - LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super.countZero._super._super), 0));
+Val x2608 = (Val(1) - LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super.countZero._super._super), 0));
 // ShaStoreState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:197)
-Val x2607 = (Val(1) - LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super.lastRound._super._super), 0));
-Val x2608;
+Val x2609 = (Val(1) - LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super.lastRound._super._super), 0));
+Val x2610;
 if (to_size_t(LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super.countZero._super._super), 0))) {
-x2608 = Val(48);
-} else if (to_size_t(x2606)) {
-Val x2609;
+x2610 = Val(48);
+} else if (to_size_t(x2608)) {
+Val x2611;
 if (to_size_t(LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super.lastRound._super._super), 0))) {
-x2609 = Val(34);
-} else if (to_size_t(x2607)) {
-x2609 = Val(36);
+x2611 = Val(34);
+} else if (to_size_t(x2609)) {
+x2611 = Val(36);
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
-x2608 = x2609;
+x2610 = x2611;
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
@@ -23254,225 +23288,223 @@ x2608 = x2609;
 // Reg(<preamble>:5)
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:20)
 // ShaStoreState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:205)
-NondetRegStruct x2610 = NondetRegStruct{
+NondetRegStruct x2612 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.stateInAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:21)
-NondetRegStruct x2611 = NondetRegStruct{
+NondetRegStruct x2613 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.stateOutAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:22)
-NondetRegStruct x2612 = NondetRegStruct{
+NondetRegStruct x2614 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.dataAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:23)
-NondetRegStruct x2613 = NondetRegStruct{
+NondetRegStruct x2615 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.count._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:24)
-NondetRegStruct x2614 = NondetRegStruct{
+NondetRegStruct x2616 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.kAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:25)
-NondetRegStruct x2615 = NondetRegStruct{
+NondetRegStruct x2617 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.round._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:26)
-NondetRegStruct x2616 = NondetRegStruct{
+NondetRegStruct x2618 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.nextState._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:27)
-NondetRegStruct x2617 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 0), _super), 0)};
-NondetRegStruct x2618 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 1), _super), 0)};
 NondetRegStruct x2619 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 0), _super), 0)};
 NondetRegStruct x2620 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 1), _super), 0)};
 NondetRegStruct x2621 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 2), _super), 0)};
 NondetRegStruct x2622 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 3), _super), 0)};
 NondetRegStruct x2623 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 4), _super), 0)};
 NondetRegStruct x2624 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 5), _super), 0)};
 NondetRegStruct x2625 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 6), _super), 0)};
 NondetRegStruct x2626 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 7), _super), 0)};
 NondetRegStruct x2627 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 8), _super), 0)};
 NondetRegStruct x2628 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 9), _super), 0)};
 NondetRegStruct x2629 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 10), _super), 0)};
 NondetRegStruct x2630 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 11), _super), 0)};
 NondetRegStruct x2631 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 12), _super), 0)};
 NondetRegStruct x2632 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 13), _super), 0)};
 NondetRegStruct x2633 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 14), _super), 0)};
 NondetRegStruct x2634 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 15), _super), 0)};
 NondetRegStruct x2635 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 16), _super), 0)};
 NondetRegStruct x2636 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 17), _super), 0)};
 NondetRegStruct x2637 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 18), _super), 0)};
 NondetRegStruct x2638 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 19), _super), 0)};
 NondetRegStruct x2639 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 20), _super), 0)};
 NondetRegStruct x2640 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 21), _super), 0)};
 NondetRegStruct x2641 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 22), _super), 0)};
 NondetRegStruct x2642 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 23), _super), 0)};
 NondetRegStruct x2643 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 24), _super), 0)};
 NondetRegStruct x2644 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 25), _super), 0)};
 NondetRegStruct x2645 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 26), _super), 0)};
 NondetRegStruct x2646 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 27), _super), 0)};
 NondetRegStruct x2647 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 28), _super), 0)};
 NondetRegStruct x2648 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 29), _super), 0)};
+NondetRegStruct x2649 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 30), _super), 0)};
+NondetRegStruct x2650 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.a), 31), _super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:28)
-NondetRegStruct x2649 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 0), _super), 0)};
-NondetRegStruct x2650 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 1), _super), 0)};
 NondetRegStruct x2651 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 0), _super), 0)};
 NondetRegStruct x2652 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 1), _super), 0)};
 NondetRegStruct x2653 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 2), _super), 0)};
 NondetRegStruct x2654 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 3), _super), 0)};
 NondetRegStruct x2655 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 4), _super), 0)};
 NondetRegStruct x2656 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 5), _super), 0)};
 NondetRegStruct x2657 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 6), _super), 0)};
 NondetRegStruct x2658 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 7), _super), 0)};
 NondetRegStruct x2659 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 8), _super), 0)};
 NondetRegStruct x2660 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 9), _super), 0)};
 NondetRegStruct x2661 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 10), _super), 0)};
 NondetRegStruct x2662 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 11), _super), 0)};
 NondetRegStruct x2663 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 12), _super), 0)};
 NondetRegStruct x2664 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 13), _super), 0)};
 NondetRegStruct x2665 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 14), _super), 0)};
 NondetRegStruct x2666 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 15), _super), 0)};
 NondetRegStruct x2667 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 16), _super), 0)};
 NondetRegStruct x2668 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 17), _super), 0)};
 NondetRegStruct x2669 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 18), _super), 0)};
 NondetRegStruct x2670 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 19), _super), 0)};
 NondetRegStruct x2671 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 20), _super), 0)};
 NondetRegStruct x2672 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 21), _super), 0)};
 NondetRegStruct x2673 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 22), _super), 0)};
 NondetRegStruct x2674 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 23), _super), 0)};
 NondetRegStruct x2675 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 24), _super), 0)};
 NondetRegStruct x2676 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 25), _super), 0)};
 NondetRegStruct x2677 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 26), _super), 0)};
 NondetRegStruct x2678 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 27), _super), 0)};
 NondetRegStruct x2679 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 28), _super), 0)};
 NondetRegStruct x2680 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 29), _super), 0)};
+NondetRegStruct x2681 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 30), _super), 0)};
+NondetRegStruct x2682 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.e), 31), _super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:29)
-NondetRegStruct x2681 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 0), _super), 0)};
-NondetRegStruct x2682 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 1), _super), 0)};
 NondetRegStruct x2683 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 0), _super), 0)};
 NondetRegStruct x2684 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 1), _super), 0)};
 NondetRegStruct x2685 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 2), _super), 0)};
 NondetRegStruct x2686 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 3), _super), 0)};
 NondetRegStruct x2687 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 4), _super), 0)};
 NondetRegStruct x2688 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 5), _super), 0)};
 NondetRegStruct x2689 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 6), _super), 0)};
 NondetRegStruct x2690 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 7), _super), 0)};
 NondetRegStruct x2691 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 8), _super), 0)};
 NondetRegStruct x2692 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 9), _super), 0)};
 NondetRegStruct x2693 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 10), _super), 0)};
 NondetRegStruct x2694 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 11), _super), 0)};
 NondetRegStruct x2695 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 12), _super), 0)};
 NondetRegStruct x2696 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 13), _super), 0)};
 NondetRegStruct x2697 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 14), _super), 0)};
 NondetRegStruct x2698 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 15), _super), 0)};
 NondetRegStruct x2699 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 16), _super), 0)};
 NondetRegStruct x2700 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 17), _super), 0)};
 NondetRegStruct x2701 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 18), _super), 0)};
 NondetRegStruct x2702 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 19), _super), 0)};
 NondetRegStruct x2703 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 20), _super), 0)};
 NondetRegStruct x2704 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 21), _super), 0)};
 NondetRegStruct x2705 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 22), _super), 0)};
 NondetRegStruct x2706 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 23), _super), 0)};
 NondetRegStruct x2707 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 24), _super), 0)};
 NondetRegStruct x2708 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 25), _super), 0)};
 NondetRegStruct x2709 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 26), _super), 0)};
 NondetRegStruct x2710 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 27), _super), 0)};
 NondetRegStruct x2711 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 28), _super), 0)};
 NondetRegStruct x2712 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 29), _super), 0)};
+NondetRegStruct x2713 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 30), _super), 0)};
+NondetRegStruct x2714 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm4._super._super.w), 31), _super), 0)};
-x2189 = ShaStateStruct{
-  .stateInAddr = x2610,   .stateOutAddr = x2611,   .dataAddr = x2612,   .count = x2613,   .kAddr = x2614,   .round = x2615,   .nextState = x2616,   .a = ShaStateAStruct32Array{ShaStateAStruct{
-  ._super = x2617}, ShaStateAStruct{
-  ._super = x2618}, ShaStateAStruct{
+x2191 = ShaStateStruct{
+  .stateInAddr = x2612,   .stateOutAddr = x2613,   .dataAddr = x2614,   .count = x2615,   .kAddr = x2616,   .round = x2617,   .nextState = x2618,   .a = ShaStateAStruct32Array{ShaStateAStruct{
   ._super = x2619}, ShaStateAStruct{
   ._super = x2620}, ShaStateAStruct{
   ._super = x2621}, ShaStateAStruct{
@@ -23502,9 +23534,9 @@ x2189 = ShaStateStruct{
   ._super = x2645}, ShaStateAStruct{
   ._super = x2646}, ShaStateAStruct{
   ._super = x2647}, ShaStateAStruct{
-  ._super = x2648}},   .e = ShaStateEStruct32Array{ShaStateEStruct{
-  ._super = x2649}, ShaStateEStruct{
-  ._super = x2650}, ShaStateEStruct{
+  ._super = x2648}, ShaStateAStruct{
+  ._super = x2649}, ShaStateAStruct{
+  ._super = x2650}},   .e = ShaStateEStruct32Array{ShaStateEStruct{
   ._super = x2651}, ShaStateEStruct{
   ._super = x2652}, ShaStateEStruct{
   ._super = x2653}, ShaStateEStruct{
@@ -23534,9 +23566,9 @@ x2189 = ShaStateStruct{
   ._super = x2677}, ShaStateEStruct{
   ._super = x2678}, ShaStateEStruct{
   ._super = x2679}, ShaStateEStruct{
-  ._super = x2680}},   .w = ShaStateWStruct32Array{ShaStateWStruct{
-  ._super = x2681}, ShaStateWStruct{
-  ._super = x2682}, ShaStateWStruct{
+  ._super = x2680}, ShaStateEStruct{
+  ._super = x2681}, ShaStateEStruct{
+  ._super = x2682}},   .w = ShaStateWStruct32Array{ShaStateWStruct{
   ._super = x2683}, ShaStateWStruct{
   ._super = x2684}, ShaStateWStruct{
   ._super = x2685}, ShaStateWStruct{
@@ -23566,231 +23598,231 @@ x2189 = ShaStateStruct{
   ._super = x2709}, ShaStateWStruct{
   ._super = x2710}, ShaStateWStruct{
   ._super = x2711}, ShaStateWStruct{
-  ._super = x2712}}};
+  ._super = x2712}, ShaStateWStruct{
+  ._super = x2713}, ShaStateWStruct{
+  ._super = x2714}}};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 5), _super), 0))) {
 // Reg(<preamble>:5)
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:20)
 // ShaInvalid(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:34)
 // Sha0(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:234)
-NondetRegStruct x2713 = NondetRegStruct{
+NondetRegStruct x2715 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.stateInAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:21)
-NondetRegStruct x2714 = NondetRegStruct{
+NondetRegStruct x2716 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.stateOutAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:22)
-NondetRegStruct x2715 = NondetRegStruct{
+NondetRegStruct x2717 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.dataAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:23)
-NondetRegStruct x2716 = NondetRegStruct{
+NondetRegStruct x2718 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.count._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:24)
-NondetRegStruct x2717 = NondetRegStruct{
+NondetRegStruct x2719 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.kAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:25)
-NondetRegStruct x2718 = NondetRegStruct{
+NondetRegStruct x2720 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.round._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:26)
-NondetRegStruct x2719 = NondetRegStruct{
+NondetRegStruct x2721 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.nextState._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:27)
-NondetRegStruct x2720 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 0), _super), 0)};
-NondetRegStruct x2721 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 1), _super), 0)};
 NondetRegStruct x2722 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 0), _super), 0)};
 NondetRegStruct x2723 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 1), _super), 0)};
 NondetRegStruct x2724 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 2), _super), 0)};
 NondetRegStruct x2725 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 3), _super), 0)};
 NondetRegStruct x2726 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 4), _super), 0)};
 NondetRegStruct x2727 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 5), _super), 0)};
 NondetRegStruct x2728 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 6), _super), 0)};
 NondetRegStruct x2729 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 7), _super), 0)};
 NondetRegStruct x2730 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 8), _super), 0)};
 NondetRegStruct x2731 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 9), _super), 0)};
 NondetRegStruct x2732 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 10), _super), 0)};
 NondetRegStruct x2733 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 11), _super), 0)};
 NondetRegStruct x2734 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 12), _super), 0)};
 NondetRegStruct x2735 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 13), _super), 0)};
 NondetRegStruct x2736 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 14), _super), 0)};
 NondetRegStruct x2737 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 15), _super), 0)};
 NondetRegStruct x2738 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 16), _super), 0)};
 NondetRegStruct x2739 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 17), _super), 0)};
 NondetRegStruct x2740 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 18), _super), 0)};
 NondetRegStruct x2741 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 19), _super), 0)};
 NondetRegStruct x2742 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 20), _super), 0)};
 NondetRegStruct x2743 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 21), _super), 0)};
 NondetRegStruct x2744 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 22), _super), 0)};
 NondetRegStruct x2745 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 23), _super), 0)};
 NondetRegStruct x2746 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 24), _super), 0)};
 NondetRegStruct x2747 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 25), _super), 0)};
 NondetRegStruct x2748 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 26), _super), 0)};
 NondetRegStruct x2749 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 27), _super), 0)};
 NondetRegStruct x2750 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 28), _super), 0)};
 NondetRegStruct x2751 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 29), _super), 0)};
+NondetRegStruct x2752 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 30), _super), 0)};
+NondetRegStruct x2753 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.a), 31), _super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:28)
-NondetRegStruct x2752 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 0), _super), 0)};
-NondetRegStruct x2753 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 1), _super), 0)};
 NondetRegStruct x2754 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 0), _super), 0)};
 NondetRegStruct x2755 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 1), _super), 0)};
 NondetRegStruct x2756 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 2), _super), 0)};
 NondetRegStruct x2757 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 3), _super), 0)};
 NondetRegStruct x2758 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 4), _super), 0)};
 NondetRegStruct x2759 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 5), _super), 0)};
 NondetRegStruct x2760 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 6), _super), 0)};
 NondetRegStruct x2761 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 7), _super), 0)};
 NondetRegStruct x2762 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 8), _super), 0)};
 NondetRegStruct x2763 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 9), _super), 0)};
 NondetRegStruct x2764 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 10), _super), 0)};
 NondetRegStruct x2765 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 11), _super), 0)};
 NondetRegStruct x2766 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 12), _super), 0)};
 NondetRegStruct x2767 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 13), _super), 0)};
 NondetRegStruct x2768 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 14), _super), 0)};
 NondetRegStruct x2769 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 15), _super), 0)};
 NondetRegStruct x2770 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 16), _super), 0)};
 NondetRegStruct x2771 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 17), _super), 0)};
 NondetRegStruct x2772 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 18), _super), 0)};
 NondetRegStruct x2773 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 19), _super), 0)};
 NondetRegStruct x2774 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 20), _super), 0)};
 NondetRegStruct x2775 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 21), _super), 0)};
 NondetRegStruct x2776 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 22), _super), 0)};
 NondetRegStruct x2777 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 23), _super), 0)};
 NondetRegStruct x2778 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 24), _super), 0)};
 NondetRegStruct x2779 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 25), _super), 0)};
 NondetRegStruct x2780 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 26), _super), 0)};
 NondetRegStruct x2781 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 27), _super), 0)};
 NondetRegStruct x2782 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 28), _super), 0)};
 NondetRegStruct x2783 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 29), _super), 0)};
+NondetRegStruct x2784 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 30), _super), 0)};
+NondetRegStruct x2785 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.e), 31), _super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:29)
-NondetRegStruct x2784 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 0), _super), 0)};
-NondetRegStruct x2785 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 1), _super), 0)};
 NondetRegStruct x2786 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 0), _super), 0)};
 NondetRegStruct x2787 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 1), _super), 0)};
 NondetRegStruct x2788 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 2), _super), 0)};
 NondetRegStruct x2789 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 3), _super), 0)};
 NondetRegStruct x2790 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 4), _super), 0)};
 NondetRegStruct x2791 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 5), _super), 0)};
 NondetRegStruct x2792 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 6), _super), 0)};
 NondetRegStruct x2793 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 7), _super), 0)};
 NondetRegStruct x2794 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 8), _super), 0)};
 NondetRegStruct x2795 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 9), _super), 0)};
 NondetRegStruct x2796 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 10), _super), 0)};
 NondetRegStruct x2797 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 11), _super), 0)};
 NondetRegStruct x2798 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 12), _super), 0)};
 NondetRegStruct x2799 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 13), _super), 0)};
 NondetRegStruct x2800 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 14), _super), 0)};
 NondetRegStruct x2801 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 15), _super), 0)};
 NondetRegStruct x2802 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 16), _super), 0)};
 NondetRegStruct x2803 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 17), _super), 0)};
 NondetRegStruct x2804 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 18), _super), 0)};
 NondetRegStruct x2805 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 19), _super), 0)};
 NondetRegStruct x2806 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 20), _super), 0)};
 NondetRegStruct x2807 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 21), _super), 0)};
 NondetRegStruct x2808 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 22), _super), 0)};
 NondetRegStruct x2809 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 23), _super), 0)};
 NondetRegStruct x2810 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 24), _super), 0)};
 NondetRegStruct x2811 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 25), _super), 0)};
 NondetRegStruct x2812 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 26), _super), 0)};
 NondetRegStruct x2813 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 27), _super), 0)};
 NondetRegStruct x2814 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 28), _super), 0)};
 NondetRegStruct x2815 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 29), _super), 0)};
+NondetRegStruct x2816 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 30), _super), 0)};
+NondetRegStruct x2817 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm5._super.w), 31), _super), 0)};
-x2189 = ShaStateStruct{
-  .stateInAddr = x2713,   .stateOutAddr = x2714,   .dataAddr = x2715,   .count = x2716,   .kAddr = x2717,   .round = x2718,   .nextState = x2719,   .a = ShaStateAStruct32Array{ShaStateAStruct{
-  ._super = x2720}, ShaStateAStruct{
-  ._super = x2721}, ShaStateAStruct{
+x2191 = ShaStateStruct{
+  .stateInAddr = x2715,   .stateOutAddr = x2716,   .dataAddr = x2717,   .count = x2718,   .kAddr = x2719,   .round = x2720,   .nextState = x2721,   .a = ShaStateAStruct32Array{ShaStateAStruct{
   ._super = x2722}, ShaStateAStruct{
   ._super = x2723}, ShaStateAStruct{
   ._super = x2724}, ShaStateAStruct{
@@ -23820,9 +23852,9 @@ x2189 = ShaStateStruct{
   ._super = x2748}, ShaStateAStruct{
   ._super = x2749}, ShaStateAStruct{
   ._super = x2750}, ShaStateAStruct{
-  ._super = x2751}},   .e = ShaStateEStruct32Array{ShaStateEStruct{
-  ._super = x2752}, ShaStateEStruct{
-  ._super = x2753}, ShaStateEStruct{
+  ._super = x2751}, ShaStateAStruct{
+  ._super = x2752}, ShaStateAStruct{
+  ._super = x2753}},   .e = ShaStateEStruct32Array{ShaStateEStruct{
   ._super = x2754}, ShaStateEStruct{
   ._super = x2755}, ShaStateEStruct{
   ._super = x2756}, ShaStateEStruct{
@@ -23852,9 +23884,9 @@ x2189 = ShaStateStruct{
   ._super = x2780}, ShaStateEStruct{
   ._super = x2781}, ShaStateEStruct{
   ._super = x2782}, ShaStateEStruct{
-  ._super = x2783}},   .w = ShaStateWStruct32Array{ShaStateWStruct{
-  ._super = x2784}, ShaStateWStruct{
-  ._super = x2785}, ShaStateWStruct{
+  ._super = x2783}, ShaStateEStruct{
+  ._super = x2784}, ShaStateEStruct{
+  ._super = x2785}},   .w = ShaStateWStruct32Array{ShaStateWStruct{
   ._super = x2786}, ShaStateWStruct{
   ._super = x2787}, ShaStateWStruct{
   ._super = x2788}, ShaStateWStruct{
@@ -23884,230 +23916,230 @@ x2189 = ShaStateStruct{
   ._super = x2812}, ShaStateWStruct{
   ._super = x2813}, ShaStateWStruct{
   ._super = x2814}, ShaStateWStruct{
-  ._super = x2815}}};
+  ._super = x2815}, ShaStateWStruct{
+  ._super = x2816}, ShaStateWStruct{
+  ._super = x2817}}};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 6), _super), 0))) {
 // Reg(<preamble>:5)
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:20)
 // Sha0(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:235)
-NondetRegStruct x2816 = NondetRegStruct{
+NondetRegStruct x2818 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.stateInAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:21)
-NondetRegStruct x2817 = NondetRegStruct{
+NondetRegStruct x2819 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.stateOutAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:22)
-NondetRegStruct x2818 = NondetRegStruct{
+NondetRegStruct x2820 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.dataAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:23)
-NondetRegStruct x2819 = NondetRegStruct{
+NondetRegStruct x2821 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.count._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:24)
-NondetRegStruct x2820 = NondetRegStruct{
+NondetRegStruct x2822 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.kAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:25)
-NondetRegStruct x2821 = NondetRegStruct{
+NondetRegStruct x2823 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.round._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:26)
-NondetRegStruct x2822 = NondetRegStruct{
+NondetRegStruct x2824 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.nextState._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:27)
-NondetRegStruct x2823 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 0), _super), 0)};
-NondetRegStruct x2824 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 1), _super), 0)};
 NondetRegStruct x2825 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 0), _super), 0)};
 NondetRegStruct x2826 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 1), _super), 0)};
 NondetRegStruct x2827 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 2), _super), 0)};
 NondetRegStruct x2828 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 3), _super), 0)};
 NondetRegStruct x2829 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 4), _super), 0)};
 NondetRegStruct x2830 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 5), _super), 0)};
 NondetRegStruct x2831 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 6), _super), 0)};
 NondetRegStruct x2832 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 7), _super), 0)};
 NondetRegStruct x2833 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 8), _super), 0)};
 NondetRegStruct x2834 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 9), _super), 0)};
 NondetRegStruct x2835 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 10), _super), 0)};
 NondetRegStruct x2836 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 11), _super), 0)};
 NondetRegStruct x2837 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 12), _super), 0)};
 NondetRegStruct x2838 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 13), _super), 0)};
 NondetRegStruct x2839 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 14), _super), 0)};
 NondetRegStruct x2840 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 15), _super), 0)};
 NondetRegStruct x2841 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 16), _super), 0)};
 NondetRegStruct x2842 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 17), _super), 0)};
 NondetRegStruct x2843 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 18), _super), 0)};
 NondetRegStruct x2844 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 19), _super), 0)};
 NondetRegStruct x2845 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 20), _super), 0)};
 NondetRegStruct x2846 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 21), _super), 0)};
 NondetRegStruct x2847 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 22), _super), 0)};
 NondetRegStruct x2848 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 23), _super), 0)};
 NondetRegStruct x2849 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 24), _super), 0)};
 NondetRegStruct x2850 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 25), _super), 0)};
 NondetRegStruct x2851 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 26), _super), 0)};
 NondetRegStruct x2852 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 27), _super), 0)};
 NondetRegStruct x2853 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 28), _super), 0)};
 NondetRegStruct x2854 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 29), _super), 0)};
+NondetRegStruct x2855 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 30), _super), 0)};
+NondetRegStruct x2856 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.a), 31), _super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:28)
-NondetRegStruct x2855 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 0), _super), 0)};
-NondetRegStruct x2856 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 1), _super), 0)};
 NondetRegStruct x2857 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 0), _super), 0)};
 NondetRegStruct x2858 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 1), _super), 0)};
 NondetRegStruct x2859 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 2), _super), 0)};
 NondetRegStruct x2860 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 3), _super), 0)};
 NondetRegStruct x2861 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 4), _super), 0)};
 NondetRegStruct x2862 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 5), _super), 0)};
 NondetRegStruct x2863 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 6), _super), 0)};
 NondetRegStruct x2864 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 7), _super), 0)};
 NondetRegStruct x2865 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 8), _super), 0)};
 NondetRegStruct x2866 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 9), _super), 0)};
 NondetRegStruct x2867 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 10), _super), 0)};
 NondetRegStruct x2868 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 11), _super), 0)};
 NondetRegStruct x2869 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 12), _super), 0)};
 NondetRegStruct x2870 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 13), _super), 0)};
 NondetRegStruct x2871 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 14), _super), 0)};
 NondetRegStruct x2872 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 15), _super), 0)};
 NondetRegStruct x2873 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 16), _super), 0)};
 NondetRegStruct x2874 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 17), _super), 0)};
 NondetRegStruct x2875 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 18), _super), 0)};
 NondetRegStruct x2876 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 19), _super), 0)};
 NondetRegStruct x2877 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 20), _super), 0)};
 NondetRegStruct x2878 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 21), _super), 0)};
 NondetRegStruct x2879 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 22), _super), 0)};
 NondetRegStruct x2880 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 23), _super), 0)};
 NondetRegStruct x2881 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 24), _super), 0)};
 NondetRegStruct x2882 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 25), _super), 0)};
 NondetRegStruct x2883 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 26), _super), 0)};
 NondetRegStruct x2884 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 27), _super), 0)};
 NondetRegStruct x2885 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 28), _super), 0)};
 NondetRegStruct x2886 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 29), _super), 0)};
+NondetRegStruct x2887 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 30), _super), 0)};
+NondetRegStruct x2888 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.e), 31), _super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:29)
-NondetRegStruct x2887 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 0), _super), 0)};
-NondetRegStruct x2888 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 1), _super), 0)};
 NondetRegStruct x2889 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 0), _super), 0)};
 NondetRegStruct x2890 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 1), _super), 0)};
 NondetRegStruct x2891 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 2), _super), 0)};
 NondetRegStruct x2892 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 3), _super), 0)};
 NondetRegStruct x2893 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 4), _super), 0)};
 NondetRegStruct x2894 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 5), _super), 0)};
 NondetRegStruct x2895 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 6), _super), 0)};
 NondetRegStruct x2896 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 7), _super), 0)};
 NondetRegStruct x2897 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 8), _super), 0)};
 NondetRegStruct x2898 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 9), _super), 0)};
 NondetRegStruct x2899 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 10), _super), 0)};
 NondetRegStruct x2900 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 11), _super), 0)};
 NondetRegStruct x2901 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 12), _super), 0)};
 NondetRegStruct x2902 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 13), _super), 0)};
 NondetRegStruct x2903 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 14), _super), 0)};
 NondetRegStruct x2904 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 15), _super), 0)};
 NondetRegStruct x2905 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 16), _super), 0)};
 NondetRegStruct x2906 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 17), _super), 0)};
 NondetRegStruct x2907 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 18), _super), 0)};
 NondetRegStruct x2908 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 19), _super), 0)};
 NondetRegStruct x2909 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 20), _super), 0)};
 NondetRegStruct x2910 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 21), _super), 0)};
 NondetRegStruct x2911 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 22), _super), 0)};
 NondetRegStruct x2912 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 23), _super), 0)};
 NondetRegStruct x2913 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 24), _super), 0)};
 NondetRegStruct x2914 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 25), _super), 0)};
 NondetRegStruct x2915 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 26), _super), 0)};
 NondetRegStruct x2916 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 27), _super), 0)};
 NondetRegStruct x2917 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 28), _super), 0)};
 NondetRegStruct x2918 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 29), _super), 0)};
+NondetRegStruct x2919 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 30), _super), 0)};
+NondetRegStruct x2920 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm6._super.w), 31), _super), 0)};
-x2189 = ShaStateStruct{
-  .stateInAddr = x2816,   .stateOutAddr = x2817,   .dataAddr = x2818,   .count = x2819,   .kAddr = x2820,   .round = x2821,   .nextState = x2822,   .a = ShaStateAStruct32Array{ShaStateAStruct{
-  ._super = x2823}, ShaStateAStruct{
-  ._super = x2824}, ShaStateAStruct{
+x2191 = ShaStateStruct{
+  .stateInAddr = x2818,   .stateOutAddr = x2819,   .dataAddr = x2820,   .count = x2821,   .kAddr = x2822,   .round = x2823,   .nextState = x2824,   .a = ShaStateAStruct32Array{ShaStateAStruct{
   ._super = x2825}, ShaStateAStruct{
   ._super = x2826}, ShaStateAStruct{
   ._super = x2827}, ShaStateAStruct{
@@ -24137,9 +24169,9 @@ x2189 = ShaStateStruct{
   ._super = x2851}, ShaStateAStruct{
   ._super = x2852}, ShaStateAStruct{
   ._super = x2853}, ShaStateAStruct{
-  ._super = x2854}},   .e = ShaStateEStruct32Array{ShaStateEStruct{
-  ._super = x2855}, ShaStateEStruct{
-  ._super = x2856}, ShaStateEStruct{
+  ._super = x2854}, ShaStateAStruct{
+  ._super = x2855}, ShaStateAStruct{
+  ._super = x2856}},   .e = ShaStateEStruct32Array{ShaStateEStruct{
   ._super = x2857}, ShaStateEStruct{
   ._super = x2858}, ShaStateEStruct{
   ._super = x2859}, ShaStateEStruct{
@@ -24169,9 +24201,9 @@ x2189 = ShaStateStruct{
   ._super = x2883}, ShaStateEStruct{
   ._super = x2884}, ShaStateEStruct{
   ._super = x2885}, ShaStateEStruct{
-  ._super = x2886}},   .w = ShaStateWStruct32Array{ShaStateWStruct{
-  ._super = x2887}, ShaStateWStruct{
-  ._super = x2888}, ShaStateWStruct{
+  ._super = x2886}, ShaStateEStruct{
+  ._super = x2887}, ShaStateEStruct{
+  ._super = x2888}},   .w = ShaStateWStruct32Array{ShaStateWStruct{
   ._super = x2889}, ShaStateWStruct{
   ._super = x2890}, ShaStateWStruct{
   ._super = x2891}, ShaStateWStruct{
@@ -24201,230 +24233,230 @@ x2189 = ShaStateStruct{
   ._super = x2915}, ShaStateWStruct{
   ._super = x2916}, ShaStateWStruct{
   ._super = x2917}, ShaStateWStruct{
-  ._super = x2918}}};
+  ._super = x2918}, ShaStateWStruct{
+  ._super = x2919}, ShaStateWStruct{
+  ._super = x2920}}};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 7), _super), 0))) {
 // Reg(<preamble>:5)
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:20)
 // Sha0(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:236)
-NondetRegStruct x2919 = NondetRegStruct{
+NondetRegStruct x2921 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.stateInAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:21)
-NondetRegStruct x2920 = NondetRegStruct{
+NondetRegStruct x2922 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.stateOutAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:22)
-NondetRegStruct x2921 = NondetRegStruct{
+NondetRegStruct x2923 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.dataAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:23)
-NondetRegStruct x2922 = NondetRegStruct{
+NondetRegStruct x2924 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.count._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:24)
-NondetRegStruct x2923 = NondetRegStruct{
+NondetRegStruct x2925 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.kAddr._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:25)
-NondetRegStruct x2924 = NondetRegStruct{
+NondetRegStruct x2926 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.round._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:26)
-NondetRegStruct x2925 = NondetRegStruct{
+NondetRegStruct x2927 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.nextState._super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:27)
-NondetRegStruct x2926 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 0), _super), 0)};
-NondetRegStruct x2927 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 1), _super), 0)};
 NondetRegStruct x2928 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 0), _super), 0)};
 NondetRegStruct x2929 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 1), _super), 0)};
 NondetRegStruct x2930 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 2), _super), 0)};
 NondetRegStruct x2931 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 3), _super), 0)};
 NondetRegStruct x2932 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 4), _super), 0)};
 NondetRegStruct x2933 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 5), _super), 0)};
 NondetRegStruct x2934 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 6), _super), 0)};
 NondetRegStruct x2935 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 7), _super), 0)};
 NondetRegStruct x2936 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 8), _super), 0)};
 NondetRegStruct x2937 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 9), _super), 0)};
 NondetRegStruct x2938 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 10), _super), 0)};
 NondetRegStruct x2939 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 11), _super), 0)};
 NondetRegStruct x2940 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 12), _super), 0)};
 NondetRegStruct x2941 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 13), _super), 0)};
 NondetRegStruct x2942 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 14), _super), 0)};
 NondetRegStruct x2943 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 15), _super), 0)};
 NondetRegStruct x2944 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 16), _super), 0)};
 NondetRegStruct x2945 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 17), _super), 0)};
 NondetRegStruct x2946 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 18), _super), 0)};
 NondetRegStruct x2947 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 19), _super), 0)};
 NondetRegStruct x2948 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 20), _super), 0)};
 NondetRegStruct x2949 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 21), _super), 0)};
 NondetRegStruct x2950 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 22), _super), 0)};
 NondetRegStruct x2951 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 23), _super), 0)};
 NondetRegStruct x2952 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 24), _super), 0)};
 NondetRegStruct x2953 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 25), _super), 0)};
 NondetRegStruct x2954 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 26), _super), 0)};
 NondetRegStruct x2955 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 27), _super), 0)};
 NondetRegStruct x2956 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 28), _super), 0)};
 NondetRegStruct x2957 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 29), _super), 0)};
+NondetRegStruct x2958 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 30), _super), 0)};
+NondetRegStruct x2959 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.a), 31), _super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:28)
-NondetRegStruct x2958 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 0), _super), 0)};
-NondetRegStruct x2959 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 1), _super), 0)};
 NondetRegStruct x2960 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 0), _super), 0)};
 NondetRegStruct x2961 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 1), _super), 0)};
 NondetRegStruct x2962 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 2), _super), 0)};
 NondetRegStruct x2963 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 3), _super), 0)};
 NondetRegStruct x2964 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 4), _super), 0)};
 NondetRegStruct x2965 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 5), _super), 0)};
 NondetRegStruct x2966 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 6), _super), 0)};
 NondetRegStruct x2967 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 7), _super), 0)};
 NondetRegStruct x2968 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 8), _super), 0)};
 NondetRegStruct x2969 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 9), _super), 0)};
 NondetRegStruct x2970 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 10), _super), 0)};
 NondetRegStruct x2971 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 11), _super), 0)};
 NondetRegStruct x2972 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 12), _super), 0)};
 NondetRegStruct x2973 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 13), _super), 0)};
 NondetRegStruct x2974 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 14), _super), 0)};
 NondetRegStruct x2975 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 15), _super), 0)};
 NondetRegStruct x2976 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 16), _super), 0)};
 NondetRegStruct x2977 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 17), _super), 0)};
 NondetRegStruct x2978 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 18), _super), 0)};
 NondetRegStruct x2979 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 19), _super), 0)};
 NondetRegStruct x2980 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 20), _super), 0)};
 NondetRegStruct x2981 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 21), _super), 0)};
 NondetRegStruct x2982 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 22), _super), 0)};
 NondetRegStruct x2983 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 23), _super), 0)};
 NondetRegStruct x2984 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 24), _super), 0)};
 NondetRegStruct x2985 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 25), _super), 0)};
 NondetRegStruct x2986 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 26), _super), 0)};
 NondetRegStruct x2987 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 27), _super), 0)};
 NondetRegStruct x2988 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 28), _super), 0)};
 NondetRegStruct x2989 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 29), _super), 0)};
+NondetRegStruct x2990 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 30), _super), 0)};
+NondetRegStruct x2991 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.e), 31), _super), 0)};
 // ShaState(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:29)
-NondetRegStruct x2990 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 0), _super), 0)};
-NondetRegStruct x2991 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 1), _super), 0)};
 NondetRegStruct x2992 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 0), _super), 0)};
 NondetRegStruct x2993 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 1), _super), 0)};
 NondetRegStruct x2994 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 2), _super), 0)};
 NondetRegStruct x2995 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 3), _super), 0)};
 NondetRegStruct x2996 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 4), _super), 0)};
 NondetRegStruct x2997 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 5), _super), 0)};
 NondetRegStruct x2998 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 6), _super), 0)};
 NondetRegStruct x2999 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 7), _super), 0)};
 NondetRegStruct x3000 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 8), _super), 0)};
 NondetRegStruct x3001 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 9), _super), 0)};
 NondetRegStruct x3002 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 10), _super), 0)};
 NondetRegStruct x3003 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 11), _super), 0)};
 NondetRegStruct x3004 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 12), _super), 0)};
 NondetRegStruct x3005 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 15), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 13), _super), 0)};
 NondetRegStruct x3006 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 16), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 14), _super), 0)};
 NondetRegStruct x3007 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 17), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 15), _super), 0)};
 NondetRegStruct x3008 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 18), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 16), _super), 0)};
 NondetRegStruct x3009 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 19), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 17), _super), 0)};
 NondetRegStruct x3010 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 20), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 18), _super), 0)};
 NondetRegStruct x3011 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 21), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 19), _super), 0)};
 NondetRegStruct x3012 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 22), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 20), _super), 0)};
 NondetRegStruct x3013 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 23), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 21), _super), 0)};
 NondetRegStruct x3014 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 24), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 22), _super), 0)};
 NondetRegStruct x3015 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 25), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 23), _super), 0)};
 NondetRegStruct x3016 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 26), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 24), _super), 0)};
 NondetRegStruct x3017 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 27), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 25), _super), 0)};
 NondetRegStruct x3018 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 28), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 26), _super), 0)};
 NondetRegStruct x3019 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 29), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 27), _super), 0)};
 NondetRegStruct x3020 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 30), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 28), _super), 0)};
 NondetRegStruct x3021 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 29), _super), 0)};
+NondetRegStruct x3022 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 30), _super), 0)};
+NondetRegStruct x3023 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef.arm7._super.w), 31), _super), 0)};
-x2189 = ShaStateStruct{
-  .stateInAddr = x2919,   .stateOutAddr = x2920,   .dataAddr = x2921,   .count = x2922,   .kAddr = x2923,   .round = x2924,   .nextState = x2925,   .a = ShaStateAStruct32Array{ShaStateAStruct{
-  ._super = x2926}, ShaStateAStruct{
-  ._super = x2927}, ShaStateAStruct{
+x2191 = ShaStateStruct{
+  .stateInAddr = x2921,   .stateOutAddr = x2922,   .dataAddr = x2923,   .count = x2924,   .kAddr = x2925,   .round = x2926,   .nextState = x2927,   .a = ShaStateAStruct32Array{ShaStateAStruct{
   ._super = x2928}, ShaStateAStruct{
   ._super = x2929}, ShaStateAStruct{
   ._super = x2930}, ShaStateAStruct{
@@ -24454,9 +24486,9 @@ x2189 = ShaStateStruct{
   ._super = x2954}, ShaStateAStruct{
   ._super = x2955}, ShaStateAStruct{
   ._super = x2956}, ShaStateAStruct{
-  ._super = x2957}},   .e = ShaStateEStruct32Array{ShaStateEStruct{
-  ._super = x2958}, ShaStateEStruct{
-  ._super = x2959}, ShaStateEStruct{
+  ._super = x2957}, ShaStateAStruct{
+  ._super = x2958}, ShaStateAStruct{
+  ._super = x2959}},   .e = ShaStateEStruct32Array{ShaStateEStruct{
   ._super = x2960}, ShaStateEStruct{
   ._super = x2961}, ShaStateEStruct{
   ._super = x2962}, ShaStateEStruct{
@@ -24486,9 +24518,9 @@ x2189 = ShaStateStruct{
   ._super = x2986}, ShaStateEStruct{
   ._super = x2987}, ShaStateEStruct{
   ._super = x2988}, ShaStateEStruct{
-  ._super = x2989}},   .w = ShaStateWStruct32Array{ShaStateWStruct{
-  ._super = x2990}, ShaStateWStruct{
-  ._super = x2991}, ShaStateWStruct{
+  ._super = x2989}, ShaStateEStruct{
+  ._super = x2990}, ShaStateEStruct{
+  ._super = x2991}},   .w = ShaStateWStruct32Array{ShaStateWStruct{
   ._super = x2992}, ShaStateWStruct{
   ._super = x2993}, ShaStateWStruct{
   ._super = x2994}, ShaStateWStruct{
@@ -24518,16 +24550,18 @@ x2189 = ShaStateStruct{
   ._super = x3018}, ShaStateWStruct{
   ._super = x3019}, ShaStateWStruct{
   ._super = x3020}, ShaStateWStruct{
-  ._super = x3021}}};
+  ._super = x3021}, ShaStateWStruct{
+  ._super = x3022}, ShaStateWStruct{
+  ._super = x3023}}};
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
 // Sha0(zirgen/circuit/rv32im/v2/dsl/inst_sha.zir:228)
-ShaStateStruct x3022 = back_ShaState(ctx,0, LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef._super));
+ShaStateStruct x3024 = back_ShaState(ctx,0, LAYOUT_LOOKUP(layout0, instResult.arm11.stateRedef._super));
 x21 = InstOutputBaseStruct{
-  .newPc = x11,   .newState = x3022.nextState._super,   .newMode = x13,   .topState = x16};
+  .newPc = x11,   .newState = x3024.nextState._super,   .newMode = x13,   .topState = x16};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, majorOnehot._super), 12), _super), 0))) {
-BigIntStateStruct x3023;
+BigIntStateStruct x3025;
 if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 0), _super), 0))) {
 // builtin NondetReg
 // NondetBitReg(zirgen/circuit/rv32im/v2/dsl/bits.zir:13)
@@ -24536,231 +24570,231 @@ if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInp
 // BigIntEcall(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:46)
 // BigInt0(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:175)
 // Top(zirgen/circuit/rv32im/v2/dsl/top.zir:94)
-NondetRegStruct x3024 = NondetRegStruct{
+NondetRegStruct x3026 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.isEcall._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:15)
-NondetRegStruct x3025 = NondetRegStruct{
+NondetRegStruct x3027 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.mode._super), 0)};
 // Reg(<preamble>:5)
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:16)
-NondetRegStruct x3026 = NondetRegStruct{
+NondetRegStruct x3028 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.pc._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:17)
-NondetRegStruct x3027 = NondetRegStruct{
+NondetRegStruct x3029 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.polyOp._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:18)
-NondetRegStruct x3028 = NondetRegStruct{
+NondetRegStruct x3030 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.coeff._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:19)
-NondetRegStruct x3029 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 0), _super), 0)};
-NondetRegStruct x3030 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 1), _super), 0)};
 NondetRegStruct x3031 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 0), _super), 0)};
 NondetRegStruct x3032 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 1), _super), 0)};
 NondetRegStruct x3033 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 2), _super), 0)};
 NondetRegStruct x3034 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 3), _super), 0)};
 NondetRegStruct x3035 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 4), _super), 0)};
 NondetRegStruct x3036 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 5), _super), 0)};
 NondetRegStruct x3037 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 6), _super), 0)};
 NondetRegStruct x3038 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 7), _super), 0)};
 NondetRegStruct x3039 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 8), _super), 0)};
 NondetRegStruct x3040 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 9), _super), 0)};
 NondetRegStruct x3041 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 10), _super), 0)};
 NondetRegStruct x3042 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 11), _super), 0)};
 NondetRegStruct x3043 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 12), _super), 0)};
 NondetRegStruct x3044 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 13), _super), 0)};
+NondetRegStruct x3045 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 14), _super), 0)};
+NondetRegStruct x3046 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.bytes), 15), _super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:20)
-NondetRegStruct x3045 = NondetRegStruct{
+NondetRegStruct x3047 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm0._super._super.nextState._super), 0)};
-x3023 = BigIntStateStruct{
-  .isEcall = x3024,   .mode = x3025,   .pc = x3026,   .polyOp = x3027,   .coeff = x3028,   .bytes = NondetRegStruct16Array{x3029, x3030, x3031, x3032, x3033, x3034, x3035, x3036, x3037, x3038, x3039, x3040, x3041, x3042, x3043, x3044},   .nextState = x3045};
+x3025 = BigIntStateStruct{
+  .isEcall = x3026,   .mode = x3027,   .pc = x3028,   .polyOp = x3029,   .coeff = x3030,   .bytes = NondetRegStruct16Array{x3031, x3032, x3033, x3034, x3035, x3036, x3037, x3038, x3039, x3040, x3041, x3042, x3043, x3044, x3045, x3046},   .nextState = x3047};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 1), _super), 0))) {
 // BigInt0(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:176)
-BigIntStateStruct x3046 = back_BigIntState(ctx,1, LAYOUT_LOOKUP(layout0, instResult.arm12.state));
+BigIntStateStruct x3048 = back_BigIntState(ctx,1, LAYOUT_LOOKUP(layout0, instResult.arm12.state));
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
 // NondetU8Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:18)
 // SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:34)
 // BigIntStep(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:119)
-Val x3047 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.instHigh.byte0.arg.val._super), 0), Val(256));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3047), "value out of range!");
+Val x3049 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.instHigh.byte0.arg.val._super), 0), Val(256));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3049), "value out of range!");
 // SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:35)
-Val x3048 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.instHigh.byte1.arg.val._super), 0), Val(256));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3048), "value out of range!");
+Val x3050 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.instHigh.byte1.arg.val._super), 0), Val(256));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3050), "value out of range!");
 // ArgU16(zirgen/circuit/rv32im/v2/dsl/lookups.zir:36)
 // NondetU16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:42)
 // NormalizeU32(zirgen/circuit/rv32im/v2/dsl/u32.zir:44)
 // BigIntStep(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:139)
-Val x3049 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.dataAddrU32.low16.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3049), "value out of range!");
+Val x3051 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.dataAddrU32.low16.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3051), "value out of range!");
 // NormalizeU32(zirgen/circuit/rv32im/v2/dsl/u32.zir:50)
-Val x3050 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.dataAddrU32.high16.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3050), "value out of range!");
-NondetRegStruct16Array x3051;
+Val x3052 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.dataAddrU32.high16.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3052), "value out of range!");
+NondetRegStruct16Array x3053;
 if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.memOpOneHot._super), 0), _super), 0))) {
 // U16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:50)
 // AddrDecomposeBits(zirgen/circuit/rv32im/v2/dsl/u32.zir:85)
 // BigIntAddr(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:66)
 // BigIntRead(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:74)
 // BigIntStep(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:145)
-Val x3052 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.addr._super.upperDiff.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3052), "value out of range!");
+Val x3054 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.addr._super.upperDiff.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3054), "value out of range!");
 // AddrDecomposeBits(zirgen/circuit/rv32im/v2/dsl/u32.zir:89)
-Val x3053 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.addr._super.med14.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3053), "value out of range!");
+Val x3055 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.addr._super.med14.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3055), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 // NondetU8Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:18)
 // SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:34)
 // SplitU32(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:58)
 // BigIntRead(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:76)
-NondetRegStruct x3054 = NondetRegStruct{
+NondetRegStruct x3056 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 0), _super.low.byte0.arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3055 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 0), _super.low.byte0.arg.val._super), 0), Val(256));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3055), "value out of range!");
-// builtin NondetReg
-// ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
-// SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:35)
-NondetRegStruct x3056 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 0), _super.low.byte1.arg.val._super), 0)};
-// ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3057 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 0), _super.low.byte1.arg.val._super), 0), Val(256));
+Val x3057 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 0), _super.low.byte0.arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3057), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
-// SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:34)
-// SplitU32(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:59)
+// SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:35)
 NondetRegStruct x3058 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 0), _super.high.byte0.arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 0), _super.low.byte1.arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3059 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 0), _super.high.byte0.arg.val._super), 0), Val(256));
+Val x3059 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 0), _super.low.byte1.arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3059), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
-// SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:35)
+// SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:34)
+// SplitU32(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:59)
 NondetRegStruct x3060 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 0), _super.high.byte1.arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 0), _super.high.byte0.arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3061 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 0), _super.high.byte1.arg.val._super), 0), Val(256));
+Val x3061 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 0), _super.high.byte0.arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3061), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
-// SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:34)
-// SplitU32(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:58)
+// SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:35)
 NondetRegStruct x3062 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 1), _super.low.byte0.arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 0), _super.high.byte1.arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3063 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 1), _super.low.byte0.arg.val._super), 0), Val(256));
+Val x3063 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 0), _super.high.byte1.arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3063), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
-// SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:35)
+// SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:34)
+// SplitU32(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:58)
 NondetRegStruct x3064 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 1), _super.low.byte1.arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 1), _super.low.byte0.arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3065 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 1), _super.low.byte1.arg.val._super), 0), Val(256));
+Val x3065 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 1), _super.low.byte0.arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3065), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
-// SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:34)
-// SplitU32(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:59)
+// SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:35)
 NondetRegStruct x3066 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 1), _super.high.byte0.arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 1), _super.low.byte1.arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3067 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 1), _super.high.byte0.arg.val._super), 0), Val(256));
+Val x3067 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 1), _super.low.byte1.arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3067), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
-// SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:35)
+// SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:34)
+// SplitU32(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:59)
 NondetRegStruct x3068 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 1), _super.high.byte1.arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 1), _super.high.byte0.arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3069 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 1), _super.high.byte1.arg.val._super), 0), Val(256));
+Val x3069 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 1), _super.high.byte0.arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3069), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
-// SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:34)
-// SplitU32(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:58)
+// SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:35)
 NondetRegStruct x3070 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 2), _super.low.byte0.arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 1), _super.high.byte1.arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3071 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 2), _super.low.byte0.arg.val._super), 0), Val(256));
+Val x3071 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 1), _super.high.byte1.arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3071), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
-// SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:35)
+// SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:34)
+// SplitU32(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:58)
 NondetRegStruct x3072 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 2), _super.low.byte0.arg.val._super), 0)};
+// ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
+Val x3073 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 2), _super.low.byte0.arg.val._super), 0), Val(256));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3073), "value out of range!");
+// builtin NondetReg
+// ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
+// SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:35)
+NondetRegStruct x3074 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 2), _super.low.byte1.arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3073 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 2), _super.low.byte1.arg.val._super), 0), Val(256));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3073), "value out of range!");
+Val x3075 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 2), _super.low.byte1.arg.val._super), 0), Val(256));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3075), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 // SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:34)
 // SplitU32(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:59)
-NondetRegStruct x3074 = NondetRegStruct{
+NondetRegStruct x3076 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 2), _super.high.byte0.arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3075 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 2), _super.high.byte0.arg.val._super), 0), Val(256));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3075), "value out of range!");
+Val x3077 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 2), _super.high.byte0.arg.val._super), 0), Val(256));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3077), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 // SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:35)
-NondetRegStruct x3076 = NondetRegStruct{
+NondetRegStruct x3078 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 2), _super.high.byte1.arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3077 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 2), _super.high.byte1.arg.val._super), 0), Val(256));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3077), "value out of range!");
+Val x3079 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 2), _super.high.byte1.arg.val._super), 0), Val(256));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3079), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 // SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:34)
 // SplitU32(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:58)
-NondetRegStruct x3078 = NondetRegStruct{
+NondetRegStruct x3080 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 3), _super.low.byte0.arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3079 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 3), _super.low.byte0.arg.val._super), 0), Val(256));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3079), "value out of range!");
+Val x3081 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 3), _super.low.byte0.arg.val._super), 0), Val(256));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3081), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 // SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:35)
-NondetRegStruct x3080 = NondetRegStruct{
+NondetRegStruct x3082 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 3), _super.low.byte1.arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3081 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 3), _super.low.byte1.arg.val._super), 0), Val(256));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3081), "value out of range!");
+Val x3083 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 3), _super.low.byte1.arg.val._super), 0), Val(256));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3083), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 // SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:34)
 // SplitU32(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:59)
-NondetRegStruct x3082 = NondetRegStruct{
+NondetRegStruct x3084 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 3), _super.high.byte0.arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3083 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 3), _super.high.byte0.arg.val._super), 0), Val(256));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3083), "value out of range!");
+Val x3085 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 3), _super.high.byte0.arg.val._super), 0), Val(256));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3085), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 // SplitWord(zirgen/circuit/rv32im/v2/dsl/inst_mem.zir:35)
-NondetRegStruct x3084 = NondetRegStruct{
+NondetRegStruct x3086 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 3), _super.high.byte1.arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3085 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 3), _super.high.byte1.arg.val._super), 0), Val(256));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3085), "value out of range!");
-x3051 = NondetRegStruct16Array{x3054, x3056, x3058, x3060, x3062, x3064, x3066, x3068, x3070, x3072, x3074, x3076, x3078, x3080, x3082, x3084};
+Val x3087 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm0.words), 3), _super.high.byte1.arg.val._super), 0), Val(256));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3087), "value out of range!");
+x3053 = NondetRegStruct16Array{x3056, x3058, x3060, x3062, x3064, x3066, x3068, x3070, x3072, x3074, x3076, x3078, x3080, x3082, x3084, x3086};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.memOpOneHot._super), 1), _super), 0))) {
 // ArgU16(zirgen/circuit/rv32im/v2/dsl/lookups.zir:36)
 // NondetU16Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:42)
@@ -24769,256 +24803,256 @@ x3051 = NondetRegStruct16Array{x3054, x3056, x3058, x3060, x3062, x3064, x3066, 
 // BigIntAddr(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:66)
 // BigIntWrite(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:94)
 // BigIntStep(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:146)
-Val x3086 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1.addr._super.upperDiff.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3086), "value out of range!");
+Val x3088 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1.addr._super.upperDiff.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3088), "value out of range!");
 // AddrDecomposeBits(zirgen/circuit/rv32im/v2/dsl/u32.zir:89)
-Val x3087 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1.addr._super.med14.arg.val._super), 0), Val(65536));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3087), "value out of range!");
+Val x3089 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1.addr._super.med14.arg.val._super), 0), Val(65536));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3089), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 // NondetU8Reg(zirgen/circuit/rv32im/v2/dsl/lookups.zir:18)
 // BigIntWitness(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:88)
 // BigIntWrite(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:95)
-NondetRegStruct x3088 = NondetRegStruct{
+NondetRegStruct x3090 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 0), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3089 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 0), arg.val._super), 0), Val(256));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3089), "value out of range!");
-// builtin NondetReg
-// ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
-NondetRegStruct x3090 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 1), arg.val._super), 0)};
-// ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3091 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 1), arg.val._super), 0), Val(256));
+Val x3091 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 0), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3091), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3092 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 2), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 1), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3093 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 2), arg.val._super), 0), Val(256));
+Val x3093 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 1), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3093), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3094 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 3), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 2), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3095 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 3), arg.val._super), 0), Val(256));
+Val x3095 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 2), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3095), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3096 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 4), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 3), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3097 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 4), arg.val._super), 0), Val(256));
+Val x3097 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 3), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3097), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3098 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 5), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 4), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3099 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 5), arg.val._super), 0), Val(256));
+Val x3099 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 4), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3099), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3100 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 6), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 5), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3101 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 6), arg.val._super), 0), Val(256));
+Val x3101 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 5), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3101), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3102 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 7), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 6), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3103 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 7), arg.val._super), 0), Val(256));
+Val x3103 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 6), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3103), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3104 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 8), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 7), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3105 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 8), arg.val._super), 0), Val(256));
+Val x3105 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 7), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3105), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3106 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 9), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 8), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3107 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 9), arg.val._super), 0), Val(256));
+Val x3107 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 8), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3107), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3108 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 10), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 9), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3109 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 10), arg.val._super), 0), Val(256));
+Val x3109 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 9), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3109), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3110 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 11), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 10), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3111 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 11), arg.val._super), 0), Val(256));
+Val x3111 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 10), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3111), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3112 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 12), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 11), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3113 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 12), arg.val._super), 0), Val(256));
+Val x3113 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 11), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3113), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3114 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 13), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 12), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3115 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 13), arg.val._super), 0), Val(256));
+Val x3115 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 12), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3115), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3116 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 14), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 13), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3117 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 14), arg.val._super), 0), Val(256));
+Val x3117 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 13), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3117), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3118 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 14), arg.val._super), 0)};
+// ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
+Val x3119 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 14), arg.val._super), 0), Val(256));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3119), "value out of range!");
+// builtin NondetReg
+// ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
+NondetRegStruct x3120 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 15), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3119 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 15), arg.val._super), 0), Val(256));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3119), "value out of range!");
-x3051 = NondetRegStruct16Array{x3088, x3090, x3092, x3094, x3096, x3098, x3100, x3102, x3104, x3106, x3108, x3110, x3112, x3114, x3116, x3118};
+Val x3121 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm1._super._super), 15), arg.val._super), 0), Val(256));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3121), "value out of range!");
+x3053 = NondetRegStruct16Array{x3090, x3092, x3094, x3096, x3098, x3100, x3102, x3104, x3106, x3108, x3110, x3112, x3114, x3116, x3118, x3120};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.memOpOneHot._super), 2), _super), 0))) {
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 // BigIntCheck(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:108)
 // BigIntStep(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:147)
-NondetRegStruct x3120 = NondetRegStruct{
+NondetRegStruct x3122 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 0), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3121 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 0), arg.val._super), 0), Val(256));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3121), "value out of range!");
-// builtin NondetReg
-// ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
-NondetRegStruct x3122 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 1), arg.val._super), 0)};
-// ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3123 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 1), arg.val._super), 0), Val(256));
+Val x3123 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 0), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3123), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3124 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 2), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 1), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3125 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 2), arg.val._super), 0), Val(256));
+Val x3125 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 1), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3125), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3126 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 3), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 2), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3127 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 3), arg.val._super), 0), Val(256));
+Val x3127 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 2), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3127), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3128 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 4), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 3), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3129 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 4), arg.val._super), 0), Val(256));
+Val x3129 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 3), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3129), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3130 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 5), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 4), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3131 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 5), arg.val._super), 0), Val(256));
+Val x3131 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 4), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3131), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3132 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 6), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 5), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3133 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 6), arg.val._super), 0), Val(256));
+Val x3133 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 5), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3133), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3134 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 7), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 6), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3135 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 7), arg.val._super), 0), Val(256));
+Val x3135 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 6), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3135), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3136 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 8), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 7), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3137 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 8), arg.val._super), 0), Val(256));
+Val x3137 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 7), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3137), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3138 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 9), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 8), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3139 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 9), arg.val._super), 0), Val(256));
+Val x3139 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 8), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3139), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3140 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 10), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 9), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3141 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 10), arg.val._super), 0), Val(256));
+Val x3141 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 9), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3141), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3142 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 11), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 10), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3143 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 11), arg.val._super), 0), Val(256));
+Val x3143 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 10), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3143), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3144 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 12), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 11), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3145 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 12), arg.val._super), 0), Val(256));
+Val x3145 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 11), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3145), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3146 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 13), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 12), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3147 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 13), arg.val._super), 0), Val(256));
+Val x3147 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 12), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3147), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3148 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 14), arg.val._super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 13), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3149 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 14), arg.val._super), 0), Val(256));
+Val x3149 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 13), arg.val._super), 0), Val(256));
 INVOKE_EXTERN(ctx,assert, (Val(1) - x3149), "value out of range!");
 // builtin NondetReg
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
 NondetRegStruct x3150 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 14), arg.val._super), 0)};
+// ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
+Val x3151 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 14), arg.val._super), 0), Val(256));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3151), "value out of range!");
+// builtin NondetReg
+// ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:10)
+NondetRegStruct x3152 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 15), arg.val._super), 0)};
 // ArgU8(zirgen/circuit/rv32im/v2/dsl/lookups.zir:12)
-Val x3151 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 15), arg.val._super), 0), Val(256));
-INVOKE_EXTERN(ctx,assert, (Val(1) - x3151), "value out of range!");
-x3051 = NondetRegStruct16Array{x3120, x3122, x3124, x3126, x3128, x3130, x3132, x3134, x3136, x3138, x3140, x3142, x3144, x3146, x3148, x3150};
+Val x3153 = inRange(Val(0), LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1.bytes.arm2._super._super), 15), arg.val._super), 0), Val(256));
+INVOKE_EXTERN(ctx,assert, (Val(1) - x3153), "value out of range!");
+x3053 = NondetRegStruct16Array{x3122, x3124, x3126, x3128, x3130, x3132, x3134, x3136, x3138, x3140, x3142, x3144, x3146, x3148, x3150, x3152};
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
 // builtin Sub
 // BigIntStep(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:151)
-Val x3152 = (Val(1) - x3046.isEcall._super);
+Val x3154 = (Val(1) - x3048.isEcall._super);
 // builtin Mul
-Val x3153 = (LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._2._super._super), 0) * x3152);
-Val x3154;
-if (to_size_t(x3153)) {
-x3154 = Val(48);
-} else if (to_size_t((Val(1) - x3153))) {
-x3154 = Val(41);
+Val x3155 = (LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._2._super._super), 0) * x3154);
+Val x3156;
+if (to_size_t(x3155)) {
+x3156 = Val(48);
+} else if (to_size_t((Val(1) - x3155))) {
+x3156 = Val(41);
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
@@ -25027,420 +25061,420 @@ x3154 = Val(41);
 // BitReg(zirgen/circuit/rv32im/v2/dsl/bits.zir:19)
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:14)
 // BigIntStep(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:158)
-NondetRegStruct x3155 = NondetRegStruct{
+NondetRegStruct x3157 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.isEcall._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:15)
-NondetRegStruct x3156 = NondetRegStruct{
+NondetRegStruct x3158 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.mode._super), 0)};
 // Reg(<preamble>:5)
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:16)
-NondetRegStruct x3157 = NondetRegStruct{
+NondetRegStruct x3159 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.pc._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:17)
-NondetRegStruct x3158 = NondetRegStruct{
+NondetRegStruct x3160 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.polyOp._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:18)
-NondetRegStruct x3159 = NondetRegStruct{
+NondetRegStruct x3161 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.coeff._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:19)
-NondetRegStruct x3160 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 0), _super), 0)};
-NondetRegStruct x3161 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 1), _super), 0)};
 NondetRegStruct x3162 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 0), _super), 0)};
 NondetRegStruct x3163 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 1), _super), 0)};
 NondetRegStruct x3164 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 2), _super), 0)};
 NondetRegStruct x3165 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 3), _super), 0)};
 NondetRegStruct x3166 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 4), _super), 0)};
 NondetRegStruct x3167 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 5), _super), 0)};
 NondetRegStruct x3168 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 6), _super), 0)};
 NondetRegStruct x3169 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 7), _super), 0)};
 NondetRegStruct x3170 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 8), _super), 0)};
 NondetRegStruct x3171 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 9), _super), 0)};
 NondetRegStruct x3172 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 10), _super), 0)};
 NondetRegStruct x3173 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 11), _super), 0)};
 NondetRegStruct x3174 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 12), _super), 0)};
 NondetRegStruct x3175 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 13), _super), 0)};
+NondetRegStruct x3176 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 14), _super), 0)};
+NondetRegStruct x3177 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.bytes), 15), _super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:20)
-NondetRegStruct x3176 = NondetRegStruct{
+NondetRegStruct x3178 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm1._super.nextState._super), 0)};
-x3023 = BigIntStateStruct{
-  .isEcall = x3155,   .mode = x3156,   .pc = x3157,   .polyOp = x3158,   .coeff = x3159,   .bytes = NondetRegStruct16Array{x3160, x3161, x3162, x3163, x3164, x3165, x3166, x3167, x3168, x3169, x3170, x3171, x3172, x3173, x3174, x3175},   .nextState = x3176};
+x3025 = BigIntStateStruct{
+  .isEcall = x3157,   .mode = x3158,   .pc = x3159,   .polyOp = x3160,   .coeff = x3161,   .bytes = NondetRegStruct16Array{x3162, x3163, x3164, x3165, x3166, x3167, x3168, x3169, x3170, x3171, x3172, x3173, x3174, x3175, x3176, x3177},   .nextState = x3178};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 2), _super), 0))) {
 // NondetBitReg(zirgen/circuit/rv32im/v2/dsl/bits.zir:13)
 // BitReg(zirgen/circuit/rv32im/v2/dsl/bits.zir:19)
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:14)
 // BigIntInvalid(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:27)
 // BigInt0(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:177)
-NondetRegStruct x3177 = NondetRegStruct{
+NondetRegStruct x3179 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.isEcall._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:15)
-NondetRegStruct x3178 = NondetRegStruct{
+NondetRegStruct x3180 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.mode._super), 0)};
 // Reg(<preamble>:5)
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:16)
-NondetRegStruct x3179 = NondetRegStruct{
+NondetRegStruct x3181 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.pc._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:17)
-NondetRegStruct x3180 = NondetRegStruct{
+NondetRegStruct x3182 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.polyOp._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:18)
-NondetRegStruct x3181 = NondetRegStruct{
+NondetRegStruct x3183 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.coeff._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:19)
-NondetRegStruct x3182 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 0), _super), 0)};
-NondetRegStruct x3183 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 1), _super), 0)};
 NondetRegStruct x3184 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 0), _super), 0)};
 NondetRegStruct x3185 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 1), _super), 0)};
 NondetRegStruct x3186 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 2), _super), 0)};
 NondetRegStruct x3187 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 3), _super), 0)};
 NondetRegStruct x3188 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 4), _super), 0)};
 NondetRegStruct x3189 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 5), _super), 0)};
 NondetRegStruct x3190 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 6), _super), 0)};
 NondetRegStruct x3191 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 7), _super), 0)};
 NondetRegStruct x3192 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 8), _super), 0)};
 NondetRegStruct x3193 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 9), _super), 0)};
 NondetRegStruct x3194 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 10), _super), 0)};
 NondetRegStruct x3195 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 11), _super), 0)};
 NondetRegStruct x3196 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 12), _super), 0)};
 NondetRegStruct x3197 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 13), _super), 0)};
+NondetRegStruct x3198 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 14), _super), 0)};
+NondetRegStruct x3199 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.bytes), 15), _super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:20)
-NondetRegStruct x3198 = NondetRegStruct{
+NondetRegStruct x3200 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm2._super.nextState._super), 0)};
-x3023 = BigIntStateStruct{
-  .isEcall = x3177,   .mode = x3178,   .pc = x3179,   .polyOp = x3180,   .coeff = x3181,   .bytes = NondetRegStruct16Array{x3182, x3183, x3184, x3185, x3186, x3187, x3188, x3189, x3190, x3191, x3192, x3193, x3194, x3195, x3196, x3197},   .nextState = x3198};
+x3025 = BigIntStateStruct{
+  .isEcall = x3179,   .mode = x3180,   .pc = x3181,   .polyOp = x3182,   .coeff = x3183,   .bytes = NondetRegStruct16Array{x3184, x3185, x3186, x3187, x3188, x3189, x3190, x3191, x3192, x3193, x3194, x3195, x3196, x3197, x3198, x3199},   .nextState = x3200};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 3), _super), 0))) {
 // NondetBitReg(zirgen/circuit/rv32im/v2/dsl/bits.zir:13)
 // BitReg(zirgen/circuit/rv32im/v2/dsl/bits.zir:19)
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:14)
 // BigInt0(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:178)
-NondetRegStruct x3199 = NondetRegStruct{
+NondetRegStruct x3201 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.isEcall._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:15)
-NondetRegStruct x3200 = NondetRegStruct{
+NondetRegStruct x3202 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.mode._super), 0)};
 // Reg(<preamble>:5)
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:16)
-NondetRegStruct x3201 = NondetRegStruct{
+NondetRegStruct x3203 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.pc._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:17)
-NondetRegStruct x3202 = NondetRegStruct{
+NondetRegStruct x3204 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.polyOp._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:18)
-NondetRegStruct x3203 = NondetRegStruct{
+NondetRegStruct x3205 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.coeff._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:19)
-NondetRegStruct x3204 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 0), _super), 0)};
-NondetRegStruct x3205 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 1), _super), 0)};
 NondetRegStruct x3206 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 0), _super), 0)};
 NondetRegStruct x3207 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 1), _super), 0)};
 NondetRegStruct x3208 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 2), _super), 0)};
 NondetRegStruct x3209 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 3), _super), 0)};
 NondetRegStruct x3210 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 4), _super), 0)};
 NondetRegStruct x3211 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 5), _super), 0)};
 NondetRegStruct x3212 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 6), _super), 0)};
 NondetRegStruct x3213 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 7), _super), 0)};
 NondetRegStruct x3214 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 8), _super), 0)};
 NondetRegStruct x3215 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 9), _super), 0)};
 NondetRegStruct x3216 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 10), _super), 0)};
 NondetRegStruct x3217 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 11), _super), 0)};
 NondetRegStruct x3218 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 12), _super), 0)};
 NondetRegStruct x3219 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 13), _super), 0)};
+NondetRegStruct x3220 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 14), _super), 0)};
+NondetRegStruct x3221 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.bytes), 15), _super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:20)
-NondetRegStruct x3220 = NondetRegStruct{
+NondetRegStruct x3222 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm3._super.nextState._super), 0)};
-x3023 = BigIntStateStruct{
-  .isEcall = x3199,   .mode = x3200,   .pc = x3201,   .polyOp = x3202,   .coeff = x3203,   .bytes = NondetRegStruct16Array{x3204, x3205, x3206, x3207, x3208, x3209, x3210, x3211, x3212, x3213, x3214, x3215, x3216, x3217, x3218, x3219},   .nextState = x3220};
+x3025 = BigIntStateStruct{
+  .isEcall = x3201,   .mode = x3202,   .pc = x3203,   .polyOp = x3204,   .coeff = x3205,   .bytes = NondetRegStruct16Array{x3206, x3207, x3208, x3209, x3210, x3211, x3212, x3213, x3214, x3215, x3216, x3217, x3218, x3219, x3220, x3221},   .nextState = x3222};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 4), _super), 0))) {
 // NondetBitReg(zirgen/circuit/rv32im/v2/dsl/bits.zir:13)
 // BitReg(zirgen/circuit/rv32im/v2/dsl/bits.zir:19)
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:14)
 // BigInt0(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:179)
-NondetRegStruct x3221 = NondetRegStruct{
+NondetRegStruct x3223 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.isEcall._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:15)
-NondetRegStruct x3222 = NondetRegStruct{
+NondetRegStruct x3224 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.mode._super), 0)};
 // Reg(<preamble>:5)
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:16)
-NondetRegStruct x3223 = NondetRegStruct{
+NondetRegStruct x3225 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.pc._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:17)
-NondetRegStruct x3224 = NondetRegStruct{
+NondetRegStruct x3226 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.polyOp._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:18)
-NondetRegStruct x3225 = NondetRegStruct{
+NondetRegStruct x3227 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.coeff._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:19)
-NondetRegStruct x3226 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 0), _super), 0)};
-NondetRegStruct x3227 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 1), _super), 0)};
 NondetRegStruct x3228 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 0), _super), 0)};
 NondetRegStruct x3229 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 1), _super), 0)};
 NondetRegStruct x3230 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 2), _super), 0)};
 NondetRegStruct x3231 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 3), _super), 0)};
 NondetRegStruct x3232 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 4), _super), 0)};
 NondetRegStruct x3233 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 5), _super), 0)};
 NondetRegStruct x3234 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 6), _super), 0)};
 NondetRegStruct x3235 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 7), _super), 0)};
 NondetRegStruct x3236 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 8), _super), 0)};
 NondetRegStruct x3237 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 9), _super), 0)};
 NondetRegStruct x3238 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 10), _super), 0)};
 NondetRegStruct x3239 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 11), _super), 0)};
 NondetRegStruct x3240 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 12), _super), 0)};
 NondetRegStruct x3241 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 13), _super), 0)};
+NondetRegStruct x3242 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 14), _super), 0)};
+NondetRegStruct x3243 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.bytes), 15), _super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:20)
-NondetRegStruct x3242 = NondetRegStruct{
+NondetRegStruct x3244 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm4._super.nextState._super), 0)};
-x3023 = BigIntStateStruct{
-  .isEcall = x3221,   .mode = x3222,   .pc = x3223,   .polyOp = x3224,   .coeff = x3225,   .bytes = NondetRegStruct16Array{x3226, x3227, x3228, x3229, x3230, x3231, x3232, x3233, x3234, x3235, x3236, x3237, x3238, x3239, x3240, x3241},   .nextState = x3242};
+x3025 = BigIntStateStruct{
+  .isEcall = x3223,   .mode = x3224,   .pc = x3225,   .polyOp = x3226,   .coeff = x3227,   .bytes = NondetRegStruct16Array{x3228, x3229, x3230, x3231, x3232, x3233, x3234, x3235, x3236, x3237, x3238, x3239, x3240, x3241, x3242, x3243},   .nextState = x3244};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 5), _super), 0))) {
 // NondetBitReg(zirgen/circuit/rv32im/v2/dsl/bits.zir:13)
 // BitReg(zirgen/circuit/rv32im/v2/dsl/bits.zir:19)
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:14)
 // BigInt0(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:180)
-NondetRegStruct x3243 = NondetRegStruct{
+NondetRegStruct x3245 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.isEcall._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:15)
-NondetRegStruct x3244 = NondetRegStruct{
+NondetRegStruct x3246 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.mode._super), 0)};
 // Reg(<preamble>:5)
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:16)
-NondetRegStruct x3245 = NondetRegStruct{
+NondetRegStruct x3247 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.pc._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:17)
-NondetRegStruct x3246 = NondetRegStruct{
+NondetRegStruct x3248 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.polyOp._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:18)
-NondetRegStruct x3247 = NondetRegStruct{
+NondetRegStruct x3249 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.coeff._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:19)
-NondetRegStruct x3248 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 0), _super), 0)};
-NondetRegStruct x3249 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 1), _super), 0)};
 NondetRegStruct x3250 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 0), _super), 0)};
 NondetRegStruct x3251 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 1), _super), 0)};
 NondetRegStruct x3252 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 2), _super), 0)};
 NondetRegStruct x3253 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 3), _super), 0)};
 NondetRegStruct x3254 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 4), _super), 0)};
 NondetRegStruct x3255 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 5), _super), 0)};
 NondetRegStruct x3256 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 6), _super), 0)};
 NondetRegStruct x3257 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 7), _super), 0)};
 NondetRegStruct x3258 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 8), _super), 0)};
 NondetRegStruct x3259 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 9), _super), 0)};
 NondetRegStruct x3260 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 10), _super), 0)};
 NondetRegStruct x3261 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 11), _super), 0)};
 NondetRegStruct x3262 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 12), _super), 0)};
 NondetRegStruct x3263 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 13), _super), 0)};
+NondetRegStruct x3264 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 14), _super), 0)};
+NondetRegStruct x3265 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.bytes), 15), _super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:20)
-NondetRegStruct x3264 = NondetRegStruct{
+NondetRegStruct x3266 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm5._super.nextState._super), 0)};
-x3023 = BigIntStateStruct{
-  .isEcall = x3243,   .mode = x3244,   .pc = x3245,   .polyOp = x3246,   .coeff = x3247,   .bytes = NondetRegStruct16Array{x3248, x3249, x3250, x3251, x3252, x3253, x3254, x3255, x3256, x3257, x3258, x3259, x3260, x3261, x3262, x3263},   .nextState = x3264};
+x3025 = BigIntStateStruct{
+  .isEcall = x3245,   .mode = x3246,   .pc = x3247,   .polyOp = x3248,   .coeff = x3249,   .bytes = NondetRegStruct16Array{x3250, x3251, x3252, x3253, x3254, x3255, x3256, x3257, x3258, x3259, x3260, x3261, x3262, x3263, x3264, x3265},   .nextState = x3266};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 6), _super), 0))) {
 // NondetBitReg(zirgen/circuit/rv32im/v2/dsl/bits.zir:13)
 // BitReg(zirgen/circuit/rv32im/v2/dsl/bits.zir:19)
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:14)
 // BigInt0(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:181)
-NondetRegStruct x3265 = NondetRegStruct{
+NondetRegStruct x3267 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.isEcall._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:15)
-NondetRegStruct x3266 = NondetRegStruct{
+NondetRegStruct x3268 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.mode._super), 0)};
 // Reg(<preamble>:5)
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:16)
-NondetRegStruct x3267 = NondetRegStruct{
+NondetRegStruct x3269 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.pc._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:17)
-NondetRegStruct x3268 = NondetRegStruct{
+NondetRegStruct x3270 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.polyOp._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:18)
-NondetRegStruct x3269 = NondetRegStruct{
+NondetRegStruct x3271 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.coeff._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:19)
-NondetRegStruct x3270 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 0), _super), 0)};
-NondetRegStruct x3271 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 1), _super), 0)};
 NondetRegStruct x3272 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 0), _super), 0)};
 NondetRegStruct x3273 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 1), _super), 0)};
 NondetRegStruct x3274 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 2), _super), 0)};
 NondetRegStruct x3275 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 3), _super), 0)};
 NondetRegStruct x3276 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 4), _super), 0)};
 NondetRegStruct x3277 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 5), _super), 0)};
 NondetRegStruct x3278 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 6), _super), 0)};
 NondetRegStruct x3279 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 7), _super), 0)};
 NondetRegStruct x3280 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 8), _super), 0)};
 NondetRegStruct x3281 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 9), _super), 0)};
 NondetRegStruct x3282 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 10), _super), 0)};
 NondetRegStruct x3283 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 11), _super), 0)};
 NondetRegStruct x3284 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 12), _super), 0)};
 NondetRegStruct x3285 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 13), _super), 0)};
+NondetRegStruct x3286 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 14), _super), 0)};
+NondetRegStruct x3287 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.bytes), 15), _super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:20)
-NondetRegStruct x3286 = NondetRegStruct{
+NondetRegStruct x3288 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm6._super.nextState._super), 0)};
-x3023 = BigIntStateStruct{
-  .isEcall = x3265,   .mode = x3266,   .pc = x3267,   .polyOp = x3268,   .coeff = x3269,   .bytes = NondetRegStruct16Array{x3270, x3271, x3272, x3273, x3274, x3275, x3276, x3277, x3278, x3279, x3280, x3281, x3282, x3283, x3284, x3285},   .nextState = x3286};
+x3025 = BigIntStateStruct{
+  .isEcall = x3267,   .mode = x3268,   .pc = x3269,   .polyOp = x3270,   .coeff = x3271,   .bytes = NondetRegStruct16Array{x3272, x3273, x3274, x3275, x3276, x3277, x3278, x3279, x3280, x3281, x3282, x3283, x3284, x3285, x3286, x3287},   .nextState = x3288};
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instInput.minorOnehot._super), 7), _super), 0))) {
 // NondetBitReg(zirgen/circuit/rv32im/v2/dsl/bits.zir:13)
 // BitReg(zirgen/circuit/rv32im/v2/dsl/bits.zir:19)
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:14)
 // BigInt0(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:182)
-NondetRegStruct x3287 = NondetRegStruct{
+NondetRegStruct x3289 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.isEcall._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:15)
-NondetRegStruct x3288 = NondetRegStruct{
+NondetRegStruct x3290 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.mode._super), 0)};
 // Reg(<preamble>:5)
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:16)
-NondetRegStruct x3289 = NondetRegStruct{
+NondetRegStruct x3291 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.pc._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:17)
-NondetRegStruct x3290 = NondetRegStruct{
+NondetRegStruct x3292 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.polyOp._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:18)
-NondetRegStruct x3291 = NondetRegStruct{
+NondetRegStruct x3293 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.coeff._super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:19)
-NondetRegStruct x3292 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 0), _super), 0)};
-NondetRegStruct x3293 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 1), _super), 0)};
 NondetRegStruct x3294 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 2), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 0), _super), 0)};
 NondetRegStruct x3295 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 3), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 1), _super), 0)};
 NondetRegStruct x3296 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 4), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 2), _super), 0)};
 NondetRegStruct x3297 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 5), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 3), _super), 0)};
 NondetRegStruct x3298 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 6), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 4), _super), 0)};
 NondetRegStruct x3299 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 7), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 5), _super), 0)};
 NondetRegStruct x3300 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 8), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 6), _super), 0)};
 NondetRegStruct x3301 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 9), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 7), _super), 0)};
 NondetRegStruct x3302 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 10), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 8), _super), 0)};
 NondetRegStruct x3303 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 11), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 9), _super), 0)};
 NondetRegStruct x3304 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 12), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 10), _super), 0)};
 NondetRegStruct x3305 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 13), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 11), _super), 0)};
 NondetRegStruct x3306 = NondetRegStruct{
-  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 14), _super), 0)};
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 12), _super), 0)};
 NondetRegStruct x3307 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 13), _super), 0)};
+NondetRegStruct x3308 = NondetRegStruct{
+  ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 14), _super), 0)};
+NondetRegStruct x3309 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.bytes), 15), _super), 0)};
 // BigIntState(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:20)
-NondetRegStruct x3308 = NondetRegStruct{
+NondetRegStruct x3310 = NondetRegStruct{
   ._super = LOAD(LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef.arm7._super.nextState._super), 0)};
-x3023 = BigIntStateStruct{
-  .isEcall = x3287,   .mode = x3288,   .pc = x3289,   .polyOp = x3290,   .coeff = x3291,   .bytes = NondetRegStruct16Array{x3292, x3293, x3294, x3295, x3296, x3297, x3298, x3299, x3300, x3301, x3302, x3303, x3304, x3305, x3306, x3307},   .nextState = x3308};
+x3025 = BigIntStateStruct{
+  .isEcall = x3289,   .mode = x3290,   .pc = x3291,   .polyOp = x3292,   .coeff = x3293,   .bytes = NondetRegStruct16Array{x3294, x3295, x3296, x3297, x3298, x3299, x3300, x3301, x3302, x3303, x3304, x3305, x3306, x3307, x3308, x3309},   .nextState = x3310};
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
 // BigInt0(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:174)
-BigIntStateStruct x3309 = back_BigIntState(ctx,0, LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef._super));
-Val16Array x3310 = Val16Array{x3309.bytes[0]._super, x3309.bytes[1]._super, x3309.bytes[2]._super, x3309.bytes[3]._super, x3309.bytes[4]._super, x3309.bytes[5]._super, x3309.bytes[6]._super, x3309.bytes[7]._super, x3309.bytes[8]._super, x3309.bytes[9]._super, x3309.bytes[10]._super, x3309.bytes[11]._super, x3309.bytes[12]._super, x3309.bytes[13]._super, x3309.bytes[14]._super, x3309.bytes[15]._super};
+BigIntStateStruct x3311 = back_BigIntState(ctx,0, LAYOUT_LOOKUP(layout0, instResult.arm12.stateRedef._super));
+Val16Array x3312 = Val16Array{x3311.bytes[0]._super, x3311.bytes[1]._super, x3311.bytes[2]._super, x3311.bytes[3]._super, x3311.bytes[4]._super, x3311.bytes[5]._super, x3311.bytes[6]._super, x3311.bytes[7]._super, x3311.bytes[8]._super, x3311.bytes[9]._super, x3311.bytes[10]._super, x3311.bytes[11]._super, x3311.bytes[12]._super, x3311.bytes[13]._super, x3311.bytes[14]._super, x3311.bytes[15]._super};
 // BigIntTopState(zirgen/circuit/rv32im/v2/dsl/inst.zir:107)
 // BigInt0(zirgen/circuit/rv32im/v2/dsl/inst_bigint.zir:184)
-BigIntTopStateStruct x3311 = BigIntTopStateStruct{
-  .polyOp = x3309.polyOp._super,   .coeff = x3309.coeff._super,   .witness = x3310};
+BigIntTopStateStruct x3313 = BigIntTopStateStruct{
+  .polyOp = x3311.polyOp._super,   .coeff = x3311.coeff._super,   .witness = x3312};
 x21 = InstOutputBaseStruct{
-  .newPc = x11,   .newState = x3309.nextState._super,   .newMode = x13,   .topState = x3311};
+  .newPc = x11,   .newState = x3311.nextState._super,   .newMode = x13,   .topState = x3313};
 } else {
    assert(0 && "Reached unreachable mux arm");
 }
@@ -29850,812 +29884,820 @@ ExtVal x2076 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYO
 ExtVal x2077 = (x2076 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
 ExtVal x2078 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm9._arguments_Poseidon0State.argU8), 1), count._super), 0) * inv_0(x2077));
+// zirgen/dsl/passes/GenerateAccum.cpp:146
+ExtVal x2079 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm9._arguments_Poseidon0State.argU8), 2), val._super), 0));
+// zirgen/dsl/passes/GenerateAccum.cpp:238
+ExtVal x2080 = (x2079 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+// zirgen/dsl/passes/GenerateAccum.cpp:240
+ExtVal x2081 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm9._arguments_Poseidon0State.argU8), 2), count._super), 0) * inv_0(x2080));
+// zirgen/dsl/passes/GenerateAccum.cpp:223
+ExtVal x2082 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm9._arguments_Poseidon0State.argU8), 1), count._super), 0) * x2080);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 17), (x2073 + x2078));
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 17), ((x2073 + x2078) + x2081));
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2079 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 17), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 16), 0));
+ExtVal x2083 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 17), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 16), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2080 = ((x2079 * x2077) - LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm9._arguments_Poseidon0State.argU8), 1), count._super), 0));
+ExtVal x2084 = (((x2083 * (x2077 * x2080)) - x2082) - (x2077 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm9._arguments_Poseidon0State.argU8), 2), count._super), 0)));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ(x2080, "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ(x2084, "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:122
 STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 17), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:124
-ExtVal x2081 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 17), 0));
+ExtVal x2085 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 17), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:125
-EQZ(x2081, "zirgen/dsl/passes/GenerateAccum.cpp:125");
+EQZ(x2085, "zirgen/dsl/passes/GenerateAccum.cpp:125");
 x8 = x7;
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult._selector), 10), _super), 0))) {
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2082 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(arg0, instResult.arm10._0.arg1.cycle._super), 0));
-// zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2083 = (x2082 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
-// zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2084 = (LOAD(LAYOUT_LOOKUP(arg0, instResult.arm10._0.arg1.count._super), 0) * inv_0(x2083));
-// zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2085 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 1) + x2084);
-// zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2086 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(arg0, instResult.arm10._0.arg2.cycle._super), 0));
+ExtVal x2086 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(arg0, instResult.arm10._0.arg1.cycle._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
 ExtVal x2087 = (x2086 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2088 = (LOAD(LAYOUT_LOOKUP(arg0, instResult.arm10._0.arg2.count._super), 0) * inv_0(x2087));
+ExtVal x2088 = (LOAD(LAYOUT_LOOKUP(arg0, instResult.arm10._0.arg1.count._super), 0) * inv_0(x2087));
+// zirgen/dsl/passes/GenerateAccum.cpp:241
+ExtVal x2089 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 1) + x2088);
+// zirgen/dsl/passes/GenerateAccum.cpp:146
+ExtVal x2090 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(arg0, instResult.arm10._0.arg2.cycle._super), 0));
+// zirgen/dsl/passes/GenerateAccum.cpp:238
+ExtVal x2091 = (x2090 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+// zirgen/dsl/passes/GenerateAccum.cpp:240
+ExtVal x2092 = (LOAD(LAYOUT_LOOKUP(arg0, instResult.arm10._0.arg2.count._super), 0) * inv_0(x2091));
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2089 = (LOAD(LAYOUT_LOOKUP(arg0, instResult.arm10._0.arg1.count._super), 0) * x2087);
+ExtVal x2093 = (LOAD(LAYOUT_LOOKUP(arg0, instResult.arm10._0.arg1.count._super), 0) * x2091);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), (x2085 + x2088));
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), (x2089 + x2092));
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2090 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 1));
+ExtVal x2094 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 1));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2091 = (((x2090 * (x2083 * x2087)) - x2089) - (x2083 * LOAD(LAYOUT_LOOKUP(arg0, instResult.arm10._0.arg2.count._super), 0)));
+ExtVal x2095 = (((x2094 * (x2087 * x2091)) - x2093) - (x2087 * LOAD(LAYOUT_LOOKUP(arg0, instResult.arm10._0.arg2.count._super), 0)));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ(x2091, "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ(x2095, "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:122
 STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:124
-ExtVal x2092 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), 0));
+ExtVal x2096 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:125
-EQZ(x2092, "zirgen/dsl/passes/GenerateAccum.cpp:125");
+EQZ(x2096, "zirgen/dsl/passes/GenerateAccum.cpp:125");
 x8 = x7;
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult._selector), 11), _super), 0))) {
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2093 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(arg0, instResult.arm11._0.arg1.cycle._super), 0));
-// zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2094 = (x2093 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
-// zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2095 = (LOAD(LAYOUT_LOOKUP(arg0, instResult.arm11._0.arg1.count._super), 0) * inv_0(x2094));
-// zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2096 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 1) + x2095);
-// zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2097 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(arg0, instResult.arm11._0.arg2.cycle._super), 0));
+ExtVal x2097 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(arg0, instResult.arm11._0.arg1.cycle._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
 ExtVal x2098 = (x2097 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2099 = (LOAD(LAYOUT_LOOKUP(arg0, instResult.arm11._0.arg2.count._super), 0) * inv_0(x2098));
-// zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2100 = (x2094 * x2098);
-// zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2101 = (LOAD(LAYOUT_LOOKUP(arg0, instResult.arm11._0.arg1.count._super), 0) * x2098);
-// zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2102 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 0), addr._super), 0));
-ExtVal x2103 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 0), cycle._super), 0));
-ExtVal x2104 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 0), dataLow._super), 0));
-ExtVal x2105 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 0), dataHigh._super), 0));
-// zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2106 = (((x2102 + x2103) + x2104) + x2105);
-// zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2107 = (x2106 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
-// zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2108 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 0), count._super), 0) * inv_0(x2107));
+ExtVal x2099 = (LOAD(LAYOUT_LOOKUP(arg0, instResult.arm11._0.arg1.count._super), 0) * inv_0(x2098));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2109 = ((x2096 + x2099) + x2108);
-// zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), x2109);
-// zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2110 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 1));
-// zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2111 = (((x2110 * (x2100 * x2107)) - (x2101 * x2107)) - ((x2094 * LOAD(LAYOUT_LOOKUP(arg0, instResult.arm11._0.arg2.count._super), 0)) * x2107));
-// zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2111 - (x2100 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 0), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+ExtVal x2100 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 1) + x2099);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2112 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 1), addr._super), 0));
-ExtVal x2113 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 1), cycle._super), 0));
-ExtVal x2114 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 1), dataLow._super), 0));
-ExtVal x2115 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 1), dataHigh._super), 0));
-// zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2116 = (((x2112 + x2113) + x2114) + x2115);
+ExtVal x2101 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(arg0, instResult.arm11._0.arg2.cycle._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2117 = (x2116 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2102 = (x2101 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2118 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 1), count._super), 0) * inv_0(x2117));
-// zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2119 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 2), addr._super), 0));
-ExtVal x2120 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 2), cycle._super), 0));
-ExtVal x2121 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 2), dataLow._super), 0));
-ExtVal x2122 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 2), dataHigh._super), 0));
-// zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2123 = (((x2119 + x2120) + x2121) + x2122);
-// zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2124 = (x2123 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
-// zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2125 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 2), count._super), 0) * inv_0(x2124));
+ExtVal x2103 = (LOAD(LAYOUT_LOOKUP(arg0, instResult.arm11._0.arg2.count._super), 0) * inv_0(x2102));
 // zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2126 = (x2117 * x2124);
+ExtVal x2104 = (x2098 * x2102);
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2127 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 1), count._super), 0) * x2124);
+ExtVal x2105 = (LOAD(LAYOUT_LOOKUP(arg0, instResult.arm11._0.arg1.count._super), 0) * x2102);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2128 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 3), addr._super), 0));
-ExtVal x2129 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 3), cycle._super), 0));
-ExtVal x2130 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 3), dataLow._super), 0));
-ExtVal x2131 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 3), dataHigh._super), 0));
+ExtVal x2106 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 0), addr._super), 0));
+ExtVal x2107 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 0), cycle._super), 0));
+ExtVal x2108 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 0), dataLow._super), 0));
+ExtVal x2109 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 0), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2132 = (((x2128 + x2129) + x2130) + x2131);
+ExtVal x2110 = (((x2106 + x2107) + x2108) + x2109);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2133 = (x2132 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2111 = (x2110 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2134 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 3), count._super), 0) * inv_0(x2133));
+ExtVal x2112 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 0), count._super), 0) * inv_0(x2111));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2135 = (((x2109 + x2118) + x2125) + x2134);
+ExtVal x2113 = ((x2100 + x2103) + x2112);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 1), x2135);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), x2113);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2136 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 1), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), 0));
+ExtVal x2114 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 1));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2137 = (((x2136 * (x2126 * x2133)) - (x2127 * x2133)) - ((x2117 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 2), count._super), 0)) * x2133));
+ExtVal x2115 = (((x2114 * (x2104 * x2111)) - (x2105 * x2111)) - ((x2098 * LOAD(LAYOUT_LOOKUP(arg0, instResult.arm11._0.arg2.count._super), 0)) * x2111));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2137 - (x2126 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 3), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2115 - (x2104 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 0), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2138 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 4), addr._super), 0));
-ExtVal x2139 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 4), cycle._super), 0));
-ExtVal x2140 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 4), dataLow._super), 0));
-ExtVal x2141 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 4), dataHigh._super), 0));
+ExtVal x2116 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 1), addr._super), 0));
+ExtVal x2117 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 1), cycle._super), 0));
+ExtVal x2118 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 1), dataLow._super), 0));
+ExtVal x2119 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 1), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2142 = (((x2138 + x2139) + x2140) + x2141);
+ExtVal x2120 = (((x2116 + x2117) + x2118) + x2119);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2143 = (x2142 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2121 = (x2120 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2144 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 4), count._super), 0) * inv_0(x2143));
+ExtVal x2122 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 1), count._super), 0) * inv_0(x2121));
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2145 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 5), addr._super), 0));
-ExtVal x2146 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 5), cycle._super), 0));
-ExtVal x2147 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 5), dataLow._super), 0));
-ExtVal x2148 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 5), dataHigh._super), 0));
+ExtVal x2123 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 2), addr._super), 0));
+ExtVal x2124 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 2), cycle._super), 0));
+ExtVal x2125 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 2), dataLow._super), 0));
+ExtVal x2126 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 2), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2149 = (((x2145 + x2146) + x2147) + x2148);
+ExtVal x2127 = (((x2123 + x2124) + x2125) + x2126);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2150 = (x2149 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2128 = (x2127 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2151 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 5), count._super), 0) * inv_0(x2150));
+ExtVal x2129 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 2), count._super), 0) * inv_0(x2128));
 // zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2152 = (x2143 * x2150);
+ExtVal x2130 = (x2121 * x2128);
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2153 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 4), count._super), 0) * x2150);
+ExtVal x2131 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 1), count._super), 0) * x2128);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2154 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 6), addr._super), 0));
-ExtVal x2155 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 6), cycle._super), 0));
-ExtVal x2156 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 6), dataLow._super), 0));
-ExtVal x2157 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 6), dataHigh._super), 0));
+ExtVal x2132 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 3), addr._super), 0));
+ExtVal x2133 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 3), cycle._super), 0));
+ExtVal x2134 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 3), dataLow._super), 0));
+ExtVal x2135 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 3), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2158 = (((x2154 + x2155) + x2156) + x2157);
+ExtVal x2136 = (((x2132 + x2133) + x2134) + x2135);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2159 = (x2158 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2137 = (x2136 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2160 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 6), count._super), 0) * inv_0(x2159));
+ExtVal x2138 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 3), count._super), 0) * inv_0(x2137));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2161 = (((x2135 + x2144) + x2151) + x2160);
+ExtVal x2139 = (((x2113 + x2122) + x2129) + x2138);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 2), x2161);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 1), x2139);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2162 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 2), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 1), 0));
+ExtVal x2140 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 1), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2163 = (((x2162 * (x2152 * x2159)) - (x2153 * x2159)) - ((x2143 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 5), count._super), 0)) * x2159));
+ExtVal x2141 = (((x2140 * (x2130 * x2137)) - (x2131 * x2137)) - ((x2121 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 2), count._super), 0)) * x2137));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2163 - (x2152 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 6), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2141 - (x2130 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 3), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2164 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 7), addr._super), 0));
-ExtVal x2165 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 7), cycle._super), 0));
-ExtVal x2166 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 7), dataLow._super), 0));
-ExtVal x2167 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 7), dataHigh._super), 0));
+ExtVal x2142 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 4), addr._super), 0));
+ExtVal x2143 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 4), cycle._super), 0));
+ExtVal x2144 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 4), dataLow._super), 0));
+ExtVal x2145 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 4), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2168 = (((x2164 + x2165) + x2166) + x2167);
+ExtVal x2146 = (((x2142 + x2143) + x2144) + x2145);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2169 = (x2168 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2147 = (x2146 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2170 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 7), count._super), 0) * inv_0(x2169));
+ExtVal x2148 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 4), count._super), 0) * inv_0(x2147));
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2171 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 8), addr._super), 0));
-ExtVal x2172 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 8), cycle._super), 0));
-ExtVal x2173 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 8), dataLow._super), 0));
-ExtVal x2174 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 8), dataHigh._super), 0));
+ExtVal x2149 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 5), addr._super), 0));
+ExtVal x2150 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 5), cycle._super), 0));
+ExtVal x2151 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 5), dataLow._super), 0));
+ExtVal x2152 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 5), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2175 = (((x2171 + x2172) + x2173) + x2174);
+ExtVal x2153 = (((x2149 + x2150) + x2151) + x2152);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2176 = (x2175 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2154 = (x2153 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2177 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 8), count._super), 0) * inv_0(x2176));
+ExtVal x2155 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 5), count._super), 0) * inv_0(x2154));
 // zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2178 = (x2169 * x2176);
+ExtVal x2156 = (x2147 * x2154);
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2179 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 7), count._super), 0) * x2176);
+ExtVal x2157 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 4), count._super), 0) * x2154);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2180 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 9), addr._super), 0));
-ExtVal x2181 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 9), cycle._super), 0));
-ExtVal x2182 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 9), dataLow._super), 0));
-ExtVal x2183 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 9), dataHigh._super), 0));
+ExtVal x2158 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 6), addr._super), 0));
+ExtVal x2159 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 6), cycle._super), 0));
+ExtVal x2160 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 6), dataLow._super), 0));
+ExtVal x2161 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 6), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2184 = (((x2180 + x2181) + x2182) + x2183);
+ExtVal x2162 = (((x2158 + x2159) + x2160) + x2161);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2185 = (x2184 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2163 = (x2162 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2186 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 9), count._super), 0) * inv_0(x2185));
+ExtVal x2164 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 6), count._super), 0) * inv_0(x2163));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2187 = (((x2161 + x2170) + x2177) + x2186);
+ExtVal x2165 = (((x2139 + x2148) + x2155) + x2164);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 3), x2187);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 2), x2165);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2188 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 3), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 2), 0));
+ExtVal x2166 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 2), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 1), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2189 = (((x2188 * (x2178 * x2185)) - (x2179 * x2185)) - ((x2169 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 8), count._super), 0)) * x2185));
+ExtVal x2167 = (((x2166 * (x2156 * x2163)) - (x2157 * x2163)) - ((x2147 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 5), count._super), 0)) * x2163));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2189 - (x2178 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 9), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2167 - (x2156 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 6), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2190 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 0), cycle._super), 0));
+ExtVal x2168 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 7), addr._super), 0));
+ExtVal x2169 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 7), cycle._super), 0));
+ExtVal x2170 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 7), dataLow._super), 0));
+ExtVal x2171 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 7), dataHigh._super), 0));
+// zirgen/dsl/passes/GenerateAccum.cpp:157
+ExtVal x2172 = (((x2168 + x2169) + x2170) + x2171);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2191 = (x2190 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2173 = (x2172 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2192 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 0), count._super), 0) * inv_0(x2191));
+ExtVal x2174 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 7), count._super), 0) * inv_0(x2173));
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2193 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 1), cycle._super), 0));
+ExtVal x2175 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 8), addr._super), 0));
+ExtVal x2176 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 8), cycle._super), 0));
+ExtVal x2177 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 8), dataLow._super), 0));
+ExtVal x2178 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 8), dataHigh._super), 0));
+// zirgen/dsl/passes/GenerateAccum.cpp:157
+ExtVal x2179 = (((x2175 + x2176) + x2177) + x2178);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2194 = (x2193 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2180 = (x2179 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2195 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 1), count._super), 0) * inv_0(x2194));
+ExtVal x2181 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 8), count._super), 0) * inv_0(x2180));
 // zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2196 = (x2191 * x2194);
+ExtVal x2182 = (x2173 * x2180);
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2197 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 0), count._super), 0) * x2194);
+ExtVal x2183 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 7), count._super), 0) * x2180);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2198 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 2), cycle._super), 0));
+ExtVal x2184 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 9), addr._super), 0));
+ExtVal x2185 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 9), cycle._super), 0));
+ExtVal x2186 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 9), dataLow._super), 0));
+ExtVal x2187 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 9), dataHigh._super), 0));
+// zirgen/dsl/passes/GenerateAccum.cpp:157
+ExtVal x2188 = (((x2184 + x2185) + x2186) + x2187);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2199 = (x2198 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2189 = (x2188 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2200 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 2), count._super), 0) * inv_0(x2199));
+ExtVal x2190 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 9), count._super), 0) * inv_0(x2189));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2201 = (((x2187 + x2192) + x2195) + x2200);
+ExtVal x2191 = (((x2165 + x2174) + x2181) + x2190);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 4), x2201);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 3), x2191);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2202 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 4), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 3), 0));
+ExtVal x2192 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 3), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 2), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2203 = (((x2202 * (x2196 * x2199)) - (x2197 * x2199)) - ((x2191 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 1), count._super), 0)) * x2199));
+ExtVal x2193 = (((x2192 * (x2182 * x2189)) - (x2183 * x2189)) - ((x2173 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 8), count._super), 0)) * x2189));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2203 - (x2196 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 2), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2193 - (x2182 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.memoryArg), 9), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2204 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 3), cycle._super), 0));
+ExtVal x2194 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 0), cycle._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2205 = (x2204 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2195 = (x2194 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2206 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 3), count._super), 0) * inv_0(x2205));
+ExtVal x2196 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 0), count._super), 0) * inv_0(x2195));
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2207 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 4), cycle._super), 0));
+ExtVal x2197 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 1), cycle._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2208 = (x2207 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2198 = (x2197 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2209 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 4), count._super), 0) * inv_0(x2208));
+ExtVal x2199 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 1), count._super), 0) * inv_0(x2198));
+// zirgen/dsl/passes/GenerateAccum.cpp:217
+ExtVal x2200 = (x2195 * x2198);
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2210 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 3), count._super), 0) * x2208);
+ExtVal x2201 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 0), count._super), 0) * x2198);
+// zirgen/dsl/passes/GenerateAccum.cpp:146
+ExtVal x2202 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 2), cycle._super), 0));
+// zirgen/dsl/passes/GenerateAccum.cpp:238
+ExtVal x2203 = (x2202 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+// zirgen/dsl/passes/GenerateAccum.cpp:240
+ExtVal x2204 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 2), count._super), 0) * inv_0(x2203));
+// zirgen/dsl/passes/GenerateAccum.cpp:241
+ExtVal x2205 = (((x2191 + x2196) + x2199) + x2204);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 5), ((x2201 + x2206) + x2209));
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 4), x2205);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2211 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 5), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 4), 0));
+ExtVal x2206 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 4), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 3), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2212 = (((x2211 * (x2205 * x2208)) - x2210) - (x2205 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 4), count._super), 0)));
+ExtVal x2207 = (((x2206 * (x2200 * x2203)) - (x2201 * x2203)) - ((x2195 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 1), count._super), 0)) * x2203));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ(x2212, "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2207 - (x2200 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 2), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+// zirgen/dsl/passes/GenerateAccum.cpp:146
+ExtVal x2208 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 3), cycle._super), 0));
+// zirgen/dsl/passes/GenerateAccum.cpp:238
+ExtVal x2209 = (x2208 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+// zirgen/dsl/passes/GenerateAccum.cpp:240
+ExtVal x2210 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 3), count._super), 0) * inv_0(x2209));
+// zirgen/dsl/passes/GenerateAccum.cpp:146
+ExtVal x2211 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 4), cycle._super), 0));
+// zirgen/dsl/passes/GenerateAccum.cpp:238
+ExtVal x2212 = (x2211 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+// zirgen/dsl/passes/GenerateAccum.cpp:240
+ExtVal x2213 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 4), count._super), 0) * inv_0(x2212));
+// zirgen/dsl/passes/GenerateAccum.cpp:223
+ExtVal x2214 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 3), count._super), 0) * x2212);
+// zirgen/dsl/passes/GenerateAccum.cpp:189
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 5), ((x2205 + x2210) + x2213));
+// zirgen/dsl/passes/GenerateAccum.cpp:177
+ExtVal x2215 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 5), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 4), 0));
+// zirgen/dsl/passes/GenerateAccum.cpp:180
+ExtVal x2216 = (((x2215 * (x2209 * x2212)) - x2214) - (x2209 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm11._arguments_Sha0State.cycleArg), 4), count._super), 0)));
+// zirgen/dsl/passes/GenerateAccum.cpp:182
+EQZ(x2216, "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:122
 STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 5), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:124
-ExtVal x2213 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 5), 0));
+ExtVal x2217 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 5), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:125
-EQZ(x2213, "zirgen/dsl/passes/GenerateAccum.cpp:125");
+EQZ(x2217, "zirgen/dsl/passes/GenerateAccum.cpp:125");
 x8 = x7;
 } else if (to_size_t(LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult._selector), 12), _super), 0))) {
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2214 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(arg0, instResult.arm12._0.arg1.cycle._super), 0));
-// zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2215 = (x2214 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
-// zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2216 = (LOAD(LAYOUT_LOOKUP(arg0, instResult.arm12._0.arg1.count._super), 0) * inv_0(x2215));
-// zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2217 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 1) + x2216);
-// zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2218 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(arg0, instResult.arm12._0.arg2.cycle._super), 0));
+ExtVal x2218 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(arg0, instResult.arm12._0.arg1.cycle._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
 ExtVal x2219 = (x2218 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2220 = (LOAD(LAYOUT_LOOKUP(arg0, instResult.arm12._0.arg2.count._super), 0) * inv_0(x2219));
-// zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2221 = (x2215 * x2219);
-// zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2222 = (LOAD(LAYOUT_LOOKUP(arg0, instResult.arm12._0.arg1.count._super), 0) * x2219);
+ExtVal x2220 = (LOAD(LAYOUT_LOOKUP(arg0, instResult.arm12._0.arg1.count._super), 0) * inv_0(x2219));
+// zirgen/dsl/passes/GenerateAccum.cpp:241
+ExtVal x2221 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 1) + x2220);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2223 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 0), addr._super), 0));
-ExtVal x2224 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 0), cycle._super), 0));
-ExtVal x2225 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 0), dataLow._super), 0));
-ExtVal x2226 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 0), dataHigh._super), 0));
+ExtVal x2222 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(arg0, instResult.arm12._0.arg2.cycle._super), 0));
+// zirgen/dsl/passes/GenerateAccum.cpp:238
+ExtVal x2223 = (x2222 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+// zirgen/dsl/passes/GenerateAccum.cpp:240
+ExtVal x2224 = (LOAD(LAYOUT_LOOKUP(arg0, instResult.arm12._0.arg2.count._super), 0) * inv_0(x2223));
+// zirgen/dsl/passes/GenerateAccum.cpp:217
+ExtVal x2225 = (x2219 * x2223);
+// zirgen/dsl/passes/GenerateAccum.cpp:223
+ExtVal x2226 = (LOAD(LAYOUT_LOOKUP(arg0, instResult.arm12._0.arg1.count._super), 0) * x2223);
+// zirgen/dsl/passes/GenerateAccum.cpp:146
+ExtVal x2227 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 0), addr._super), 0));
+ExtVal x2228 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 0), cycle._super), 0));
+ExtVal x2229 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 0), dataLow._super), 0));
+ExtVal x2230 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 0), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2227 = (((x2223 + x2224) + x2225) + x2226);
+ExtVal x2231 = (((x2227 + x2228) + x2229) + x2230);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2228 = (x2227 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2232 = (x2231 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2229 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 0), count._super), 0) * inv_0(x2228));
+ExtVal x2233 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 0), count._super), 0) * inv_0(x2232));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2230 = ((x2217 + x2220) + x2229);
+ExtVal x2234 = ((x2221 + x2224) + x2233);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), x2230);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), x2234);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2231 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 1));
+ExtVal x2235 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 1));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2232 = (((x2231 * (x2221 * x2228)) - (x2222 * x2228)) - ((x2215 * LOAD(LAYOUT_LOOKUP(arg0, instResult.arm12._0.arg2.count._super), 0)) * x2228));
+ExtVal x2236 = (((x2235 * (x2225 * x2232)) - (x2226 * x2232)) - ((x2219 * LOAD(LAYOUT_LOOKUP(arg0, instResult.arm12._0.arg2.count._super), 0)) * x2232));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2232 - (x2221 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 0), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2236 - (x2225 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 0), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2233 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 1), addr._super), 0));
-ExtVal x2234 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 1), cycle._super), 0));
-ExtVal x2235 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 1), dataLow._super), 0));
-ExtVal x2236 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 1), dataHigh._super), 0));
+ExtVal x2237 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 1), addr._super), 0));
+ExtVal x2238 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 1), cycle._super), 0));
+ExtVal x2239 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 1), dataLow._super), 0));
+ExtVal x2240 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 1), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2237 = (((x2233 + x2234) + x2235) + x2236);
+ExtVal x2241 = (((x2237 + x2238) + x2239) + x2240);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2238 = (x2237 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2242 = (x2241 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2239 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 1), count._super), 0) * inv_0(x2238));
+ExtVal x2243 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 1), count._super), 0) * inv_0(x2242));
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2240 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 2), addr._super), 0));
-ExtVal x2241 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 2), cycle._super), 0));
-ExtVal x2242 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 2), dataLow._super), 0));
-ExtVal x2243 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 2), dataHigh._super), 0));
+ExtVal x2244 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 2), addr._super), 0));
+ExtVal x2245 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 2), cycle._super), 0));
+ExtVal x2246 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 2), dataLow._super), 0));
+ExtVal x2247 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 2), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2244 = (((x2240 + x2241) + x2242) + x2243);
+ExtVal x2248 = (((x2244 + x2245) + x2246) + x2247);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2245 = (x2244 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2249 = (x2248 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2246 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 2), count._super), 0) * inv_0(x2245));
+ExtVal x2250 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 2), count._super), 0) * inv_0(x2249));
 // zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2247 = (x2238 * x2245);
+ExtVal x2251 = (x2242 * x2249);
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2248 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 1), count._super), 0) * x2245);
+ExtVal x2252 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 1), count._super), 0) * x2249);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2249 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 3), addr._super), 0));
-ExtVal x2250 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 3), cycle._super), 0));
-ExtVal x2251 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 3), dataLow._super), 0));
-ExtVal x2252 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 3), dataHigh._super), 0));
+ExtVal x2253 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 3), addr._super), 0));
+ExtVal x2254 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 3), cycle._super), 0));
+ExtVal x2255 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 3), dataLow._super), 0));
+ExtVal x2256 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 3), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2253 = (((x2249 + x2250) + x2251) + x2252);
+ExtVal x2257 = (((x2253 + x2254) + x2255) + x2256);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2254 = (x2253 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2258 = (x2257 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2255 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 3), count._super), 0) * inv_0(x2254));
+ExtVal x2259 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 3), count._super), 0) * inv_0(x2258));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2256 = (((x2230 + x2239) + x2246) + x2255);
+ExtVal x2260 = (((x2234 + x2243) + x2250) + x2259);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 1), x2256);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 1), x2260);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2257 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 1), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), 0));
+ExtVal x2261 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 1), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 0), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2258 = (((x2257 * (x2247 * x2254)) - (x2248 * x2254)) - ((x2238 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 2), count._super), 0)) * x2254));
+ExtVal x2262 = (((x2261 * (x2251 * x2258)) - (x2252 * x2258)) - ((x2242 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 2), count._super), 0)) * x2258));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2258 - (x2247 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 3), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2262 - (x2251 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 3), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2259 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 4), addr._super), 0));
-ExtVal x2260 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 4), cycle._super), 0));
-ExtVal x2261 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 4), dataLow._super), 0));
-ExtVal x2262 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 4), dataHigh._super), 0));
+ExtVal x2263 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 4), addr._super), 0));
+ExtVal x2264 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 4), cycle._super), 0));
+ExtVal x2265 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 4), dataLow._super), 0));
+ExtVal x2266 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 4), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2263 = (((x2259 + x2260) + x2261) + x2262);
+ExtVal x2267 = (((x2263 + x2264) + x2265) + x2266);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2264 = (x2263 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2268 = (x2267 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2265 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 4), count._super), 0) * inv_0(x2264));
+ExtVal x2269 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 4), count._super), 0) * inv_0(x2268));
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2266 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 5), addr._super), 0));
-ExtVal x2267 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 5), cycle._super), 0));
-ExtVal x2268 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 5), dataLow._super), 0));
-ExtVal x2269 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 5), dataHigh._super), 0));
+ExtVal x2270 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 5), addr._super), 0));
+ExtVal x2271 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 5), cycle._super), 0));
+ExtVal x2272 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 5), dataLow._super), 0));
+ExtVal x2273 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 5), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2270 = (((x2266 + x2267) + x2268) + x2269);
+ExtVal x2274 = (((x2270 + x2271) + x2272) + x2273);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2271 = (x2270 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2275 = (x2274 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2272 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 5), count._super), 0) * inv_0(x2271));
+ExtVal x2276 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 5), count._super), 0) * inv_0(x2275));
 // zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2273 = (x2264 * x2271);
+ExtVal x2277 = (x2268 * x2275);
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2274 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 4), count._super), 0) * x2271);
+ExtVal x2278 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 4), count._super), 0) * x2275);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2275 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 6), addr._super), 0));
-ExtVal x2276 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 6), cycle._super), 0));
-ExtVal x2277 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 6), dataLow._super), 0));
-ExtVal x2278 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 6), dataHigh._super), 0));
+ExtVal x2279 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 6), addr._super), 0));
+ExtVal x2280 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 6), cycle._super), 0));
+ExtVal x2281 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 6), dataLow._super), 0));
+ExtVal x2282 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 6), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2279 = (((x2275 + x2276) + x2277) + x2278);
+ExtVal x2283 = (((x2279 + x2280) + x2281) + x2282);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2280 = (x2279 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2284 = (x2283 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2281 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 6), count._super), 0) * inv_0(x2280));
+ExtVal x2285 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 6), count._super), 0) * inv_0(x2284));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2282 = (((x2256 + x2265) + x2272) + x2281);
+ExtVal x2286 = (((x2260 + x2269) + x2276) + x2285);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 2), x2282);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 2), x2286);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2283 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 2), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 1), 0));
+ExtVal x2287 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 2), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 1), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2284 = (((x2283 * (x2273 * x2280)) - (x2274 * x2280)) - ((x2264 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 5), count._super), 0)) * x2280));
+ExtVal x2288 = (((x2287 * (x2277 * x2284)) - (x2278 * x2284)) - ((x2268 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 5), count._super), 0)) * x2284));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2284 - (x2273 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 6), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2288 - (x2277 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 6), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2285 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 7), addr._super), 0));
-ExtVal x2286 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 7), cycle._super), 0));
-ExtVal x2287 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 7), dataLow._super), 0));
-ExtVal x2288 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 7), dataHigh._super), 0));
+ExtVal x2289 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 7), addr._super), 0));
+ExtVal x2290 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 7), cycle._super), 0));
+ExtVal x2291 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 7), dataLow._super), 0));
+ExtVal x2292 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 7), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2289 = (((x2285 + x2286) + x2287) + x2288);
+ExtVal x2293 = (((x2289 + x2290) + x2291) + x2292);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2290 = (x2289 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2294 = (x2293 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2291 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 7), count._super), 0) * inv_0(x2290));
+ExtVal x2295 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 7), count._super), 0) * inv_0(x2294));
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2292 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 8), addr._super), 0));
-ExtVal x2293 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 8), cycle._super), 0));
-ExtVal x2294 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 8), dataLow._super), 0));
-ExtVal x2295 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 8), dataHigh._super), 0));
+ExtVal x2296 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 8), addr._super), 0));
+ExtVal x2297 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 8), cycle._super), 0));
+ExtVal x2298 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 8), dataLow._super), 0));
+ExtVal x2299 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 8), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2296 = (((x2292 + x2293) + x2294) + x2295);
+ExtVal x2300 = (((x2296 + x2297) + x2298) + x2299);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2297 = (x2296 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2301 = (x2300 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2298 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 8), count._super), 0) * inv_0(x2297));
+ExtVal x2302 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 8), count._super), 0) * inv_0(x2301));
 // zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2299 = (x2290 * x2297);
+ExtVal x2303 = (x2294 * x2301);
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2300 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 7), count._super), 0) * x2297);
+ExtVal x2304 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 7), count._super), 0) * x2301);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2301 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 9), addr._super), 0));
-ExtVal x2302 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 9), cycle._super), 0));
-ExtVal x2303 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 9), dataLow._super), 0));
-ExtVal x2304 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 9), dataHigh._super), 0));
+ExtVal x2305 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 9), addr._super), 0));
+ExtVal x2306 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 9), cycle._super), 0));
+ExtVal x2307 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 9), dataLow._super), 0));
+ExtVal x2308 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 9), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2305 = (((x2301 + x2302) + x2303) + x2304);
+ExtVal x2309 = (((x2305 + x2306) + x2307) + x2308);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2306 = (x2305 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2310 = (x2309 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2307 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 9), count._super), 0) * inv_0(x2306));
+ExtVal x2311 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 9), count._super), 0) * inv_0(x2310));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2308 = (((x2282 + x2291) + x2298) + x2307);
+ExtVal x2312 = (((x2286 + x2295) + x2302) + x2311);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 3), x2308);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 3), x2312);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2309 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 3), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 2), 0));
+ExtVal x2313 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 3), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 2), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2310 = (((x2309 * (x2299 * x2306)) - (x2300 * x2306)) - ((x2290 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 8), count._super), 0)) * x2306));
+ExtVal x2314 = (((x2313 * (x2303 * x2310)) - (x2304 * x2310)) - ((x2294 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 8), count._super), 0)) * x2310));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2310 - (x2299 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 9), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2314 - (x2303 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 9), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2311 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 10), addr._super), 0));
-ExtVal x2312 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 10), cycle._super), 0));
-ExtVal x2313 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 10), dataLow._super), 0));
-ExtVal x2314 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 10), dataHigh._super), 0));
+ExtVal x2315 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 10), addr._super), 0));
+ExtVal x2316 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 10), cycle._super), 0));
+ExtVal x2317 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 10), dataLow._super), 0));
+ExtVal x2318 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 10), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2315 = (((x2311 + x2312) + x2313) + x2314);
+ExtVal x2319 = (((x2315 + x2316) + x2317) + x2318);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2316 = (x2315 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2320 = (x2319 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2317 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 10), count._super), 0) * inv_0(x2316));
+ExtVal x2321 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 10), count._super), 0) * inv_0(x2320));
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2318 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 11), addr._super), 0));
-ExtVal x2319 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 11), cycle._super), 0));
-ExtVal x2320 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 11), dataLow._super), 0));
-ExtVal x2321 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 11), dataHigh._super), 0));
+ExtVal x2322 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.addr), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 11), addr._super), 0));
+ExtVal x2323 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 11), cycle._super), 0));
+ExtVal x2324 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataLow), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 11), dataLow._super), 0));
+ExtVal x2325 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.memoryArg.dataHigh), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 11), dataHigh._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:157
-ExtVal x2322 = (((x2318 + x2319) + x2320) + x2321);
+ExtVal x2326 = (((x2322 + x2323) + x2324) + x2325);
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2323 = (x2322 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2327 = (x2326 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2324 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 11), count._super), 0) * inv_0(x2323));
+ExtVal x2328 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 11), count._super), 0) * inv_0(x2327));
 // zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2325 = (x2316 * x2323);
+ExtVal x2329 = (x2320 * x2327);
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2326 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 10), count._super), 0) * x2323);
+ExtVal x2330 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 10), count._super), 0) * x2327);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2327 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 0), cycle._super), 0));
+ExtVal x2331 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 0), cycle._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2328 = (x2327 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2332 = (x2331 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2329 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 0), count._super), 0) * inv_0(x2328));
+ExtVal x2333 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 0), count._super), 0) * inv_0(x2332));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2330 = (((x2308 + x2317) + x2324) + x2329);
+ExtVal x2334 = (((x2312 + x2321) + x2328) + x2333);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 4), x2330);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 4), x2334);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2331 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 4), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 3), 0));
+ExtVal x2335 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 4), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 3), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2332 = (((x2331 * (x2325 * x2328)) - (x2326 * x2328)) - ((x2316 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 11), count._super), 0)) * x2328));
+ExtVal x2336 = (((x2335 * (x2329 * x2332)) - (x2330 * x2332)) - ((x2320 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.memoryArg), 11), count._super), 0)) * x2332));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2332 - (x2325 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 0), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2336 - (x2329 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 0), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2333 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 1), cycle._super), 0));
+ExtVal x2337 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 1), cycle._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2334 = (x2333 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2338 = (x2337 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2335 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 1), count._super), 0) * inv_0(x2334));
+ExtVal x2339 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 1), count._super), 0) * inv_0(x2338));
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2336 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 2), cycle._super), 0));
+ExtVal x2340 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 2), cycle._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2337 = (x2336 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2341 = (x2340 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2338 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 2), count._super), 0) * inv_0(x2337));
+ExtVal x2342 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 2), count._super), 0) * inv_0(x2341));
 // zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2339 = (x2334 * x2337);
+ExtVal x2343 = (x2338 * x2341);
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2340 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 1), count._super), 0) * x2337);
+ExtVal x2344 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 1), count._super), 0) * x2341);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2341 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 3), cycle._super), 0));
+ExtVal x2345 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 3), cycle._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2342 = (x2341 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2346 = (x2345 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2343 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 3), count._super), 0) * inv_0(x2342));
+ExtVal x2347 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 3), count._super), 0) * inv_0(x2346));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2344 = (((x2330 + x2335) + x2338) + x2343);
+ExtVal x2348 = (((x2334 + x2339) + x2342) + x2347);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 5), x2344);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 5), x2348);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2345 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 5), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 4), 0));
+ExtVal x2349 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 5), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 4), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2346 = (((x2345 * (x2339 * x2342)) - (x2340 * x2342)) - ((x2334 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 2), count._super), 0)) * x2342));
+ExtVal x2350 = (((x2349 * (x2343 * x2346)) - (x2344 * x2346)) - ((x2338 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 2), count._super), 0)) * x2346));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2346 - (x2339 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 3), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2350 - (x2343 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 3), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2347 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 4), cycle._super), 0));
+ExtVal x2351 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 4), cycle._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2348 = (x2347 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2352 = (x2351 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2349 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 4), count._super), 0) * inv_0(x2348));
+ExtVal x2353 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 4), count._super), 0) * inv_0(x2352));
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2350 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 5), cycle._super), 0));
+ExtVal x2354 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.cycleArg.cycle), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 5), cycle._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2351 = (x2350 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2355 = (x2354 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2352 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 5), count._super), 0) * inv_0(x2351));
+ExtVal x2356 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 5), count._super), 0) * inv_0(x2355));
 // zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2353 = (x2348 * x2351);
+ExtVal x2357 = (x2352 * x2355);
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2354 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 4), count._super), 0) * x2351);
+ExtVal x2358 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 4), count._super), 0) * x2355);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2355 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 0), val._super), 0));
+ExtVal x2359 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 0), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2356 = (x2355 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2360 = (x2359 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2357 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 0), count._super), 0) * inv_0(x2356));
+ExtVal x2361 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 0), count._super), 0) * inv_0(x2360));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2358 = (((x2344 + x2349) + x2352) + x2357);
+ExtVal x2362 = (((x2348 + x2353) + x2356) + x2361);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 6), x2358);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 6), x2362);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2359 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 6), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 5), 0));
+ExtVal x2363 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 6), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 5), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2360 = (((x2359 * (x2353 * x2356)) - (x2354 * x2356)) - ((x2348 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 5), count._super), 0)) * x2356));
+ExtVal x2364 = (((x2363 * (x2357 * x2360)) - (x2358 * x2360)) - ((x2352 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.cycleArg), 5), count._super), 0)) * x2360));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2360 - (x2353 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 0), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2364 - (x2357 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 0), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2361 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 1), val._super), 0));
+ExtVal x2365 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 1), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2362 = (x2361 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2366 = (x2365 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2363 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 1), count._super), 0) * inv_0(x2362));
+ExtVal x2367 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 1), count._super), 0) * inv_0(x2366));
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2364 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 2), val._super), 0));
+ExtVal x2368 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 2), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2365 = (x2364 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2369 = (x2368 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2366 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 2), count._super), 0) * inv_0(x2365));
+ExtVal x2370 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 2), count._super), 0) * inv_0(x2369));
 // zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2367 = (x2362 * x2365);
+ExtVal x2371 = (x2366 * x2369);
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2368 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 1), count._super), 0) * x2365);
+ExtVal x2372 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 1), count._super), 0) * x2369);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2369 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 3), val._super), 0));
+ExtVal x2373 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 3), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2370 = (x2369 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2374 = (x2373 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2371 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 3), count._super), 0) * inv_0(x2370));
+ExtVal x2375 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 3), count._super), 0) * inv_0(x2374));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2372 = (((x2358 + x2363) + x2366) + x2371);
+ExtVal x2376 = (((x2362 + x2367) + x2370) + x2375);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 7), x2372);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 7), x2376);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2373 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 7), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 6), 0));
+ExtVal x2377 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 7), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 6), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2374 = (((x2373 * (x2367 * x2370)) - (x2368 * x2370)) - ((x2362 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 2), count._super), 0)) * x2370));
+ExtVal x2378 = (((x2377 * (x2371 * x2374)) - (x2372 * x2374)) - ((x2366 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 2), count._super), 0)) * x2374));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2374 - (x2367 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 3), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2378 - (x2371 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 3), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2375 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 4), val._super), 0));
+ExtVal x2379 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 4), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2376 = (x2375 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2380 = (x2379 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2377 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 4), count._super), 0) * inv_0(x2376));
+ExtVal x2381 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 4), count._super), 0) * inv_0(x2380));
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2378 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 5), val._super), 0));
+ExtVal x2382 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 5), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2379 = (x2378 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2383 = (x2382 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2380 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 5), count._super), 0) * inv_0(x2379));
+ExtVal x2384 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 5), count._super), 0) * inv_0(x2383));
 // zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2381 = (x2376 * x2379);
+ExtVal x2385 = (x2380 * x2383);
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2382 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 4), count._super), 0) * x2379);
+ExtVal x2386 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 4), count._super), 0) * x2383);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2383 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 6), val._super), 0));
+ExtVal x2387 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 6), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2384 = (x2383 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2388 = (x2387 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2385 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 6), count._super), 0) * inv_0(x2384));
+ExtVal x2389 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 6), count._super), 0) * inv_0(x2388));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2386 = (((x2372 + x2377) + x2380) + x2385);
+ExtVal x2390 = (((x2376 + x2381) + x2384) + x2389);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 8), x2386);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 8), x2390);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2387 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 8), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 7), 0));
+ExtVal x2391 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 8), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 7), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2388 = (((x2387 * (x2381 * x2384)) - (x2382 * x2384)) - ((x2376 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 5), count._super), 0)) * x2384));
+ExtVal x2392 = (((x2391 * (x2385 * x2388)) - (x2386 * x2388)) - ((x2380 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 5), count._super), 0)) * x2388));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2388 - (x2381 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 6), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2392 - (x2385 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 6), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2389 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 7), val._super), 0));
+ExtVal x2393 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 7), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2390 = (x2389 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2394 = (x2393 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2391 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 7), count._super), 0) * inv_0(x2390));
+ExtVal x2395 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 7), count._super), 0) * inv_0(x2394));
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2392 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 8), val._super), 0));
+ExtVal x2396 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 8), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2393 = (x2392 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2397 = (x2396 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2394 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 8), count._super), 0) * inv_0(x2393));
+ExtVal x2398 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 8), count._super), 0) * inv_0(x2397));
 // zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2395 = (x2390 * x2393);
+ExtVal x2399 = (x2394 * x2397);
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2396 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 7), count._super), 0) * x2393);
+ExtVal x2400 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 7), count._super), 0) * x2397);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2397 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 9), val._super), 0));
+ExtVal x2401 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 9), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2398 = (x2397 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2402 = (x2401 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2399 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 9), count._super), 0) * inv_0(x2398));
+ExtVal x2403 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 9), count._super), 0) * inv_0(x2402));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2400 = (((x2386 + x2391) + x2394) + x2399);
+ExtVal x2404 = (((x2390 + x2395) + x2398) + x2403);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 9), x2400);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 9), x2404);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2401 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 9), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 8), 0));
+ExtVal x2405 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 9), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 8), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2402 = (((x2401 * (x2395 * x2398)) - (x2396 * x2398)) - ((x2390 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 8), count._super), 0)) * x2398));
+ExtVal x2406 = (((x2405 * (x2399 * x2402)) - (x2400 * x2402)) - ((x2394 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 8), count._super), 0)) * x2402));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2402 - (x2395 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 9), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2406 - (x2399 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 9), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2403 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 10), val._super), 0));
+ExtVal x2407 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 10), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2404 = (x2403 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2408 = (x2407 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2405 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 10), count._super), 0) * inv_0(x2404));
+ExtVal x2409 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 10), count._super), 0) * inv_0(x2408));
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2406 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 11), val._super), 0));
+ExtVal x2410 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 11), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2407 = (x2406 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2411 = (x2410 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2408 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 11), count._super), 0) * inv_0(x2407));
+ExtVal x2412 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 11), count._super), 0) * inv_0(x2411));
 // zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2409 = (x2404 * x2407);
+ExtVal x2413 = (x2408 * x2411);
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2410 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 10), count._super), 0) * x2407);
+ExtVal x2414 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 10), count._super), 0) * x2411);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2411 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 12), val._super), 0));
+ExtVal x2415 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 12), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2412 = (x2411 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2416 = (x2415 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2413 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 12), count._super), 0) * inv_0(x2412));
+ExtVal x2417 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 12), count._super), 0) * inv_0(x2416));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2414 = (((x2400 + x2405) + x2408) + x2413);
+ExtVal x2418 = (((x2404 + x2409) + x2412) + x2417);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 10), x2414);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 10), x2418);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2415 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 10), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 9), 0));
+ExtVal x2419 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 10), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 9), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2416 = (((x2415 * (x2409 * x2412)) - (x2410 * x2412)) - ((x2404 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 11), count._super), 0)) * x2412));
+ExtVal x2420 = (((x2419 * (x2413 * x2416)) - (x2414 * x2416)) - ((x2408 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 11), count._super), 0)) * x2416));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2416 - (x2409 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 12), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2420 - (x2413 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 12), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2417 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 13), val._super), 0));
+ExtVal x2421 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 13), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2418 = (x2417 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2422 = (x2421 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2419 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 13), count._super), 0) * inv_0(x2418));
+ExtVal x2423 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 13), count._super), 0) * inv_0(x2422));
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2420 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 14), val._super), 0));
+ExtVal x2424 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 14), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2421 = (x2420 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2425 = (x2424 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2422 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 14), count._super), 0) * inv_0(x2421));
+ExtVal x2426 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 14), count._super), 0) * inv_0(x2425));
 // zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2423 = (x2418 * x2421);
+ExtVal x2427 = (x2422 * x2425);
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2424 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 13), count._super), 0) * x2421);
+ExtVal x2428 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 13), count._super), 0) * x2425);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2425 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 15), val._super), 0));
+ExtVal x2429 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 15), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2426 = (x2425 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2430 = (x2429 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2427 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 15), count._super), 0) * inv_0(x2426));
+ExtVal x2431 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 15), count._super), 0) * inv_0(x2430));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2428 = (((x2414 + x2419) + x2422) + x2427);
+ExtVal x2432 = (((x2418 + x2423) + x2426) + x2431);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 11), x2428);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 11), x2432);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2429 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 11), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 10), 0));
+ExtVal x2433 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 11), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 10), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2430 = (((x2429 * (x2423 * x2426)) - (x2424 * x2426)) - ((x2418 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 14), count._super), 0)) * x2426));
+ExtVal x2434 = (((x2433 * (x2427 * x2430)) - (x2428 * x2430)) - ((x2422 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 14), count._super), 0)) * x2430));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2430 - (x2423 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 15), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2434 - (x2427 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 15), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2431 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 16), val._super), 0));
+ExtVal x2435 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 16), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2432 = (x2431 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2436 = (x2435 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2433 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 16), count._super), 0) * inv_0(x2432));
+ExtVal x2437 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 16), count._super), 0) * inv_0(x2436));
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2434 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 17), val._super), 0));
+ExtVal x2438 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU8.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 17), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2435 = (x2434 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2439 = (x2438 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2436 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 17), count._super), 0) * inv_0(x2435));
+ExtVal x2440 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 17), count._super), 0) * inv_0(x2439));
 // zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2437 = (x2432 * x2435);
+ExtVal x2441 = (x2436 * x2439);
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2438 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 16), count._super), 0) * x2435);
+ExtVal x2442 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 16), count._super), 0) * x2439);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2439 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU16.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 0), val._super), 0));
+ExtVal x2443 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU16.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 0), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2440 = (x2439 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2444 = (x2443 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2441 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 0), count._super), 0) * inv_0(x2440));
+ExtVal x2445 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 0), count._super), 0) * inv_0(x2444));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2442 = (((x2428 + x2433) + x2436) + x2441);
+ExtVal x2446 = (((x2432 + x2437) + x2440) + x2445);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 12), x2442);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 12), x2446);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2443 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 12), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 11), 0));
+ExtVal x2447 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 12), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 11), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2444 = (((x2443 * (x2437 * x2440)) - (x2438 * x2440)) - ((x2432 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 17), count._super), 0)) * x2440));
+ExtVal x2448 = (((x2447 * (x2441 * x2444)) - (x2442 * x2444)) - ((x2436 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU8), 17), count._super), 0)) * x2444));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2444 - (x2437 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 0), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2448 - (x2441 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 0), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2445 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU16.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 1), val._super), 0));
+ExtVal x2449 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU16.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 1), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2446 = (x2445 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2450 = (x2449 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2447 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 1), count._super), 0) * inv_0(x2446));
+ExtVal x2451 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 1), count._super), 0) * inv_0(x2450));
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2448 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU16.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 2), val._super), 0));
+ExtVal x2452 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU16.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 2), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2449 = (x2448 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2453 = (x2452 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2450 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 2), count._super), 0) * inv_0(x2449));
+ExtVal x2454 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 2), count._super), 0) * inv_0(x2453));
 // zirgen/dsl/passes/GenerateAccum.cpp:217
-ExtVal x2451 = (x2446 * x2449);
+ExtVal x2455 = (x2450 * x2453);
 // zirgen/dsl/passes/GenerateAccum.cpp:223
-ExtVal x2452 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 1), count._super), 0) * x2449);
+ExtVal x2456 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 1), count._super), 0) * x2453);
 // zirgen/dsl/passes/GenerateAccum.cpp:146
-ExtVal x2453 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU16.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 3), val._super), 0));
+ExtVal x2457 = (LOAD_EXT(LAYOUT_LOOKUP(x4, randomness.argU16.val), 0) * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 3), val._super), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:238
-ExtVal x2454 = (x2453 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
+ExtVal x2458 = (x2457 + LOAD_EXT(LAYOUT_LOOKUP(x4, randomness._offset), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:240
-ExtVal x2455 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 3), count._super), 0) * inv_0(x2454));
+ExtVal x2459 = (LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 3), count._super), 0) * inv_0(x2458));
 // zirgen/dsl/passes/GenerateAccum.cpp:241
-ExtVal x2456 = (((x2442 + x2447) + x2450) + x2455);
+ExtVal x2460 = (((x2446 + x2451) + x2454) + x2459);
 // zirgen/dsl/passes/GenerateAccum.cpp:189
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 13), x2456);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 13), x2460);
 // zirgen/dsl/passes/GenerateAccum.cpp:177
-ExtVal x2457 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 13), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 12), 0));
+ExtVal x2461 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 13), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 12), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:180
-ExtVal x2458 = (((x2457 * (x2451 * x2454)) - (x2452 * x2454)) - ((x2446 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 2), count._super), 0)) * x2454));
+ExtVal x2462 = (((x2461 * (x2455 * x2458)) - (x2456 * x2458)) - ((x2450 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 2), count._super), 0)) * x2458));
 // zirgen/dsl/passes/GenerateAccum.cpp:182
-EQZ((x2458 - (x2451 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 3), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
+EQZ((x2462 - (x2455 * LOAD(LAYOUT_LOOKUP(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(arg0, instResult.arm12._arguments_BigInt0State.argU16), 3), count._super), 0))), "zirgen/dsl/passes/GenerateAccum.cpp:182");
 // zirgen/dsl/passes/GenerateAccum.cpp:122
-STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), x2456);
+STORE_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), x2460);
 // zirgen/dsl/passes/GenerateAccum.cpp:124
-ExtVal x2459 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 13), 0));
+ExtVal x2463 = (LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 19), 0) - LOAD_EXT(LAYOUT_SUBSCRIPT(LAYOUT_LOOKUP(layout1, columns), 13), 0));
 // zirgen/dsl/passes/GenerateAccum.cpp:125
-EQZ(x2459, "zirgen/dsl/passes/GenerateAccum.cpp:125");
+EQZ(x2463, "zirgen/dsl/passes/GenerateAccum.cpp:125");
 x8 = x7;
 } else {
    assert(0 && "Reached unreachable mux arm");
