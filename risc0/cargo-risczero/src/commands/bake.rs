@@ -44,7 +44,7 @@ impl BakeCommand {
 
         let target_dir = meta.target_directory.as_std_path().join("guest");
 
-        let (included, _excluded) = self.workspace.partition_packages(&meta);
+        let included = crate::utils::select_packages(&self.workspace, &meta)?;
         for pkg in included {
             if let Some(_risc0) = pkg.metadata.get("risc0") {
                 if pkg.targets.iter().any(|x| x.is_bin()) {
