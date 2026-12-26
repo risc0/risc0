@@ -1460,6 +1460,7 @@ dependencies = [
  "clap 4.5.60",
  "clap-cargo 0.15.2",
  "const_format",
+ "glob",
  "hex",
  "regex",
  "risc0-build",

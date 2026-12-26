@@ -45,7 +45,7 @@ impl BuildCommand {
             .build()?;
 
         let mut guest_list = vec![];
-        let (included, _excluded) = self.workspace.partition_packages(&meta);
+        let included = crate::utils::select_packages(&self.workspace, &meta)?;
         for pkg in included {
             if pkg.targets.iter().any(|x| x.is_bin()) {
                 let mut guests = risc0_build::build_package(pkg, target_dir, guest_opts.clone())?;

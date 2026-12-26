@@ -21,6 +21,7 @@ cargo_metadata = "0.19.1"
 clap = { version = "4.5", features = ["derive", "env"] }
 clap-cargo = { version = "0.15.1", features = ["cargo_metadata"] }
 const_format = "0.2"
+glob = "0.3"
 hex = "0.4"
 regex = "1.11.1"
 risc0-build = { workspace = true }
