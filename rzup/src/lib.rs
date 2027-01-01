@@ -861,8 +861,8 @@ mod tests {
     }
 
     fn test_private_key() -> PrivateKey {
-        let mut rng = rand::thread_rng();
-        rsa::RsaPrivateKey::new(&mut rng, 2048).unwrap().into()
+        let mut rng = rand::rng();
+        rsa::PrivateKey::new(&mut rng, 2048).unwrap().into()
     }
 
     impl MockDistributionServer {
@@ -2602,10 +2602,7 @@ mod tests {
                         false,
                     )
                     .unwrap_err();
-                assert_eq!(
-                    error,
-                    RzupError::InvalidSignature("signature error: verification error".into())
-                );
+                assert_eq!(error, RzupError::InvalidSignature("signature error".into()));
             },
             vec![RzupEvent::InstallationStarted {
                 id: "risc0-groth16".into(),
@@ -3587,7 +3584,7 @@ mod tests {
 
         let mut hasher = sha2::Sha256::new();
         hasher.update(&tar_xz_bytes);
-        let sha256 = format!("{:x}", hasher.finalize());
+        let sha256 = hex::encode(hasher.finalize());
 
         let download_size = tar_xz_bytes.len() as u64;
         let payload = tmp_dir.path().join("upload.tar.xz");

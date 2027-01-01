@@ -41,8 +41,8 @@ impl str::FromStr for Signature {
 
 #[test]
 fn signature_encode_round_trip() {
-    let mut rng = rand::thread_rng();
-    let pk: PrivateKey = rsa::RsaPrivateKey::new(&mut rng, 2048).unwrap().into();
+    let mut rng = rand::rng();
+    let pk: PrivateKey = rsa::PrivateKey::new(&mut rng, 2048).unwrap().into();
     let sig = pk.sign(&[1, 2, 3, 4]);
 
     let rt_sig: Signature = sig.to_string().parse().unwrap();
@@ -57,7 +57,7 @@ impl PrivateKey {
     pub fn new(pem: &str) -> Result<Self> {
         use rsa::pkcs8::DecodePrivateKey as _;
 
-        let private_key = rsa::RsaPrivateKey::from_pkcs8_pem(pem)
+        let private_key = rsa::PrivateKey::from_pkcs8_pem(pem)
             .map_err(|e| RzupError::Other(format!("invalid private-key PEM: {e}")))?;
         Ok(private_key.into())
     }
@@ -66,7 +66,7 @@ impl PrivateKey {
     pub fn sign(&self, data: &[u8]) -> Signature {
         use rsa::signature::RandomizedSigner as _;
 
-        let mut rng = rand::thread_rng();
+        let mut rng = rand::rng();
         Signature(self.0.sign_with_rng(&mut rng, data))
     }
 
@@ -78,8 +78,8 @@ impl PrivateKey {
     }
 }
 
-impl From<rsa::RsaPrivateKey> for PrivateKey {
-    fn from(k: rsa::RsaPrivateKey) -> Self {
+impl From<rsa::PrivateKey> for PrivateKey {
+    fn from(k: rsa::PrivateKey) -> Self {
         Self(rsa::pss::SigningKey::new(k))
     }
 }
@@ -90,8 +90,7 @@ impl PublicKey {
     pub fn official() -> Self {
         use rsa::pkcs8::DecodePublicKey as _;
 
-        let pub_key =
-            rsa::RsaPublicKey::from_public_key_pem(include_str!("public_key.pem")).unwrap();
+        let pub_key = rsa::PublicKey::from_public_key_pem(include_str!("public_key.pem")).unwrap();
         Self(rsa::pss::VerifyingKey::new(pub_key))
     }
 

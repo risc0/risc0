@@ -53,13 +53,10 @@ impl<WriterT: io::Write> io::Write for Sha256Writer<WriterT> {
     }
 }
 
-type Sha256DigestGenericArray = sha2::digest::generic_array::GenericArray<
-    u8,
-    <sha2::Sha256 as sha2::digest::OutputSizeUser>::OutputSize,
->;
+type Sha256Output = sha2::digest::Output<sha2::Sha256>;
 
 #[derive(PartialEq, Eq, Debug)]
-pub struct Sha256Digest(Sha256DigestGenericArray);
+pub struct Sha256Digest(Sha256Output);
 
 impl std::str::FromStr for Sha256Digest {
     type Err = String;
@@ -77,12 +74,12 @@ impl std::str::FromStr for Sha256Digest {
 
 impl fmt::Display for Sha256Digest {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        write!(f, "{:x}", &self.0)
+        write!(f, "{}", hex::encode(self.0))
     }
 }
 
-impl From<Sha256DigestGenericArray> for Sha256Digest {
-    fn from(d: Sha256DigestGenericArray) -> Self {
+impl From<Sha256Output> for Sha256Digest {
+    fn from(d: Sha256Output) -> Self {
         Self(d)
     }
 }
