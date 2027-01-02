@@ -156,7 +156,39 @@ pub(crate) fn from_u256_hex(value: &str) -> Result<Vec<u8>, Error> {
 
 fn to_fixed_array(input: Vec<u8>) -> [u8; 32] {
     let mut fixed_array = [0u8; 32];
-    let start = core::cmp::max(32, input.len()) - core::cmp::min(32, input.len());
+    let start = 32 - core::cmp::min(32, input.len());
     fixed_array[start..].copy_from_slice(&input[input.len().saturating_sub(32)..]);
     fixed_array
+}
+
+#[cfg(test)]
+mod tests {
+    use super::to_fixed_array;
+
+    #[test]
+    fn to_fixed_array_right_aligns_short_input() {
+        assert_eq!(to_fixed_array(vec![]), [0u8; 32]);
+
+        let mut expected = [0u8; 32];
+        expected[29..].copy_from_slice(&[1, 2, 3]);
+        assert_eq!(to_fixed_array(vec![1, 2, 3]), expected);
+    }
+
+    #[test]
+    fn to_fixed_array_handles_exactly_32_bytes() {
+        let input: Vec<u8> = (0..32).collect();
+        let mut expected = [0u8; 32];
+        expected.copy_from_slice(&input);
+        assert_eq!(to_fixed_array(input), expected);
+    }
+
+    #[test]
+    fn to_fixed_array_does_not_panic_on_over_long_input() {
+        // Regression test: inputs longer than 32 bytes previously panicked in
+        // `copy_from_slice` due to an incorrect `start` offset. They should now
+        // be handled by keeping the low 32 bytes.
+        let input: Vec<u8> = (0..40).collect();
+        let expected: [u8; 32] = (8..40).collect::<Vec<u8>>().try_into().unwrap();
+        assert_eq!(to_fixed_array(input), expected);
+    }
 }
